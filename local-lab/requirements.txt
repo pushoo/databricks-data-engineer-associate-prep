@@ -1,0 +1,3 @@
+# delta-spark pulls in the PySpark version it is built for, so the two always match.
+# Last checked 2026-11-21: delta-spark 4.4.1 with pyspark 4.2.0. Needs Java 17 or later.
+delta-spark
