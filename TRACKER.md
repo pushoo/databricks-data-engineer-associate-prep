@@ -1,0 +1,126 @@
+# Tracker
+
+Eleven weeks from 23 November 2026 to the exam in early February 2027. Tick boxes as you go. The reasoning behind each step is in [PLAN.md](PLAN.md).
+
+For every video, the loop is: **read, build, rebuild from blank, outline, record, edit, publish.** A video counts as done when it is published and its notebook is in `episodes/`.
+
+## Deadline: 8 December 2026, 11:30 PM PST (50% exam voucher)
+
+- [ ] Create a Customer Academy account at customer-academy.databricks.com
+- [ ] Enroll through the links on the Advanced Learning Festival page
+- [ ] Complete *Data Ingestion with Lakeflow Connect* (every component, including the intro)
+- [ ] Complete *Deploy Workloads with Lakeflow Jobs*
+- [ ] Complete *Build Data Pipelines with Lakeflow Spark Declarative Pipelines*
+- [ ] Complete *DevOps Essentials for Data Engineering*
+- [ ] Confirm all four show as complete (refresh the page if one is stuck on "in progress")
+- [ ] Create a Webassessor account **with the same email**, name matching your photo ID
+
+## Week 1: Nov 23-29. Setup
+
+- [ ] Sign up for Databricks Free Edition
+- [ ] Create a catalog, schema and volume for FreshCart
+- [ ] Run the data generator into the volume (batches 1 and 2)
+- [ ] Install the local lab and run all four scripts
+- [ ] Install OBS Studio; record and delete a two-minute test
+- [ ] Academy courses 1 and 2
+- [ ] Ep 1: The 2026 exam explained
+- [ ] Ep 2: Two labs and the FreshCart project
+
+## Week 2: Nov 30-Dec 6. Platform
+
+- [ ] Academy courses 3 and 4
+- [ ] Ep 3: Platform architecture
+- [ ] Ep 4: Delta Lake hands-on
+- [ ] Ep 5: Choosing compute
+- [ ] P1: Practice questions, Platform
+
+## Week 3: Dec 7-13. Ingestion, part 1
+
+- [ ] **Dec 8: all four Academy courses complete**
+- [ ] Ep 6: Ingestion patterns
+- [ ] Ep 7: COPY INTO
+- [ ] Ep 8: Auto Loader basics
+- [ ] Ep 9: Auto Loader schema enforcement and evolution
+
+## Week 4: Dec 14-20. Ingestion, part 2
+
+- [ ] Dec 14: voucher email arrives; note its expiry date here: ______
+- [ ] **Book the exam** for the week of Feb 1 (before the voucher expires)
+- [ ] Ep 10: JSON and nested data
+- [ ] Ep 11: Lakeflow Connect
+- [ ] Ep 12: JDBC, ODBC, REST and choosing the right tool
+- [ ] P2: Practice questions, Ingestion
+
+## Week 5: Dec 21-27. Transformation, part 1
+
+- [ ] Ep 13: Bronze to silver
+- [ ] Ep 14: Columns, rows and arrays
+- [ ] Ep 15: Joins and unions
+- [ ] Ep 16: Deduplication and aggregation
+
+## Week 6: Dec 28-Jan 3. Transformation, part 2
+
+- [ ] Ep 17: Lakeflow Spark Declarative Pipelines
+- [ ] Ep 18: Gold layer objects
+- [ ] Ep 19: Data quality checks
+- [ ] Ep 20: Spark tuning parameters
+- [ ] P3: Practice questions, Transformation
+
+## Week 7: Jan 4-10. Lakeflow Jobs
+
+- [ ] Test first: does a file-arrival trigger work on a managed volume in Free Edition?
+- [ ] Ep 21: Your first job
+- [ ] Ep 22: Control flow
+- [ ] Ep 23: Triggers
+- [ ] Ep 24: Orchestrating FreshCart end to end
+- [ ] P4: Practice questions, Lakeflow Jobs
+
+## Week 8: Jan 11-17. CI/CD
+
+- [ ] Test first: Git folder connects to GitHub; `databricks auth login` and `bundle deploy` work against Free Edition
+- [ ] Ep 25: Git folders
+- [ ] Ep 26: Declarative Automation Bundles, part 1
+- [ ] Ep 27: DABs part 2, dev/test/prod
+- [ ] Ep 28: Automated CI/CD
+- [ ] P5: Practice questions, CI/CD
+
+## Week 9: Jan 18-24. Troubleshooting and optimization
+
+- [ ] Ep 29: Monitoring jobs and pipelines
+- [ ] Ep 30: Reading the Spark UI (local lab)
+- [ ] Ep 31: Liquid Clustering and predictive optimization
+- [ ] Ep 32: Debugging failures
+- [ ] P6: Practice questions, Troubleshooting
+
+## Week 10: Jan 25-31. Governance
+
+- [ ] Test first: groups, service principals, row filters, column masks and ABAC in Free Edition
+- [ ] Re-read the exam guide and note anything that changed
+- [ ] Ep 33: Managed vs external tables
+- [ ] Ep 34: GRANT, REVOKE, DENY
+- [ ] Ep 35: Row filters and column masks
+- [ ] Ep 36: ABAC policies
+- [ ] P7: Practice questions, Governance
+
+## Week 11: Feb 1-7. Exam
+
+- [ ] Ep 37: The 10 official sample-question topics
+- [ ] Ep 38: Full mock exam and strategy
+- [ ] Run the Kryterion system check on the exam computer and network
+- [ ] Ready-to-book checklist below is all ticked
+- [ ] **Sit the exam**
+- [ ] Ep 39: Exam day at home (the experience, never the questions)
+
+## Ready for the exam
+
+- [ ] Every lab rebuilt from a blank notebook without notes
+- [ ] All sample questions in the exam guide answered correctly, with the reason each wrong option is wrong
+- [ ] 80% or better on two different practice tests written for the May 2026 version
+- [ ] Each of the 7 sections explained out loud in two minutes without notes
+- [ ] Exam guide re-read within the last two weeks
+
+## Scores
+
+| Date | Test | Score | Weakest section |
+|---|---|---|---|
+| | | | |

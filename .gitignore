@@ -1,0 +1,30 @@
+# Generated data and local Spark output
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Databricks
+.databricks/
+.bundle/
+
+# Secrets: never commit these
+.databrickscfg
+.env
+*.pat
+
+# Video working files
+*.mp4
+*.mov
+*.mkv
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
