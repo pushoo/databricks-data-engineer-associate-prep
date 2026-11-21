@@ -1,0 +1,95 @@
+# Episodes
+
+All 46 videos in order. When you start a video, create a folder for it here (for example `episodes/ep07-copy-into/`), copy [the episode template](../docs/episode-template.md) into it as `outline.md`, and keep its notebooks and slides there. Paste the link in the last column when it is published. What to show on screen is in [PLAN.md](../PLAN.md#6-the-playlist).
+
+
+## Module 0: Start here
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 1 | The 2026 exam explained | Slides |  | |
+| Ep 2 | Two labs and the FreshCart project | Free Edition + Local | [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
+
+## Module 1: Databricks Intelligence Platform (6%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides |  | |
+| Ep 4 | Delta Lake hands-on | Free Edition | [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | |
+| Ep 5 | Choosing compute | Free Edition + Slides |  | |
+| P1 | Practice questions: Platform | Slides | [`practice-questions/01-platform.md`](../practice-questions/01-platform.md) | |
+
+## Module 2: Data Ingestion and Loading (21%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 6 | Ingestion patterns: batch, streaming, incremental | Free Edition |  | |
+| Ep 7 | COPY INTO | Free Edition |  | |
+| Ep 8 | Auto Loader basics | Free Edition |  | |
+| Ep 9 | Auto Loader schema enforcement and evolution | Free Edition |  | |
+| Ep 10 | JSON and nested data into Delta | Free Edition |  | |
+| Ep 11 | Lakeflow Connect: standard vs managed connectors | Slides |  | |
+| Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition |  | |
+| P2 | Practice questions: Ingestion and Loading | Slides | [`practice-questions/02-ingestion.md`](../practice-questions/02-ingestion.md) | |
+
+## Module 3: Data Transformation and Modeling (22%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 13 | Bronze to silver: cleaning data | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
+| Ep 14 | Columns, rows and arrays | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
+| Ep 15 | Joins and unions | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
+| Ep 16 | Deduplication and aggregation | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
+| Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition |  | |
+| Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition |  | |
+| Ep 19 | Data quality checks | Free Edition |  | |
+| Ep 20 | Spark tuning parameters | Free Edition + Local | [`local-lab/04_spark_settings.py`](../local-lab/04_spark_settings.py) | |
+| P3 | Practice questions: Transformation and Modeling | Slides | [`practice-questions/03-transformation.md`](../practice-questions/03-transformation.md) | |
+
+## Module 4: Working with Lakeflow Jobs (16%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 21 | Your first job: tasks and the DAG | Free Edition |  | |
+| Ep 22 | Control flow | Free Edition |  | |
+| Ep 23 | Triggers | Free Edition |  | |
+| Ep 24 | Orchestrating FreshCart end to end | Free Edition |  | |
+| P4 | Practice questions: Lakeflow Jobs | Slides | [`practice-questions/04-lakeflow-jobs.md`](../practice-questions/04-lakeflow-jobs.md) | |
+
+## Module 5: Implementing CI/CD (10%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 25 | Git folders | Free Edition + GitHub |  | |
+| Ep 26 | Declarative Automation Bundles, part 1 | Free Edition + terminal |  | |
+| Ep 27 | DABs part 2: one codebase for dev, test and prod | Free Edition + terminal |  | |
+| Ep 28 | Automated CI/CD | GitHub |  | |
+| P5 | Practice questions: CI/CD | Slides | [`practice-questions/05-cicd.md`](../practice-questions/05-cicd.md) | |
+
+## Module 6: Troubleshooting, Monitoring and Optimization (10%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 29 | Monitoring jobs and pipelines | Free Edition |  | |
+| Ep 30 | Reading the Spark UI: skew, shuffle, spill | Local + Free Edition | [`local-lab/03_spark_ui_skew.py`](../local-lab/03_spark_ui_skew.py) | |
+| Ep 31 | Liquid Clustering and predictive optimization | Free Edition |  | |
+| Ep 32 | Debugging failures | Slides |  | |
+| P6 | Practice questions: Troubleshooting, Monitoring and Optimization | Slides | [`practice-questions/06-troubleshooting.md`](../practice-questions/06-troubleshooting.md) | |
+
+## Module 7: Governance and Security (15%)
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 33 | Managed vs external tables | Free Edition + Slides |  | |
+| Ep 34 | GRANT, REVOKE, DENY | Free Edition |  | |
+| Ep 35 | Row filters and column masks | Free Edition |  | |
+| Ep 36 | ABAC policies | Free Edition or Slides |  | |
+| P7 | Practice questions: Governance and Security | Slides | [`practice-questions/07-governance.md`](../practice-questions/07-governance.md) | |
+
+## Module 8: Exam readiness
+
+| Video | Title | Lab | Starter material | Published link |
+|---|---|---|---|---|
+| Ep 37 | The 10 official sample-question topics, explained | Slides |  | |
+| Ep 38 | Full mock exam and strategy | Slides |  | |
+| Ep 39 | Exam day at home: setup, check-in, result | Camera |  | |
