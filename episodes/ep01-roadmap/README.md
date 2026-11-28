@@ -1,12 +1,12 @@
 # Episode 1: the 2026 roadmap
 
-**Status:** script and edit plan written on 27 November 2026. Not recorded yet.
+**Status:** narration recorded in your cloned voice, b-roll and two logos downloaded (27 November 2026). Still to do: screen recordings, evidence screenshots, slides and the edit.
 
 | | |
 |---|---|
 | Working title | Databricks Data Engineer Associate 2026: The Complete Free Roadmap (Why, Plan, Laptop Lab) |
 | Alternative titles | How to Pass the Databricks Data Engineer Associate in 2026 (Free Roadmap + Laptop Lab). The strongest search match, best used once you have passed. / I Sit the Databricks Data Engineer Associate Exam in 11 Weeks. Here Is My Plan |
-| Length | Target 8 to 10 minutes. The script estimates at 7:25 before real typing time |
+| Length | The narration runs 6:03. With screen-recording holds, about 7 minutes |
 | Covers | Why take the exam, who it is for, the exam in one minute, a five-step plan, and a first run of the laptop lab |
 | Lab | Slides and b-roll, then the local lab on your laptop. Free Edition appears for a few seconds only; Episode 2 sets it up |
 | Old names to mention | Delta Live Tables, Workflows, Repos |
@@ -19,19 +19,19 @@ The first plan opened with "The 2026 exam explained". The YouTube check in [docs
 ## How to produce it
 
 1. Do the checks in the list below.
-2. Record the voice from script.md, one line at a time.
+2. Voice: done. ep01_narration.mp3, with ep01_words.json (word timings) and ep01_rows.csv (line timings), is on the Mac in Movies/Databricks DE Associate/Ep01/voice.
 3. Record the three screen recordings (R1 to R3 in the edit plan).
-4. Capture the evidence screenshots and download the b-roll.
+4. Capture the evidence screenshots. The b-roll and logos are downloaded; the list is in edit-plan.md.
 5. Edit to the voice, row by row, then re-time the chapters below.
 
 ## Before you record
 
 - [ ] **Make the repo public.** The video sends viewers to it three times.
 - [ ] Run the local lab once on your own machine. Script 01 and the Delta mode of script 02 have not been run yet (see local-lab/README.md). If the Delta download fails, add --format parquet to script 02.
-- [ ] Read the three numbers from your own run of script 02. The script says 618 rows in, 600 out, 18 duplicates, which is what three batches of 200 orders with 6 duplicates each should give. Change line 51 if your run differs.
+- [ ] Read the three numbers from your own run of script 02. The script says 618 rows in, 600 out, 18 duplicates, which is what three batches of 200 orders with 6 duplicates each should give. The narration already says these numbers, so a different result means re-voicing line 51.
 - [ ] Open the Spark UI from script 03 and find the skewed stage before you record it.
 - [ ] Decide on the festival line (row 12): keep it only if you publish before 8 December 2026.
-- [ ] Decide on the two third-party captures (rows 8 and 27) and the logos (rows 41 and 44).
+- [ ] Decide on the two third-party captures (rows 8 and 27). The Azure and Databricks logos are approved; Apache Spark and Delta Lake (row 44) are text for now.
 - [ ] No token, email address or workspace URL anywhere on screen.
 
 ## Facts in the script and where they come from
@@ -63,13 +63,13 @@ Check each one again on the day you record. These pages change.
 
     Chapters
     0:00 Is it worth it?
-    0:35 Why it matters
-    1:25 Who should take it
-    2:06 The exam in 60 seconds
-    3:01 The five-step plan
-    4:10 Two free labs
-    4:49 Laptop lab walkthrough
-    6:48 Recap and next episode
+    0:27 Why it matters
+    1:14 Who should take it
+    1:53 The exam in 60 seconds
+    2:49 The five-step plan
+    3:48 Two free labs
+    4:17 Laptop lab walkthrough
+    5:43 Recap and next episode
 
     Links
     Repo with the plan, tracker and lab scripts: https://github.com/pushoo/databricks-data-engineer-associate-prep
@@ -81,7 +81,7 @@ Check each one again on the day you record. These pages change.
     Independent series. Not affiliated with or endorsed by Databricks. No real exam questions are used anywhere in this playlist.
     Recorded: <date>
 
-The chapter times are estimates from the script. Replace them with the real ones after the edit.
+The chapter times are positions in the narration audio. Replace them after the edit, because the screen recordings push the later chapters back.
 
 ## Pinned comment
 
