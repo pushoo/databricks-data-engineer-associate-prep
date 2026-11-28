@@ -94,3 +94,21 @@ typed_state = "/Volumes/freshcart/raw/checkpoints/orders_typed"
 
 # MAGIC %sql
 # MAGIC DESCRIBE freshcart.bronze.orders_typed
+
+# COMMAND ----------
+
+# MAGIC %md
+# MAGIC ### File detection modes (added 28 Nov 2026, exam objective)
+# MAGIC
+# MAGIC | Mode | How it finds new files | Setup | When |
+# MAGIC |---|---|---|---|
+# MAGIC | Directory listing (default) | Lists the input folder on every run | None beyond read access | Small to medium folders, quick start |
+# MAGIC | File notification | Reads cloud storage events from a queue | Cloud permissions, or file events on a Unity Catalog external location | Large folders, many files; Databricks recommends it with file events |
+# MAGIC
+# MAGIC You can switch modes across restarts and keep exactly-once processing. The options are shown below for reference only:
+# MAGIC Free Edition reads from a managed volume, so this notebook stays on directory listing.
+# MAGIC
+# MAGIC ```python
+# MAGIC .option("cloudFiles.useManagedFileEvents", "true")   # file notification with file events (recommended)
+# MAGIC .option("cloudFiles.useNotifications", "true")       # classic file notification mode
+# MAGIC ```
