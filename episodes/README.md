@@ -1,13 +1,13 @@
 # Episodes
 
-All 46 videos in order. When you start a video, create a folder for it here (for example `episodes/ep07-copy-into/`), copy [the episode template](../docs/episode-template.md) into it as `outline.md`, and keep its notebooks and slides there. Paste the link in the last column when it is published. What to show on screen is in [PLAN.md](../PLAN.md#6-the-playlist).
+All 46 videos in order. When you start a video, create a folder for it here (for example `episodes/ep07-copy-into/`), copy [the episode template](../docs/episode-template.md) into it as `outline.md`, and keep its notebooks and slides there. Every video also gets a `script.md` for its scripted parts and an `edit-plan.md`, in the style set out in [docs/video-style.md](../docs/video-style.md); [ep01-roadmap](ep01-roadmap/README.md) is the worked example. Paste the link in the last column when it is published. What to show on screen is in [PLAN.md](../PLAN.md#6-the-playlist).
 
 
 ## Module 0: Start here
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 1 | The 2026 exam explained | Slides |  | |
+| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan | |
 | Ep 2 | Two labs and the FreshCart project | Free Edition + Local | [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
 
 ## Module 1: Databricks Intelligence Platform (6%)
