@@ -2,9 +2,9 @@
 
 **Working title:** Databricks Data Engineer Associate 2026: The Complete Free Roadmap (Why, Plan, Laptop Lab)
 
-954 words, about 7:25 at 145 words per minute including screen-recording time. Numbers are written the way they are spoken. One line is one shot in [edit-plan.md](edit-plan.md), so pause briefly between lines and the editor can cut on the gaps.
+954 words. Recorded on 27 November 2026 in your cloned voice (ElevenLabs, Multilingual v2); the audio runs 6:03 and is on the Mac in Movies/Databricks DE Associate/Ep01/voice. One line is one shot in [edit-plan.md](edit-plan.md). The time after each heading is where that section starts in the audio.
 
-Say it in your own words where a line does not sound like you, but keep the facts and numbers as written, or update the edit plan to match.
+In the recording, CI/CD in line 26 is spoken as the four letters. To change any line, re-voice only that line and splice it in.
 
 ## 1. Cold open (0:00)
 
@@ -18,7 +18,7 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 5. In this video: who should take it, what is on the twenty twenty-six exam, a five-step plan that needs no paid course, and a lab you can run on your own laptop today.
 
-## 2. Why it matters (0:35)
+## 2. Why it matters (0:27)
 
 6. First, the evidence. This is Databricks' own announcement from August.
 
@@ -30,13 +30,13 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 10. The skill is in demand. The certificate is how you prove it on paper.
 
-## 3. Title and one quick thing (1:03)
+## 3. Title and one quick thing (0:55)
 
 11. This is episode one of a free, independent playlist that covers every objective of the twenty twenty-six exam. Let's build your roadmap.
 
 12. One quick thing. Until December eighth, Databricks is running a learning festival. Finish four self-paced courses and you get fifty percent off the exam. The link is in the description. *(Optional line: cut it if the video goes out after 8 December 2026.)*
 
-## 4. Is it for you? (1:25)
+## 4. Is it for you? (1:14)
 
 13. So who is this for? Take it if you are a data analyst or SQL developer moving into data engineering.
 
@@ -50,7 +50,7 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 18. That is why this whole playlist builds one project: an online grocery store called FreshCart.
 
-## 5. The exam in 60 seconds (2:06)
+## 5. The exam in 60 seconds (1:53)
 
 19. Here is the exam in sixty seconds.
 
@@ -74,7 +74,7 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 29. Learn the new names. I will say both in every episode.
 
-## 6. The five-step plan (3:01)
+## 6. The five-step plan (2:49)
 
 30. So how do you prepare? Five steps.
 
@@ -96,7 +96,7 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 39. Give it about eleven weeks of steady evenings. The week-by-week plan is free on GitHub, linked below.
 
-## 7. Two free labs (4:10)
+## 7. Two free labs (3:48)
 
 40. Now the hands-on part. You need two labs, and both are free.
 
@@ -134,7 +134,7 @@ Say it in your own words where a line does not sound like you, but keep the fact
 
 57. What the laptop cannot do: Auto Loader, Lakeflow Jobs, and Unity Catalog permissions. Those exist only in Databricks, so we will do them in Free Edition.
 
-## 8. Close (6:48)
+## 8. Close (5:43)
 
 58. So that is the roadmap. Know why you are doing it. Follow the five steps. Build in two free labs.
 
