@@ -1,6 +1,6 @@
 # Episode 1: the 2026 roadmap
 
-**Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. A v2 with one re-voiced line (row 41, see below) is beside it as Ep01_roadmap_full_cut_v2.mp4. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
+**Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. The current file is Ep01_roadmap_full_cut_v3.mp4: it has the re-voiced row 41 and the default Delta command in row 49 (both described below). v1 and v2 are beside it. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
 
 Five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
 
@@ -69,9 +69,11 @@ Rows 40 to 60 were built on 28 November 2026 without a laptop recording.
 
 Open points before publishing:
 
-- [ ] Row 48 says the one package brings Delta Lake with it, and row 49 then runs with --format parquet. Either record your own default run and swap the terminal shot, or keep it and say why in the pinned comment.
+- [x] Row 49 used to show --format parquet. v3 shows the default command (see the Delta run below).
 - [x] Row 41 said "with no time limit". The Free Edition docs do not say that; they say it is a no-cost offering, and that accounts inactive for a prolonged period may be deleted. On 28 November 2026 the line was re-voiced as "a real workspace in your browser, at no cost" (one take, 81 credits) and spliced into the same slot, so nothing else moved. Audio: ep01_narration_v2.mp3 with ep01_words_v2.json and ep01_rows_v2.csv. Listen to 3:52 in v2 and keep v1 if the splice is audible.
-- [ ] The default Delta run still has not been done. The cloud workspace that built the cut is not allowed to reach Maven Central, so the Delta jars cannot be downloaded there. Run script 02 once on your laptop without --format parquet.
+- [x] The default Delta mode of script 02 was run on 28 November 2026 (PySpark 4.2.0, delta-spark 4.4.1, with the Delta jars supplied from a local folder instead of the Maven download) and printed the same numbers as the parquet run. v3 therefore shows the command without --format parquet. Script 01 ran too.
+- [ ] Found on the way: if you run script 02 with --format parquet and later in Delta mode, the Delta run fails with DELTA_CREATE_TABLE_WITH_NON_EMPTY_LOCATION, because the old parquet folders are still in local-lab/spark-warehouse. Delete that folder between the two. Worth a line in local-lab/README.md.
+- [ ] Still not done by anyone: the first-run Maven download itself, on a normal laptop. Run script 02 once on yours.
 - [ ] Row 46 shows the repo URL. The repo is still private.
 - [ ] Listen to the whole narration for the accent. Nobody has checked it beyond the first 55-second test.
 
