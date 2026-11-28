@@ -7,16 +7,16 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; full cut v1 rendered | |
+| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; full cut v3 rendered | |
 | Ep 2 | Free Edition setup and the FreshCart project | Free Edition | [`ep02-free-edition/`](ep02-free-edition/README.md): script and edit plan; [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
 
 ## Module 1: Databricks Intelligence Platform (6%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script and edit plan | |
-| Ep 4 | Delta Lake hands-on | Free Edition | [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | |
-| Ep 5 | Choosing compute | Free Edition + Slides |  | |
+| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script, edit plan, narration, first cut | |
+| Ep 4 | Delta Lake hands-on | Free Edition or local Delta | [`ep04-delta-lake-hands-on/`](ep04-delta-lake-hands-on/README.md): script, edit plan, narration, first cut; [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | |
+| Ep 5 | Choosing compute | Free Edition + Slides | [`ep05-choosing-compute/`](ep05-choosing-compute/README.md): script, edit plan, narration, first cut | |
 | P1 | Practice questions: Platform | Slides | [`practice-questions/01-platform.md`](../practice-questions/01-platform.md) | |
 
 ## Module 2: Data Ingestion and Loading (21%)
