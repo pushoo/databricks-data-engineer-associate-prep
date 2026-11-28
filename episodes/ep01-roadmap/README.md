@@ -1,6 +1,6 @@
 # Episode 1: the 2026 roadmap
 
-**Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
+**Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. A v2 with one re-voiced line (row 41, see below) is beside it as Ep01_roadmap_full_cut_v2.mp4. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
 
 Five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
 
@@ -53,7 +53,7 @@ Check each one again on the day you record. These pages change.
 | 27 | Many of the most-watched courses predate the rebuild | docs/youtube-research.md |
 | 28 | The three renames | PLAN.md section 2; confirm each in the docs |
 | 32 | The guide recommends five self-paced Academy courses | August 2026 exam guide. Not checked: whether they are free for every account, so the script does not say "free" here |
-| 41 | Free Edition has no time limit | PLAN.md section 4. Confirm the wording on the Free Edition docs page |
+| 41 | v2: Free Edition is available at no cost. (v1 said "no time limit", which the docs do not state) | Free Edition limitations page |
 | 42 | Free Edition is serverless only; no Spark UI there | Free Edition limitations page; PLAN.md section 4 |
 | 51 | 618 rows, 600 rows, 18 duplicates | Confirmed by a run on 28 November 2026 in a Linux workspace: three batches, script 02 with --format parquet, PySpark 4.3.0. The Delta mode has still not been run |
 
@@ -70,7 +70,8 @@ Rows 40 to 60 were built on 28 November 2026 without a laptop recording.
 Open points before publishing:
 
 - [ ] Row 48 says the one package brings Delta Lake with it, and row 49 then runs with --format parquet. Either record your own default run and swap the terminal shot, or keep it and say why in the pinned comment.
-- [ ] Row 41 says "with no time limit". The Free Edition page I captured says no cost, serverless only and quota limited; it does not use those words. Confirm or re-voice that line.
+- [x] Row 41 said "with no time limit". The Free Edition docs do not say that; they say it is a no-cost offering, and that accounts inactive for a prolonged period may be deleted. On 28 November 2026 the line was re-voiced as "a real workspace in your browser, at no cost" (one take, 81 credits) and spliced into the same slot, so nothing else moved. Audio: ep01_narration_v2.mp3 with ep01_words_v2.json and ep01_rows_v2.csv. Listen to 3:52 in v2 and keep v1 if the splice is audible.
+- [ ] The default Delta run still has not been done. The cloud workspace that built the cut is not allowed to reach Maven Central, so the Delta jars cannot be downloaded there. Run script 02 once on your laptop without --format parquet.
 - [ ] Row 46 shows the repo URL. The repo is still private.
 - [ ] Listen to the whole narration for the accent. Nobody has checked it beyond the first 55-second test.
 
