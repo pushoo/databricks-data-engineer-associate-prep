@@ -161,6 +161,18 @@ You approved the Azure and Databricks logos on 27 November 2026. Both files come
 
 Apache Spark and Delta Lake (row 44) appear as text until you decide on their logos.
 
+### How full cut v1 covered R1 to R3
+
+None of the three was recorded. Full cut v1 (28 November 2026) uses these instead:
+
+| Shot | What the cut shows | Rows |
+|---|---|---|
+| R1 | A capture of the public Free Edition page on databricks.com | 41 |
+| R2 | A drawn terminal. Commands and output lines are copied from a real run in a Linux workspace; script 02 ran with --format parquet | 46 to 49, 51, 53 |
+| R3 | Real Spark UI screenshots from that run of script 03: the Jobs page and the Summary Metrics of stage 5 | 54, 55 |
+
+The run output and the two Spark UI screenshots are on the Mac in Movies/Databricks DE Associate/Ep01/footage. The scene file for rows 39 to 60 is in Movies/Databricks DE Associate/_build/ep01_scenes_rows39-60.html.
+
 ## Rhythm check
 
 - Fast sections (rows 1 to 44 and 58 to 60) change picture every 3 to 6 seconds, and no block repeats back to back except list slides that hold while bullets appear (13 to 15, 25 to 26).
