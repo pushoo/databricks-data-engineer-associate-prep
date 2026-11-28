@@ -100,7 +100,7 @@ In the recording, CI/CD in line 26 is spoken as the four letters. To change any 
 
 40. Now the hands-on part. You need two labs, and both are free.
 
-41. Lab one is Databricks Free Edition: a real workspace in your browser, with no time limit.
+41. Lab one is Databricks Free Edition: a real workspace in your browser, at no cost.
 
 42. We will build almost everything there. But it is serverless only, so a few exam topics cannot be shown. The Spark UI is one of them.
 
