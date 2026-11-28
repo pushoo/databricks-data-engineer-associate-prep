@@ -24,8 +24,8 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 - [ ] Install OBS Studio; record and delete a two-minute test
 - [ ] Academy courses 1 and 2
 - [ ] Make the repo public before Ep 1 goes out (the video sends viewers to it)
-- [ ] Ep 1: The 2026 roadmap. Script and edit plan are ready in [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md); work through its checklist first
-- [ ] Ep 2: Two labs and the FreshCart project
+- [ ] Ep 1: The 2026 roadmap. Narration and a first cut of 0:00 to 3:48 are done; the rest needs three screen recordings. See [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md)
+- [ ] Ep 2: Free Edition setup and the FreshCart project. Script, edit plan and narration are ready in [episodes/ep02-free-edition](episodes/ep02-free-edition/README.md); it needs three screen recordings from Free Edition
 
 ## Week 2: Nov 30-Dec 6. Platform
 
