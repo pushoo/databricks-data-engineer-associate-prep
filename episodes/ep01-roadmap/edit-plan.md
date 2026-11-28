@@ -96,25 +96,25 @@ Square brackets in the on-screen text column mark the word that sits in a colour
 
 ### B-roll (downloaded)
 
-All 13 clips come from Pexels at 1080p and were downloaded on 27 November 2026. The Pexels licence allows free use with no credit required; it does not allow showing identifiable people in a bad light or implying that they endorse anything. Each clip was chosen from its thumbnail, so watch each one once for brand logos or readable screens before you use it.
+All 13 clips come from Pexels and were downloaded on 27 November 2026. The Pexels licence allows free use with no credit required; it does not allow showing identifiable people in a bad light or implying that they endorse anything. Three frames of each clip (start, middle, end) were checked for content, logos and readable screens; the table notes what to watch for. The first team-meeting clip was swapped because the people in it looked distressed.
 
-The browser saved the files to the Mac's Downloads folder with these names. Their home is Movies/Databricks DE Associate/Ep01/broll.
+The files are on the Mac in Movies/Databricks DE Associate/Ep01/broll. Most clips are 1080p; two are 720p.
 
 | ID | File | What it shows | Length | By | Pexels page | Rows |
 |---|---|---|---|---|---|---|
-| B1 | dbx-ep01_B01_server-room_pexels-5028622.mp4 | Server racks with cabling | 0:32 | ALL IZ Well | https://www.pexels.com/video/database-storage-of-a-server-5028622/ | 1 |
+| B1 | dbx-ep01_B01_server-room_pexels-5028622.mp4 | Server racks with cabling. Small equipment labels are visible, so keep it dimmed | 0:32 | ALL IZ Well | https://www.pexels.com/video/database-storage-of-a-server-5028622/ | 1 |
 | B2 | dbx-ep01_B02_engineers-office_pexels-6803583.mp4 | Open-plan office, a team working at desks | 0:30 | cottonbro studio | https://www.pexels.com/video/four-men-working-in-an-office-6803583/ | 3 |
 | B3 | dbx-ep01_B03_studying-night_pexels-15198034.mp4 | Person at a laptop in a dark room, taking notes | 0:26 | khanhhoangminh | https://www.pexels.com/video/a-person-taking-notes-and-using-a-laptop-15198034/ | 4 |
-| B4 | dbx-ep01_B04_interview_pexels-7643457.mp4 | Two people across a table in a job interview | 0:23 | MART PRODUCTION | https://www.pexels.com/video/a-man-hired-an-applicant-7643457/ | 10 |
-| B5 | dbx-ep01_B05_team-meeting_pexels-7692854.mp4 | Four colleagues gathered around a laptop | 0:21 | Yan Krukau | https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/ | 16 |
+| B4 | dbx-ep01_B04_interview_pexels-7643457.mp4 | Two people across a table in a job interview. Use only the opening seconds: later one of them leaves the frame | 0:23 | MART PRODUCTION | https://www.pexels.com/video/a-man-hired-an-applicant-7643457/ | 10 |
+| B5 | dbx-ep01_B05_team-meeting_pexels-3246669.mp4 | Man leading a team meeting at a table | 0:15 | See the Pexels page | https://www.pexels.com/video/people-in-a-business-meeting-discussing-about-data-and-charts-on-the-table-3246669/ | 16 |
 | B6 | dbx-ep01_B06_grocery-app_pexels-5802035.mp4 | Hands holding a phone over a bag of groceries (FreshCart motif) | 0:09 | Ivan S | https://www.pexels.com/video/close-up-video-of-a-person-using-cellphone-5802035/ | 18 |
-| B7 | dbx-ep01_B07_focused-laptop_pexels-6828871.mp4 | Man working at a laptop, over the shoulder | 0:09 | Kampus Production | https://www.pexels.com/video/a-man-working-on-a-laptop-6828871/ | 20 |
+| B7 | dbx-ep01_B07_focused-laptop_pexels-6828871.mp4 | Man working at a laptop, over the shoulder. 720p | 0:09 | Kampus Production | https://www.pexels.com/video/a-man-working-on-a-laptop-6828871/ | 20 |
 | B8 | dbx-ep01_B08_checklist_pexels-36328716.mp4 | Notebook with a checklist and sticky notes | 0:12 | Jakub Zerdzicki | https://www.pexels.com/video/organized-to-do-and-completion-checklist-36328716/ | 30 |
 | B9 | dbx-ep01_B09_typing-code_pexels-5495845.mp4 | Hands typing on a laptop, seen from above | 0:21 | Pavel Danilyuk | https://www.pexels.com/video/a-person-using-his-laptop-for-programming-5495845/ | 33 |
 | B10 | dbx-ep01_B10_whiteboard_pexels-7692932.mp4 | Man presenting at a whiteboard to a team | 0:16 | Yan Krukau | https://www.pexels.com/video/man-presenting-on-a-meeting-7692932/ | 35 |
 | B10b | dbx-ep01_B10b_colleagues-laptop_pexels-6913865.mp4 | Two colleagues looking at a laptop | 0:26 | See the Pexels page | https://www.pexels.com/video/colleagues-working-and-discussing-ideas-6913865/ | 35 |
 | B11 | dbx-ep01_B11_laptop-coffee_pexels-4316098.mp4 | Laptop and a cup of coffee on a desk | 0:34 | Engin Akyurt | https://www.pexels.com/video/a-cup-of-coffee-on-the-table-4316098/ | 52 |
-| B12 | dbx-ep01_B12_grocery-door_pexels-7362611.mp4 | Bag of groceries left at a front door (FreshCart motif) | 0:08 | RDNE Stock project | https://www.pexels.com/video/grocery-delivery-left-at-the-door-7362611/ | 59, 60 |
+| B12 | dbx-ep01_B12_grocery-door_pexels-7362611.mp4 | Bag of groceries left at a front door (FreshCart motif). 720p, and one jar label is readable, so dim or crop it | 0:08 | RDNE Stock project | https://www.pexels.com/video/grocery-delivery-left-at-the-door-7362611/ | 59, 60 |
 
 ### Evidence screenshots to capture
 
@@ -157,7 +157,7 @@ Capture on the day you edit. Dim the page except the highlighted line and add th
 
 ### Logos
 
-You approved the Azure and Databricks logos on 27 November 2026. Both files come from the owners' own sites and were saved to Downloads: dbx-ep01_logo_databricks_dark-text.svg from the databricks.com page header (red mark with a black wordmark, so show it on a white tile), and dbx-ep01_logo_azure.svg from Microsoft Learn. Use them unaltered, and only to name the product. Rows: 9 (both) and 41 (Databricks). Their home is Movies/Databricks DE Associate/Ep01/logos.
+You approved the Azure and Databricks logos on 27 November 2026. Both files come from the owners' own sites and are in Movies/Databricks DE Associate/Ep01/logos: dbx-ep01_logo_databricks_dark-text.svg from the databricks.com page header (red mark with a black wordmark, so show it on a white tile), and dbx-ep01_logo_azure.svg from Microsoft Learn. Use them unaltered, and only to name the product. Rows: 9 (both) and 41 (Databricks).
 
 Apache Spark and Delta Lake (row 44) appear as text until you decide on their logos.
 
