@@ -8,7 +8,7 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
 | Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan | |
-| Ep 2 | Two labs and the FreshCart project | Free Edition + Local | [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
+| Ep 2 | Free Edition setup and the FreshCart project | Free Edition | [`ep02-free-edition/`](ep02-free-edition/README.md): script and edit plan; [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
 
 ## Module 1: Databricks Intelligence Platform (6%)
 
