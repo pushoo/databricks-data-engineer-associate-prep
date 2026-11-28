@@ -30,7 +30,7 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 ## Week 2: Nov 30-Dec 6. Platform
 
 - [ ] Academy courses 3 and 4
-- [ ] Ep 3: Platform architecture
+- [ ] Ep 3: Platform architecture. Script and edit plan are written in [episodes/ep03-platform-architecture](episodes/ep03-platform-architecture/README.md); not voiced, and the demo has not been run in a workspace
 - [ ] Ep 4: Delta Lake hands-on
 - [ ] Ep 5: Choosing compute
 - [ ] P1: Practice questions, Platform
