@@ -1,6 +1,6 @@
 # Episode 3: platform architecture
 
-**Status (28 November 2026):** script and edit plan written. Not voiced, not rendered. The demo has not been run in a real workspace.
+**Status (28 November 2026):** script, edit plan and narration are done, and a first cut is rendered with a labelled placeholder where the Catalog Explorer recording goes. Still to do: the two screen recordings, two evidence screenshots, the practice pauses, music and the outro. The demo has not been run in a real workspace.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | Exam section | 1. Databricks Intelligence Platform (6%) |
 | Objective | Understand the core components of the Databricks Platform, such as its architecture, Delta Lake, and Unity Catalog |
 | Lab | Slides, then Free Edition for a short Catalog Explorer demo |
-| Length | About 4 minutes of narration, about 5 minutes with the demo |
+| Length | Narration 4:06; about 5 minutes with the demo |
 | Files | [script.md](script.md), [edit-plan.md](edit-plan.md) |
 
 ## Opening question
@@ -37,7 +37,8 @@ Read on 28 November 2026. Check each one again on the day you record.
 
 - [ ] Run the demo once in Free Edition and correct rows 31 to 34 if the screens differ
 - [ ] Capture E1 and E2 (listed in edit-plan.md)
-- [ ] Voice: about 3,900 ElevenLabs credits at the rate of Episode 2
+- [x] Voice: recorded, 3,990 ElevenLabs credits
+- [ ] Listen for the accent
 - [ ] No token, email address or workspace URL visible
 
 ## After publishing
