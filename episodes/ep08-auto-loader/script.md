@@ -62,6 +62,8 @@ On serverless compute, you must set the trigger yourself. Available now is the o
 
 And for production, Databricks recommends Auto Loader inside Lakeflow pipelines, which manage the schema and checkpoint for you.
 
+One more exam point: how Auto Loader finds new files. By default, it uses directory listing. It lists the input folder on every run, and needs no extra setup. File notification mode uses cloud storage events instead. It scales better for large folders, and Databricks now recommends it, with file events turned on. You can switch modes and still load each file exactly once.
+
 Back to the question. Thousands of files an hour, and a schema that changes.
 
 Auto Loader. Answer B.
