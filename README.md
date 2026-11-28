@@ -14,6 +14,9 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 | [docs/exam-traps.md](docs/exam-traps.md) | Running revision sheet of facts the exam likes to test |
 | [docs/video-style.md](docs/video-style.md) | How every video is edited: the visual kit, colours, b-roll rules |
 | [docs/youtube-research.md](docs/youtube-research.md) | Which exam-prep videos get views, and what that changed in the plan |
+| [docs/ep11-20-research.md](docs/ep11-20-research.md) | YouTube research and the plan for Episodes 11 to 20 |
+| [docs/viewer-review-ep01-10.md](docs/viewer-review-ep01-10.md) | A viewer's review of Episodes 1 to 10, and what changed |
+| [docs/youtube-metadata.md](docs/youtube-metadata.md) | Titles, descriptions with chapters, and tags for Episodes 1 to 10 |
 | [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md) | Episode 1: narration script and shot-by-shot edit plan |
 
 ## The exam in brief
