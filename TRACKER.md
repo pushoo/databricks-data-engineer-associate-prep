@@ -40,10 +40,12 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 - [ ] **Dec 8: all four Academy courses complete**
 - [ ] Ep 6: Ingestion patterns. Edited, ready to publish. See [episodes/ep06-ingestion-patterns](episodes/ep06-ingestion-patterns/README.md)
 - [ ] Ep 7: COPY INTO. Edited, ready to publish. See [episodes/ep07-copy-into](episodes/ep07-copy-into/README.md)
-- [ ] Ep 8: Auto Loader basics. Edited, ready to publish. See [episodes/ep08-auto-loader](episodes/ep08-auto-loader/README.md)
+- [ ] Ep 8: Auto Loader basics. Edited, ready to publish (28 Nov: file detection modes segment added). See [episodes/ep08-auto-loader](episodes/ep08-auto-loader/README.md)
 - [ ] Ep 9: Auto Loader schema enforcement and evolution. Edited, ready to publish. See [episodes/ep09-schema-evolution](episodes/ep09-schema-evolution/README.md)
 
 ## Week 4: Dec 14-20. Ingestion, part 2
+
+- [ ] Before scripting Ep 11 to 20, read [docs/ep11-20-research.md](docs/ep11-20-research.md) (topic research, titles, must-include points)
 
 - [ ] Dec 14: voucher email arrives; note its expiry date here: ______
 - [ ] **Book the exam** for the week of Feb 1 (before the voucher expires)
