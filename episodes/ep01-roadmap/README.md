@@ -1,6 +1,8 @@
 # Episode 1: the 2026 roadmap
 
-**Status:** narration recorded in your cloned voice, b-roll and two logos downloaded (27 November 2026). Still to do: screen recordings, evidence screenshots, slides and the edit.
+**Status:** first cut of 0:00 to 3:48 rendered on 27 November 2026 (rows 1 to 39, everything before the labs), on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_first_cut_0-3m48.mp4. Still to do: rows 40 to 60, which need the three screen recordings, then music and the outro.
+
+In the first cut, five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
 
 | | |
 |---|---|
