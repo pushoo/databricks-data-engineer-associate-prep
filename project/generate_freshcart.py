@@ -27,6 +27,7 @@ import csv
 import json
 import os
 import random
+import sys
 from datetime import datetime, timedelta
 
 N_CUSTOMERS = 500
@@ -164,7 +165,9 @@ def generate_batch(out_dir, batch_id=1, n_orders=200):
     return written
 
 
-if __name__ == "__main__":
+# Runs only from the command line. In a notebook, sys.argv[0] is not this file,
+# so pasting the whole file into a cell just defines the functions.
+if __name__ == "__main__" and os.path.basename(sys.argv[0]) == "generate_freshcart.py":
     parser = argparse.ArgumentParser(description="Generate FreshCart raw files.")
     parser.add_argument("--out", default="data/raw", help="output folder")
     parser.add_argument("--batch", type=int, default=1, help="batch number (1, 2, 3...)")
