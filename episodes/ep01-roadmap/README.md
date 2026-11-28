@@ -1,14 +1,14 @@
 # Episode 1: the 2026 roadmap
 
-**Status:** first cut of 0:00 to 3:48 rendered on 27 November 2026 (rows 1 to 39, everything before the labs), on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_first_cut_0-3m48.mp4. Still to do: rows 40 to 60, which need the three screen recordings, then music and the outro.
+**Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
 
-In the first cut, five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
+Five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
 
 | | |
 |---|---|
 | Working title | Databricks Data Engineer Associate 2026: The Complete Free Roadmap (Why, Plan, Laptop Lab) |
 | Alternative titles | How to Pass the Databricks Data Engineer Associate in 2026 (Free Roadmap + Laptop Lab). The strongest search match, best used once you have passed. / I Sit the Databricks Data Engineer Associate Exam in 11 Weeks. Here Is My Plan |
-| Length | The narration runs 6:03. With screen-recording holds, about 7 minutes |
+| Length | 6:05 in full cut v1: the narration runs 6:03 and the picture is cut to it with no holds |
 | Covers | Why take the exam, who it is for, the exam in one minute, a five-step plan, and a first run of the laptop lab |
 | Lab | Slides and b-roll, then the local lab on your laptop. Free Edition appears for a few seconds only; Episode 2 sets it up |
 | Old names to mention | Delta Live Tables, Workflows, Repos |
@@ -22,7 +22,7 @@ The first plan opened with "The 2026 exam explained". The YouTube check in [docs
 
 1. Do the checks in the list below.
 2. Voice: done. ep01_narration.mp3, with ep01_words.json (word timings) and ep01_rows.csv (line timings), is on the Mac in Movies/Databricks DE Associate/Ep01/voice.
-3. Record the three screen recordings (R1 to R3 in the edit plan).
+3. Screen recordings R1 to R3: not recorded. Full cut v1 uses a capture of the public Free Edition page for R1, and for R2 and R3 a typeset terminal and real Spark UI screenshots from a run of the lab scripts in a Linux workspace (see "Full cut v1" below). Record them on your laptop if you want your own screen in the video.
 4. Capture the evidence screenshots. The b-roll and logos are downloaded; the list is in edit-plan.md.
 5. Edit to the voice, row by row, then re-time the chapters below.
 
@@ -55,7 +55,24 @@ Check each one again on the day you record. These pages change.
 | 32 | The guide recommends five self-paced Academy courses | August 2026 exam guide. Not checked: whether they are free for every account, so the script does not say "free" here |
 | 41 | Free Edition has no time limit | PLAN.md section 4. Confirm the wording on the Free Edition docs page |
 | 42 | Free Edition is serverless only; no Spark UI there | Free Edition limitations page; PLAN.md section 4 |
-| 51 | 618 rows, 600 rows, 18 duplicates | Worked out from the generator code, not from a run |
+| 51 | 618 rows, 600 rows, 18 duplicates | Confirmed by a run on 28 November 2026 in a Linux workspace: three batches, script 02 with --format parquet, PySpark 4.3.0. The Delta mode has still not been run |
+
+## Full cut v1: what is real and what is not
+
+Rows 40 to 60 were built on 28 November 2026 without a laptop recording.
+
+- **Rows 46 to 49, 51 and 53 (terminal).** The terminal is drawn, not recorded. The commands and the output lines are copied from a real run of the generator, script 02 and script 03 in a Linux workspace. Script 02 was run with --format parquet, because that workspace could not download the Delta Lake jars, and the video shows the command with that flag. The default Delta mode has not been run by anyone yet. The pip install step shows the command only, with no output.
+- **Rows 54 and 55 (Spark UI).** Real screenshots from that run of script 03: the Jobs page with the job named "Skewed join: orders x customers", and the Summary Metrics of stage 5, where the shuffle read is 1.3 MiB at the median and 13.5 MiB at the maximum. The Jobs page shows "User: root" and the run date; nothing personal.
+- **Row 41.** A capture of the public Free Edition page on databricks.com, not a sign-up recording.
+- **Row 42.** The quote card carries one sentence from the Free Edition limitations page, word for word.
+- **Rows 59 and 60.** A "Links in the description" card and a simple end card. There is no subscribe animation, suggested-video end screen or music yet.
+
+Open points before publishing:
+
+- [ ] Row 48 says the one package brings Delta Lake with it, and row 49 then runs with --format parquet. Either record your own default run and swap the terminal shot, or keep it and say why in the pinned comment.
+- [ ] Row 41 says "with no time limit". The Free Edition page I captured says no cost, serverless only and quota limited; it does not use those words. Confirm or re-voice that line.
+- [ ] Row 46 shows the repo URL. The repo is still private.
+- [ ] Listen to the whole narration for the accent. Nobody has checked it beyond the first 55-second test.
 
 ## YouTube description
 
@@ -83,7 +100,7 @@ Check each one again on the day you record. These pages change.
     Independent series. Not affiliated with or endorsed by Databricks. No real exam questions are used anywhere in this playlist.
     Recorded: <date>
 
-The chapter times are positions in the narration audio. Replace them after the edit, because the screen recordings push the later chapters back.
+The chapter times are positions in the narration audio. Full cut v1 is cut to the narration with no holds, so they match that file. Re-time them if you add screen recordings that push the later chapters back.
 
 ## Pinned comment
 
