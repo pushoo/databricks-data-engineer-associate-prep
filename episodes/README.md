@@ -7,27 +7,27 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; full cut v3 rendered | |
+| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; edited, ready to publish | |
 | Ep 2 | Free Edition setup and the FreshCart project | Free Edition | [`ep02-free-edition/`](ep02-free-edition/README.md): script and edit plan; [`project/generate_freshcart.py`](../project/generate_freshcart.py) | |
 
 ## Module 1: Databricks Intelligence Platform (6%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script, edit plan, narration, first cut | |
-| Ep 4 | Delta Lake hands-on | Free Edition or local Delta | [`ep04-delta-lake-hands-on/`](ep04-delta-lake-hands-on/README.md): script, edit plan, narration, first cut; [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | |
-| Ep 5 | Choosing compute | Free Edition + Slides | [`ep05-choosing-compute/`](ep05-choosing-compute/README.md): script, edit plan, narration, first cut | |
+| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script, edit plan, narration, edited with the Free Edition recording | |
+| Ep 4 | Delta Lake hands-on | Free Edition or local Delta | [`ep04-delta-lake-hands-on/`](ep04-delta-lake-hands-on/README.md): script, edit plan, narration, edited; [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | |
+| Ep 5 | Choosing compute | Free Edition + Slides | [`ep05-choosing-compute/`](ep05-choosing-compute/README.md): script, edit plan, narration, edited | |
 | P1 | Practice questions: Platform | Slides | [`practice-questions/01-platform.md`](../practice-questions/01-platform.md) | |
 
 ## Module 2: Data Ingestion and Loading (21%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 6 | Ingestion patterns: batch, streaming, incremental | Free Edition |  | |
-| Ep 7 | COPY INTO | Free Edition |  | |
-| Ep 8 | Auto Loader basics | Free Edition |  | |
-| Ep 9 | Auto Loader schema enforcement and evolution | Free Edition |  | |
-| Ep 10 | JSON and nested data into Delta | Free Edition |  | |
+| Ep 6 | Ingestion patterns: batch, streaming, incremental | Free Edition | [`ep06-ingestion-patterns/`](ep06-ingestion-patterns/README.md): notebook, script, edited | |
+| Ep 7 | COPY INTO | Free Edition | [`ep07-copy-into/`](ep07-copy-into/README.md): notebook, script, edited | |
+| Ep 8 | Auto Loader basics | Free Edition | [`ep08-auto-loader/`](ep08-auto-loader/README.md): notebook, script, edited | |
+| Ep 9 | Auto Loader schema enforcement and evolution | Free Edition | [`ep09-schema-evolution/`](ep09-schema-evolution/README.md): notebook, script, edited | |
+| Ep 10 | JSON and nested data into Delta | Free Edition | [`ep10-nested-json/`](ep10-nested-json/README.md): notebook, script, edited | |
 | Ep 11 | Lakeflow Connect: standard vs managed connectors | Slides |  | |
 | Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition |  | |
 | P2 | Practice questions: Ingestion and Loading | Slides | [`practice-questions/02-ingestion.md`](../practice-questions/02-ingestion.md) | |
