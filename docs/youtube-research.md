@@ -68,3 +68,11 @@ Related, not exam prep: "Databricks Free Edition Tutorial with End-to-End Data +
 - Roadmap and strategy videos: outcome first. "How to Pass the Databricks Data Engineer Associate in 2026 (Free Roadmap + Laptop Lab)".
 - Topic videos: topic first, as PLAN.md already says. "Auto Loader Explained | Databricks Data Engineer Associate 2026 (Ep 8)".
 - Do not claim a result you do not have yet. Until the exam is passed, say "my plan" and "roadmap", not "how I passed".
+
+## Update, 28 November 2026
+
+The searches were run again for the exam itself and for every topic in Episodes 11 to 20. The headline numbers held (freeCodeCamp 309K, The Data Master 152K, Pathfinder Analytics 97K). New since yesterday: small channels have started posting May 2026 exam-prep lessons daily, so the window for updated material is narrowing.
+
+- Topic-by-topic findings, viewer comment themes and the plan for Episodes 11 to 20: [ep11-20-research.md](ep11-20-research.md)
+- A viewer's review of Episodes 1 to 10, and what was changed because of it: [viewer-review-ep01-10.md](viewer-review-ep01-10.md)
+- Paste-ready titles, descriptions with chapters, and tags for Episodes 1 to 10: [youtube-metadata.md](youtube-metadata.md)
