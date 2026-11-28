@@ -30,24 +30,24 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 ## Week 2: Nov 30-Dec 6. Platform
 
 - [ ] Academy courses 3 and 4
-- [ ] Ep 3: Platform architecture. Narration and a first cut are done; the Catalog Explorer demo is a placeholder until it is recorded in Free Edition. See [episodes/ep03-platform-architecture](episodes/ep03-platform-architecture/README.md)
-- [ ] Ep 4: Delta Lake hands-on. Narration and a first cut with real Delta output, no placeholders. See [episodes/ep04-delta-lake-hands-on](episodes/ep04-delta-lake-hands-on/README.md)
-- [ ] Ep 5: Choosing compute. Narration and a first cut; one 6-second Free Edition shot is a placeholder. See [episodes/ep05-choosing-compute](episodes/ep05-choosing-compute/README.md)
+- [ ] Ep 3: Platform architecture. Edited with the Free Edition recording (Catalog Explorer). Ready to publish. See [episodes/ep03-platform-architecture](episodes/ep03-platform-architecture/README.md)
+- [ ] Ep 4: Delta Lake hands-on. Edited with real Delta output. Ready to publish. See [episodes/ep04-delta-lake-hands-on](episodes/ep04-delta-lake-hands-on/README.md)
+- [ ] Ep 5: Choosing compute. Edited with the Free Edition compute menus. Ready to publish. See [episodes/ep05-choosing-compute](episodes/ep05-choosing-compute/README.md)
 - [ ] P1: Practice questions, Platform
 
 ## Week 3: Dec 7-13. Ingestion, part 1
 
 - [ ] **Dec 8: all four Academy courses complete**
-- [ ] Ep 6: Ingestion patterns
-- [ ] Ep 7: COPY INTO
-- [ ] Ep 8: Auto Loader basics
-- [ ] Ep 9: Auto Loader schema enforcement and evolution
+- [ ] Ep 6: Ingestion patterns. Edited, ready to publish. See [episodes/ep06-ingestion-patterns](episodes/ep06-ingestion-patterns/README.md)
+- [ ] Ep 7: COPY INTO. Edited, ready to publish. See [episodes/ep07-copy-into](episodes/ep07-copy-into/README.md)
+- [ ] Ep 8: Auto Loader basics. Edited, ready to publish. See [episodes/ep08-auto-loader](episodes/ep08-auto-loader/README.md)
+- [ ] Ep 9: Auto Loader schema enforcement and evolution. Edited, ready to publish. See [episodes/ep09-schema-evolution](episodes/ep09-schema-evolution/README.md)
 
 ## Week 4: Dec 14-20. Ingestion, part 2
 
 - [ ] Dec 14: voucher email arrives; note its expiry date here: ______
 - [ ] **Book the exam** for the week of Feb 1 (before the voucher expires)
-- [ ] Ep 10: JSON and nested data
+- [ ] Ep 10: JSON and nested data. Edited, ready to publish. See [episodes/ep10-nested-json](episodes/ep10-nested-json/README.md)
 - [ ] Ep 11: Lakeflow Connect
 - [ ] Ep 12: JDBC, ODBC, REST and choosing the right tool
 - [ ] P2: Practice questions, Ingestion
