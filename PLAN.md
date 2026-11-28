@@ -2,7 +2,7 @@
 
 A plan for a YouTube playlist that covers every objective of the current exam, built so that making each video is also how you study for it.
 
-Researched 21 November 2026 against the official exam page, the August 2026 exam guide, the certification FAQ and the Databricks docs. Links are in [Sources](#sources). Re-read the exam guide two weeks before your exam date; Databricks itself advises this because the guide changes.
+Researched 21 November 2026 against the official exam page, the August 2026 exam guide, the certification FAQ and the Databricks docs. Updated 27 November 2026: Episode 1 was re-planned after a check of which exam-prep videos get views ([docs/youtube-research.md](docs/youtube-research.md)), and the edit style for every video is now set out in [docs/video-style.md](docs/video-style.md). Links are in [Sources](#sources). Re-read the exam guide two weeks before your exam date; Databricks itself advises this because the guide changes.
 
 One caveat up front: no playlist can guarantee a pass. What this plan does guarantee is coverage. Every objective in the exam guide maps to at least one episode with a hands-on lab, the episode count per section follows the exam weights, and every section ends with a practice-question video.
 
@@ -195,14 +195,14 @@ Keep everything in one GitHub repo with a folder per episode, and make it public
 
 ## 6. The playlist
 
-Target 10 to 15 minutes per episode. Each module ends with a practice-question video (P1 to P7) that keeps its own numbering, so the episode numbers stay stable. "Lab" says where you record: **FE** = Free Edition, **Local** = PySpark on your laptop, **Slides** = diagram and docs walkthrough.
+Target 10 to 15 minutes per episode; Episode 1 is a faster roadmap video of about 8 minutes. Each module ends with a practice-question video (P1 to P7) that keeps its own numbering, so the episode numbers stay stable. "Lab" says where you record: **FE** = Free Edition, **Local** = PySpark on your laptop, **Slides** = diagram and docs walkthrough.
 
 ### Module 0: Start here
 
 | Ep | Video | On screen | Lab |
 |---|---|---|---|
-| 1 | The 2026 exam explained: format, 7 sections, what changed, how this playlist works | Exam page and exam guide walkthrough; the weights table; your study schedule | Slides |
-| 2 | Two labs and the FreshCart project | Free Edition sign-up and tour; catalog, schema and volume; run the data generator; install the local Spark lab and say what each lab is for | FE + Local |
+| 1 | The 2026 roadmap: why take the exam, who it is for, the exam in one minute, a five-step plan, and a first run of the laptop lab | Scripted line by line and edited in the fast style: evidence screenshots, b-roll, the weights chart, then the local lab running FreshCart. Script and edit plan: [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md) | Slides + Local |
+| 2 | Two labs and the FreshCart project | Free Edition sign-up and tour; catalog, schema and volume; run the data generator in a notebook; recap the local lab from Episode 1 in one minute and say what each lab is for; the old and new product names | FE + Local |
 
 ### Module 1: Databricks Intelligence Platform (6%)
 
@@ -373,6 +373,10 @@ How to write good questions:
 - Check every answer against the current docs before recording. A wrong answer in a practice video does more damage than a missing video.
 - Put the question text and timestamps in the description so viewers can jump.
 
+### Edit style
+
+Every video uses one edit style, set out in [docs/video-style.md](docs/video-style.md): the narrator stays off screen, the picture changes every few seconds to show what is being said, facts appear as highlighted screenshots of the real page, and stock b-roll with a short label covers the rest. Hands-on episodes open with a fast 60 to 90 second montage and then settle into screen recording. Each episode folder holds a narration script and a shot-by-shot edit plan; [Episode 1](episodes/ep01-roadmap/edit-plan.md) is the worked example.
+
 ### Recording
 
 - **Tools (all free):** OBS Studio for screen and voice; DaVinci Resolve or CapCut for editing.
@@ -380,12 +384,12 @@ How to write good questions:
 - **Make text readable on a phone:** record at 1080p, zoom the browser to 125-150%, hide bookmarks and extra tabs.
 - **Protect yourself:** never show a personal access token, hide your email and workspace URL, use a clean browser profile.
 - **Cut the waiting.** Serverless start-up and pipeline runs take time; pause recording or cut in the edit.
-- **Don't script word for word.** Bullet outline plus a rehearsed demo sounds more natural and is faster to make.
+- **Script the fast parts, outline the demos.** The opening minute of every video, and the whole of a roadmap or concept video, is scripted line by line, because each line is one shot. For the hands-on demo, a bullet outline plus a rehearsed run sounds more natural and is faster to make.
 - **Batch it:** build two or three labs in one session, record in the next, edit in a third.
 
 ### Publishing
 
-- **Title:** topic first, exam second. Example: `Auto Loader Explained | Databricks Data Engineer Associate 2026 (Ep 8)`.
+- **Title:** topic first, exam second. Example: `Auto Loader Explained | Databricks Data Engineer Associate 2026 (Ep 8)`. Roadmap and strategy videos put the outcome first instead, as Episode 1 does.
 - **Description:** the exam objective covered, chapter timestamps, link to the GitHub folder, link to the full playlist, the date you recorded it.
 - **Thumbnail:** two to four large words plus the episode number; keep one style for the whole playlist.
 - **Playlist order** follows the exam guide, so a viewer can go top to bottom.
@@ -393,13 +397,14 @@ How to write good questions:
 
 ### What sets this playlist apart
 
-Updated 2026 content already exists, including a 12-hour single-video course and at least one multi-part Free Edition series. A playlist of short episodes can still stand out by offering:
+Updated 2026 content already exists, including a 12-hour single-video course and at least one multi-part Free Edition series. The view counts are in [docs/youtube-research.md](docs/youtube-research.md): full courses and short roadmap videos with an outcome in the title get the most views, and most of the biggest videos predate the May 2026 exam. A playlist of short episodes can still stand out by offering:
 
 - One searchable video per objective, so someone stuck on a single topic can find it
 - One continuous project instead of unrelated demos
 - Clear statements of what Free Edition cannot do and how to study those topics anyway
 - Original practice questions in every episode
 - A real exam attempt at the end
+- One full-course video once the playlist is complete, made by joining the teaching episodes with chapters, because that is the format with the most views
 
 ### Rules to stay on the right side of
 
@@ -480,4 +485,5 @@ Community and third-party (useful, not authoritative):
 - Resources mapped to each 2026 objective: https://www.alexcole.net/databricks-data-engineer-associate-2026-resource-guide/
 - Free Edition and bundles thread: https://community.databricks.com/t5/get-started-discussions/free-edition-and-databricks-asset-bundles/td-p/122137
 - localbricks, a community Databricks-like local notebook environment (untested): https://github.com/sbischoff-ai/localbricks
+- View counts for existing exam-prep videos, checked 27 November 2026: [docs/youtube-research.md](docs/youtube-research.md)
 - Existing 2026 videos to study for format: https://www.youtube.com/watch?v=3cTu6gQCEWs (12-hour course) and https://www.youtube.com/watch?v=rJspfvcfXIY (Free Edition series, part 1). Found in search results but not reviewed, so judge their quality yourself.
