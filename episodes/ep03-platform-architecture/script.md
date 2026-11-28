@@ -2,7 +2,7 @@
 
 **Working title:** Databricks Architecture in One Diagram: Lakehouse, Delta Lake, Unity Catalog | Data Engineer Associate 2026 (Ep 3)
 
-666 words, about 4 minutes at the pace of Episodes 1 and 2. Not recorded yet: the times are estimates. One line is one shot in [edit-plan.md](edit-plan.md).
+666 words. Recorded on 28 November 2026 in your cloned voice; the audio runs 4:06. In the recording, ACID in lines 20 and 44 is spoken as one word, and USE CATALOG and USE SCHEMA in line 34 as plain words. One line is one shot in [edit-plan.md](edit-plan.md).
 
 ## 1. Cold open (0:00)
 
@@ -24,7 +24,7 @@
 7. Section one is six percent of the exam. But these three ideas sit under every other question.
 
 
-## 3. The lakehouse (0:34)
+## 3. The lakehouse (0:33)
 
 8. Start with the word lakehouse. A data lake stores any file cheaply, but gives you no guarantees.
 
@@ -35,7 +35,7 @@
 11. On Databricks, three pieces make that work.
 
 
-## 4. Control plane and compute plane (0:54)
+## 4. Control plane and compute plane (0:55)
 
 12. Piece one: where things run. Databricks operates out of a control plane and a compute plane.
 
@@ -50,7 +50,7 @@
 17. Free Edition is serverless only, so everything we run in this playlist uses the first kind.
 
 
-## 5. Delta Lake (1:28)
+## 5. Delta Lake (1:27)
 
 18. Piece two: how tables are stored. Delta Lake.
 
@@ -82,7 +82,7 @@
 30. With an external table, the files stay in a storage location that you manage. Unity Catalog governs access, but it does not control the files.
 
 
-## 7. Demo: Catalog Explorer (2:34)
+## 7. Demo: Catalog Explorer (2:41)
 
 31. Let's see it in the workspace. Open Catalog in the sidebar.
 
@@ -95,7 +95,7 @@
 35. Without them, write all three parts.
 
 
-## 8. Answer and exam points (2:58)
+## 8. Answer and exam points (3:04)
 
 36. Back to the question. Where does serverless compute run?
 
@@ -110,7 +110,7 @@
 41. Three: catalog, schema, object. Three levels under one metastore.
 
 
-## 9. Practice (3:25)
+## 9. Practice (3:32)
 
 42. Two quick questions. Pause after each one.
 
@@ -123,7 +123,7 @@
 46. Workspace. A workspace is where you work, not part of an object's name.
 
 
-## 10. Close (3:47)
+## 10. Close (3:54)
 
 47. That is the platform in one diagram. The notes for this episode are in the repo, linked below.
 
