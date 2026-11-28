@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Exam section | 2. Data Ingestion and Loading (21%) |
-| Lab | A cloudFiles stream with schemaLocation, checkpointLocation and availableNow; rerun with no new files; land batch 2; compare with COPY INTO; inferColumnTypes. |
+| Lab | A cloudFiles stream with schemaLocation, checkpointLocation and availableNow; rerun with no new files; land batch 2; compare with COPY INTO; inferColumnTypes; directory listing vs file notification. |
 | Notebook | [notebook.py](notebook.py) (import into your workspace: Workspace, Import, File) |
 | Script | [script.md](script.md) |
 
@@ -22,6 +22,7 @@
 - `cloudFiles.schemaLocation` stores the inferred schema; the checkpoint makes each file load exactly once.
 - On serverless, set the trigger yourself: `availableNow`.
 - Databricks recommends Auto Loader in Lakeflow pipelines for production.
+- File detection: directory listing is the default (lists the folder each run, no setup). File notification mode uses cloud storage events, scales to large folders, and is recommended with file events (`cloudFiles.useManagedFileEvents`). You can switch modes and keep exactly-once. Added to the video on 28 November.
 
 ## Before you run it
 
