@@ -12,6 +12,9 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 | [TRACKER.md](TRACKER.md) | Week-by-week checklist. Tick boxes as you go |
 | [docs/episode-template.md](docs/episode-template.md) | One-page outline to fill in before recording |
 | [docs/exam-traps.md](docs/exam-traps.md) | Running revision sheet of facts the exam likes to test |
+| [docs/video-style.md](docs/video-style.md) | How every video is edited: the visual kit, colours, b-roll rules |
+| [docs/youtube-research.md](docs/youtube-research.md) | Which exam-prep videos get views, and what that changed in the plan |
+| [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md) | Episode 1: narration script and shot-by-shot edit plan |
 
 ## The exam in brief
 
@@ -55,11 +58,11 @@ python local-lab/04_spark_settings.py
 ```
 PLAN.md                 the playlist and study plan
 TRACKER.md              week-by-week checklist
-docs/                   episode template, exam-traps revision sheet
+docs/                   episode template, exam-traps sheet, video style, YouTube research
 project/                FreshCart: the one project used in every episode
 local-lab/              open-source Spark + Delta scripts for your laptop
 practice-questions/     starter bank of original questions, 5 per exam section
-episodes/               index of all 46 videos; add a folder per video as you make it
+episodes/               index of all 46 videos; one folder per video (ep01-roadmap is scripted)
 ```
 
 ## The playlist
