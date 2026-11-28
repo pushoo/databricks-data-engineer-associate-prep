@@ -24,15 +24,15 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 - [ ] Install OBS Studio; record and delete a two-minute test
 - [ ] Academy courses 1 and 2
 - [ ] Make the repo public before Ep 1 goes out (the video sends viewers to it)
-- [ ] Ep 1: The 2026 roadmap. Full cut v1 (6:05, all 60 rows) is rendered. Before publishing: accent check, music and outro, repo public, and the open points in [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md)
+- [ ] Ep 1: The 2026 roadmap. Full cut v3 (6:05, all 60 rows) is rendered. Before publishing: accent check, music and outro, repo public, and the open points in [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md)
 - [ ] Ep 2: Free Edition setup and the FreshCart project. Script, edit plan and narration are ready in [episodes/ep02-free-edition](episodes/ep02-free-edition/README.md); it needs three screen recordings from Free Edition
 
 ## Week 2: Nov 30-Dec 6. Platform
 
 - [ ] Academy courses 3 and 4
-- [ ] Ep 3: Platform architecture. Script and edit plan are written in [episodes/ep03-platform-architecture](episodes/ep03-platform-architecture/README.md); not voiced, and the demo has not been run in a workspace
-- [ ] Ep 4: Delta Lake hands-on
-- [ ] Ep 5: Choosing compute
+- [ ] Ep 3: Platform architecture. Narration and a first cut are done; the Catalog Explorer demo is a placeholder until it is recorded in Free Edition. See [episodes/ep03-platform-architecture](episodes/ep03-platform-architecture/README.md)
+- [ ] Ep 4: Delta Lake hands-on. Narration and a first cut with real Delta output, no placeholders. See [episodes/ep04-delta-lake-hands-on](episodes/ep04-delta-lake-hands-on/README.md)
+- [ ] Ep 5: Choosing compute. Narration and a first cut; one 6-second Free Edition shot is a placeholder. See [episodes/ep05-choosing-compute](episodes/ep05-choosing-compute/README.md)
 - [ ] P1: Practice questions, Platform
 
 ## Week 3: Dec 7-13. Ingestion, part 1
