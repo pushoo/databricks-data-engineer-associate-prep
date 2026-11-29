@@ -113,6 +113,7 @@ Every episode keeps the format of Ep 1 to 20: exam question first, hands-on buil
 - **Privacy:** jobs show "Run as", "Owner" and "Creator" with the email (seen in Ep 17), and terminals print the workspace URL. Pick camera framing that avoids those panels, or cover them in the edit from the first cut.
 - **Separate repo:** Ep 25 to 28 need a GitHub repo on screen. Use a new public demo repo (for example `freshcart-bundle-demo`) so this repo's history and settings never appear.
 - **Quota:** Free Edition allows 5 concurrent job tasks. Run the Ep 29 history (about ten runs) the day before recording so the matrix view has data.
+- **VS Code (Ep 26 to 28), set up 29 Nov 2026:** `freshcart-bundle-demo` is cloned on the Mac and open in VS Code, signed in through the Databricks extension (target `dev`, saved profile). The extension's built-in Databricks CLI 1.27.0 runs in the VS Code terminal, so no separate install is needed. The workspace host lives in `local/workspace.yml`, which Git ignores; `databricks.yml` includes `local/*.yml`. Recording fonts are set in a local `.vscode/settings.json`. Keep the "Target" row in the Databricks panel collapsed, because it shows the host.
 - **Names:** say "Lakeflow Jobs (formerly Workflows)", "Git folders (formerly Repos)" and "Declarative Automation Bundles (formerly Databricks Asset Bundles)" once each, because most existing videos and comments use the old names.
 
 ## Sources
