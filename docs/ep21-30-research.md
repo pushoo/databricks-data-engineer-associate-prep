@@ -57,6 +57,21 @@ The exam guide's sample questions for these sections cover a file arrival trigge
 | GitHub Actions to Free Edition | Needs a service principal (federation) or a token secret | Try federation first. Fall back to a token stored as a repository secret, and say on screen which one the docs recommend |
 | Spark UI | Not available on serverless | Ep 30 uses the local lab for the Spark UI, then the query profile on serverless |
 
+### Results of the prerequisite tests (29 Nov 2026, Free Edition, SDK notebook `prep_ep21_30`)
+
+| Test | Result |
+|---|---|
+| Control flow job: retry, If/else on a job parameter, For each over 2 items, cleanup with Run if "All done" | Passed. Run succeeded, the "true" branch was excluded when n = 0, the loop and the cleanup ran |
+| SQL file task on the Serverless Starter Warehouse | Passed |
+| File arrival trigger on a managed volume | Passed. The job fired with trigger type FILE_ARRIVAL within a few minutes of the file landing |
+| Table update trigger on a managed table | Passed. Fired with trigger type TABLE after one insert |
+| Dashboard for the Ep 21 dashboard task | Created and published: "FreshCart daily orders" (orders per day by status, from `freshcart.pipeline.daily_orders`) |
+| Git credential for GitHub | Not linked yet. Needed for Ep 25 |
+| Service principals | None visible yet. Needed for Ep 28 federation, otherwise fall back to a token secret |
+| Clean-up | All `zz_test_*` jobs, the test table and the test volume were removed |
+
+The job notebooks for Ep 21 to 24 are in `episodes/ep21-24-jobs/`. The bundle demo for Ep 25 to 28 is the separate repo `pushoo/freshcart-bundle-demo` (private until publishing; its workflows sit in `ci/` until Ep 28 so Actions does not run early). The spill lab for Ep 30 is `local-lab/05_spark_ui_spill.py` (4 partitions spilled about 600 MB from memory and 505 MB to disk; 64 partitions, no spill).
+
 ## Topic by topic
 
 | Ep | Topic | What already exists (views, age, length) | Gap we can fill |
