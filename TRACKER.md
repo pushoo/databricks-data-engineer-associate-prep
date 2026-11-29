@@ -72,6 +72,7 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 ## Week 7: Jan 4-10. Lakeflow Jobs
 
 - [ ] Test first: does a file-arrival trigger work on a managed volume in Free Edition?
+- [ ] Before scripting Ep 21 to 30, read [docs/ep21-30-research.md](docs/ep21-30-research.md) (exam objectives, Free Edition checks, titles)
 - [ ] Ep 21: Your first job
 - [ ] Ep 22: Control flow
 - [ ] Ep 23: Triggers

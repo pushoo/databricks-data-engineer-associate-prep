@@ -15,6 +15,7 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 | [docs/video-style.md](docs/video-style.md) | How every video is edited: the visual kit, colours, b-roll rules |
 | [docs/youtube-research.md](docs/youtube-research.md) | Which exam-prep videos get views, and what that changed in the plan |
 | [docs/ep11-20-research.md](docs/ep11-20-research.md) | YouTube research and the plan for Episodes 11 to 20 |
+| [docs/ep21-30-research.md](docs/ep21-30-research.md) | Research and plan for Episodes 21 to 30: Lakeflow Jobs, CI/CD, monitoring |
 | [docs/viewer-review-ep01-10.md](docs/viewer-review-ep01-10.md) | A viewer's review of Episodes 1 to 10, and what changed |
 | [docs/youtube-metadata.md](docs/youtube-metadata.md) | Titles, descriptions with chapters, and tags for Episodes 1 to 10 |
 | [docs/youtube-metadata-11-20.md](docs/youtube-metadata-11-20.md) | Titles, descriptions with chapters, and tags for Episodes 11 to 20 |
