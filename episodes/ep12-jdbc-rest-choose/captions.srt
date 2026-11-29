@@ -1,0 +1,424 @@
+1
+00:00:00,000 --> 00:00:02,054
+Here is an exam-style question.
+
+2
+00:00:02,078 --> 00:00:04,782
+You must ingest data from a REST API.
+
+3
+00:00:04,911 --> 00:00:07,813
+Lakeflow Connect has no connector for it.
+
+4
+00:00:07,988 --> 00:00:09,577
+What is the standard approach?
+
+5
+00:00:09,671 --> 00:00:10,750
+COPY INTO?
+
+6
+00:00:10,844 --> 00:00:11,760
+Auto Loader?
+
+7
+00:00:11,854 --> 00:00:15,061
+A notebook that calls the API and writes
+
+8
+00:00:15,081 --> 00:00:17,449
+to a Delta table, run as a job?
+
+9
+00:00:17,577 --> 00:00:19,016
+Or a managed connector?
+
+10
+00:00:19,110 --> 00:00:20,212
+Hold your answer.
+
+11
+00:00:20,341 --> 00:00:22,836
+We are going to call an API from a notebook.
+
+12
+00:00:22,895 --> 00:00:24,310
+This is episode twelve:
+
+13
+00:00:24,439 --> 00:00:27,693
+REST, JDBC, unstructured files,
+
+14
+00:00:27,713 --> 00:00:29,175
+and choosing the tool.
+
+15
+00:00:29,375 --> 00:00:30,458
+Start with REST.
+
+16
+00:00:30,478 --> 00:00:32,675
+In Python, requests.get,
+
+17
+00:00:32,695 --> 00:00:34,730
+on the GitHub API for the Apache Spark
+
+18
+00:00:34,750 --> 00:00:35,562
+repository.
+
+19
+00:00:35,737 --> 00:00:37,048
+Status two hundred.
+
+20
+00:00:37,072 --> 00:00:38,430
+The response is JSON.
+
+21
+00:00:38,524 --> 00:00:39,753
+Keep five fields:
+
+22
+00:00:39,882 --> 00:00:41,244
+the name, stars, forks,
+
+23
+00:00:41,264 --> 00:00:43,155
+open issues, and when it was updated.
+
+24
+00:00:43,330 --> 00:00:45,373
+Almost forty five thousand stars,
+
+25
+00:00:45,397 --> 00:00:47,316
+and about twenty nine and a half thousand
+
+26
+00:00:47,336 --> 00:00:47,950
+forks.
+
+27
+00:00:48,241 --> 00:00:49,959
+Turn it into a DataFrame,
+
+28
+00:00:50,018 --> 00:00:51,936
+add an ingested at timestamp,
+
+29
+00:00:51,956 --> 00:00:53,848
+and append it to a bronze table.
+
+30
+00:00:54,023 --> 00:00:56,797
+Append means every run adds a row.
+
+31
+00:00:56,972 --> 00:00:59,061
+Run it twice, and you have two rows:
+
+32
+00:00:59,155 --> 00:01:01,313
+a small history of the repository.
+
+33
+00:01:01,674 --> 00:01:04,765
+Free Edition only allows calls to a short
+
+34
+00:01:04,785 --> 00:01:07,180
+list of trusted sites, which is why this
+
+35
+00:01:07,200 --> 00:01:08,070
+is GitHub.
+
+36
+00:01:08,270 --> 00:01:11,710
+Next, a database over JDBC.
+
+37
+00:01:11,730 --> 00:01:15,216
+spark.read, format JDBC,
+
+38
+00:01:15,236 --> 00:01:16,865
+with the URL, the table,
+
+39
+00:01:16,885 --> 00:01:18,637
+and the user and password.
+
+40
+00:01:18,812 --> 00:01:21,446
+Free Edition has no database to reach,
+
+41
+00:01:21,540 --> 00:01:23,389
+so this cell is for reading.
+
+42
+00:01:23,409 --> 00:01:24,848
+But know the pattern.
+
+43
+00:01:24,907 --> 00:01:27,507
+The credentials never sit in the notebook.
+
+44
+00:01:27,531 --> 00:01:29,462
+They come from a secret scope,
+
+45
+00:01:29,482 --> 00:01:32,364
+with dbutils.secrets.get.
+
+46
+00:01:32,384 --> 00:01:34,733
+Then write to bronze, and schedule the
+
+47
+00:01:34,753 --> 00:01:36,563
+notebook as a Lakeflow job.
+
+48
+00:01:36,763 --> 00:01:38,771
+Now files that are not tables.
+
+49
+00:01:38,830 --> 00:01:42,095
+Images, PDFs, or any file you want to keep
+
+50
+00:01:42,115 --> 00:01:42,822
+as it is.
+
+51
+00:01:42,998 --> 00:01:44,819
+Use the binaryFile format.
+
+52
+00:01:44,844 --> 00:01:46,403
+Every file becomes one row:
+
+53
+00:01:46,423 --> 00:01:48,214
+the path, the modification time,
+
+54
+00:01:48,234 --> 00:01:50,454
+the length, and the raw bytes in a content
+
+55
+00:01:50,474 --> 00:01:50,984
+column.
+
+56
+00:01:51,159 --> 00:01:52,377
+On the products folder:
+
+57
+00:01:52,471 --> 00:01:54,715
+one file, products.csv,
+
+58
+00:01:54,735 --> 00:01:56,673
+six hundred and seventy six bytes.
+
+59
+00:01:56,732 --> 00:01:58,055
+On the orders folder:
+
+60
+00:01:58,113 --> 00:02:00,694
+three files, around sixty six to seventy
+
+61
+00:02:00,714 --> 00:02:02,025
+four thousand bytes each.
+
+62
+00:02:02,200 --> 00:02:04,583
+Save that as a table, and the raw files
+
+63
+00:02:04,603 --> 00:02:06,634
+live in Delta, next to everything else.
+
+64
+00:02:06,834 --> 00:02:07,820
+So which tool?
+
+65
+00:02:07,879 --> 00:02:09,492
+Here is the table to remember.
+
+66
+00:02:09,667 --> 00:02:12,213
+New files keep landing in cloud storage:
+
+67
+00:02:12,233 --> 00:02:13,091
+Auto Loader.
+
+68
+00:02:13,266 --> 00:02:15,521
+A batch of files you load with SQL,
+
+69
+00:02:15,541 --> 00:02:18,006
+and you want reruns to skip files already
+
+70
+00:02:18,026 --> 00:02:18,594
+loaded:
+
+71
+00:02:18,618 --> 00:02:19,523
+COPY INTO.
+
+72
+00:02:19,547 --> 00:02:20,954
+A SaaS app or a database,
+
+73
+00:02:20,974 --> 00:02:22,901
+incremental, configured not coded:
+
+74
+00:02:22,925 --> 00:02:24,201
+a managed connector.
+
+75
+00:02:24,225 --> 00:02:25,982
+A REST API with no connector:
+
+76
+00:02:26,002 --> 00:02:28,137
+a notebook or a job with your own code.
+
+77
+00:02:28,428 --> 00:02:30,285
+Files that are not rows and columns:
+
+78
+00:02:30,309 --> 00:02:31,144
+binaryFile.
+
+79
+00:02:31,168 --> 00:02:33,366
+And to start a load the moment a file arrives,
+
+80
+00:02:33,386 --> 00:02:34,673
+a file arrival trigger.
+
+81
+00:02:34,732 --> 00:02:36,798
+That is coming in episode twenty three.
+
+82
+00:02:36,999 --> 00:02:38,147
+Back to the question.
+
+83
+00:02:38,206 --> 00:02:40,469
+A REST API, no connector.
+
+84
+00:02:40,494 --> 00:02:43,434
+A notebook that calls the API and writes
+
+85
+00:02:43,454 --> 00:02:45,415
+to Delta, scheduled as a job.
+
+86
+00:02:45,509 --> 00:02:46,488
+Answer C.
+
+87
+00:02:46,508 --> 00:02:49,181
+COPY INTO and Auto Loader read_files,
+
+88
+00:02:49,201 --> 00:02:50,175
+not APIs.
+
+89
+00:02:50,409 --> 00:02:51,708
+Two quick questions.
+
+90
+00:02:51,767 --> 00:02:53,380
+Pause after each one.
+
+91
+00:02:53,404 --> 00:02:53,879
+One.
+
+92
+00:02:54,054 --> 00:02:56,770
+Where should JDBC credentials come from?
+
+93
+00:02:56,794 --> 00:02:57,993
+A secret scope.
+
+94
+00:02:58,013 --> 00:02:59,092
+Never the notebook.
+
+95
+00:02:59,267 --> 00:02:59,835
+Two.
+
+96
+00:02:59,894 --> 00:03:02,904
+Which format reads PDFs as one row per
+
+97
+00:03:02,924 --> 00:03:05,234
+file, with the bytes in a content column?
+
+98
+00:03:05,258 --> 00:03:06,197
+binaryFile.
+
+99
+00:03:06,256 --> 00:03:08,810
+That is ingestion outside the usual paths:
+
+100
+00:03:09,043 --> 00:03:12,235
+REST, JDBC, and binary files.
+
+101
+00:03:12,410 --> 00:03:14,155
+The notebook is in the repo,
+
+102
+00:03:14,175 --> 00:03:14,987
+linked below.
+
+103
+00:03:15,011 --> 00:03:15,962
+Next episode:
+
+104
+00:03:15,986 --> 00:03:17,378
+from bronze to silver.
+
+105
+00:03:17,437 --> 00:03:20,525
+Cleaning messy data in SQL and PySpark.
+
+106
+00:03:20,618 --> 00:03:22,707
+Subscribe so you do not miss it.
+

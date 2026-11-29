@@ -1,0 +1,440 @@
+1
+00:00:00,000 --> 00:00:01,950
+Here is an exam-style question.
+
+2
+00:00:02,043 --> 00:00:04,655
+An orders table has duplicates.
+
+3
+00:00:04,830 --> 00:00:07,770
+For each order ID you must keep the most
+
+4
+00:00:07,790 --> 00:00:08,707
+recent row.
+
+5
+00:00:08,731 --> 00:00:10,111
+Which approach is correct?
+
+6
+00:00:10,136 --> 00:00:12,433
+dropDuplicates on order ID?
+
+7
+00:00:12,562 --> 00:00:15,201
+row_number over a window partitioned by
+
+8
+00:00:15,221 --> 00:00:18,354
+order ID, ordered by time descending,
+
+9
+00:00:18,413 --> 00:00:19,585
+keeping row one?
+
+10
+00:00:19,818 --> 00:00:20,665
+Distinct?
+
+11
+00:00:20,840 --> 00:00:22,580
+Or a group by with count?
+
+12
+00:00:22,674 --> 00:00:23,718
+Hold your answer.
+
+13
+00:00:23,742 --> 00:00:26,052
+We are going to count the duplicates first.
+
+14
+00:00:26,343 --> 00:00:28,176
+This is episode sixteen:
+
+15
+00:00:28,305 --> 00:00:30,742
+deduplication and aggregation.
+
+16
+00:00:30,917 --> 00:00:32,077
+Silver orders.
+
+17
+00:00:32,101 --> 00:00:34,148
+Count the rows, and count the distinct
+
+18
+00:00:34,168 --> 00:00:35,166
+order IDs.
+
+19
+00:00:35,225 --> 00:00:37,035
+Six hundred and eighteen rows.
+
+20
+00:00:37,059 --> 00:00:38,312
+Six hundred orders.
+
+21
+00:00:38,406 --> 00:00:39,670
+Eighteen extra rows.
+
+22
+00:00:39,764 --> 00:00:42,705
+Group by order ID, having count greater
+
+23
+00:00:42,725 --> 00:00:43,316
+than one.
+
+24
+00:00:43,549 --> 00:00:45,754
+Eighteen orders, two copies each.
+
+25
+00:00:45,954 --> 00:00:47,641
+In PySpark, three counts.
+
+26
+00:00:47,661 --> 00:00:48,182
+Count:
+
+27
+00:00:48,206 --> 00:00:49,564
+six hundred and eighteen.
+
+28
+00:00:49,588 --> 00:00:50,265
+Distinct:
+
+29
+00:00:50,285 --> 00:00:51,131
+six hundred.
+
+30
+00:00:51,155 --> 00:00:53,592
+dropDuplicates on order ID:
+
+31
+00:00:53,617 --> 00:00:54,428
+six hundred.
+
+32
+00:00:54,453 --> 00:00:56,766
+Distinct removes rows that are identical
+
+33
+00:00:56,786 --> 00:00:57,633
+in every column.
+
+34
+00:00:57,866 --> 00:00:59,297
+Here the copies are exact,
+
+35
+00:00:59,317 --> 00:01:00,245
+so it works.
+
+36
+00:01:00,478 --> 00:01:02,931
+dropDuplicates with a subset compares
+
+37
+00:01:02,951 --> 00:01:04,181
+only those columns.
+
+38
+00:01:04,275 --> 00:01:05,864
+But if the copies differ,
+
+39
+00:01:05,888 --> 00:01:08,039
+it keeps one of them, and you do not choose
+
+40
+00:01:08,059 --> 00:01:08,639
+which.
+
+41
+00:01:08,663 --> 00:01:09,897
+When you need to choose,
+
+42
+00:01:09,917 --> 00:01:10,833
+use a window.
+
+43
+00:01:11,008 --> 00:01:13,635
+Partition by order ID, order by the order
+
+44
+00:01:13,655 --> 00:01:14,862
+time, descending.
+
+45
+00:01:14,921 --> 00:01:16,561
+row_number gives one, two,
+
+46
+00:01:16,581 --> 00:01:17,858
+three inside each order.
+
+47
+00:01:18,033 --> 00:01:19,777
+Keep row_number one, and drop the helper
+
+48
+00:01:19,797 --> 00:01:20,307
+column.
+
+49
+00:01:20,401 --> 00:01:22,618
+That is the latest version of every order.
+
+50
+00:01:22,793 --> 00:01:24,046
+On purpose, every time.
+
+51
+00:01:24,221 --> 00:01:25,718
+Write it to orders clean.
+
+52
+00:01:25,742 --> 00:01:27,064
+Six hundred rows.
+
+53
+00:01:27,264 --> 00:01:28,749
+Now aggregate.
+
+54
+00:01:28,773 --> 00:01:30,205
+Group by status.
+
+55
+00:01:30,225 --> 00:01:32,023
+Count of rows gives orders.
+
+56
+00:01:32,047 --> 00:01:34,442
+Count distinct customer ID gives exact
+
+57
+00:01:34,462 --> 00:01:35,274
+customers.
+
+58
+00:01:35,449 --> 00:01:37,642
+approx_count_distinct gives an estimate.
+
+59
+00:01:37,667 --> 00:01:38,432
+Delivered:
+
+60
+00:01:38,456 --> 00:01:40,568
+three hundred and fifty eight orders,
+
+61
+00:01:40,592 --> 00:01:42,925
+from one hundred and seventy four customers.
+
+62
+00:01:42,984 --> 00:01:44,833
+The estimate says one hundred and sixty
+
+63
+00:01:44,853 --> 00:01:45,398
+six.
+
+64
+00:01:45,573 --> 00:01:46,315
+Cancelled:
+
+65
+00:01:46,339 --> 00:01:48,614
+sixty nine exact, sixty seven estimated.
+
+66
+00:01:48,742 --> 00:01:49,326
+Placed:
+
+67
+00:01:49,346 --> 00:01:51,539
+seventy seven exact, eighty estimated.
+
+68
+00:01:51,564 --> 00:01:52,944
+Close, but not equal.
+
+69
+00:01:53,073 --> 00:01:55,294
+On billions of rows the estimate is much
+
+70
+00:01:55,314 --> 00:01:57,646
+faster, and uses far less memory.
+
+71
+00:01:57,705 --> 00:01:58,854
+That is the trade.
+
+72
+00:01:59,054 --> 00:02:01,584
+A few more aggregates on order items.
+
+73
+00:02:01,713 --> 00:02:04,212
+Average line total, fourteen dollars eighty
+
+74
+00:02:04,232 --> 00:02:04,626
+one.
+
+75
+00:02:04,650 --> 00:02:06,731
+Total revenue, twenty seven thousand eight
+
+76
+00:02:06,751 --> 00:02:08,225
+hundred and thirty nine dollars.
+
+77
+00:02:08,354 --> 00:02:10,024
+And summary, in PySpark.
+
+78
+00:02:10,153 --> 00:02:12,212
+Count, mean, standard deviation,
+
+79
+00:02:12,232 --> 00:02:14,251
+minimum, quartiles and maximum,
+
+80
+00:02:14,310 --> 00:02:15,992
+for every column you pass.
+
+81
+00:02:16,168 --> 00:02:18,458
+One thousand eight hundred and eighty order
+
+82
+00:02:18,478 --> 00:02:19,220
+lines.
+
+83
+00:02:19,419 --> 00:02:20,556
+Back to the question.
+
+84
+00:02:20,731 --> 00:02:23,110
+Keep the most recent row per order.
+
+85
+00:02:23,239 --> 00:02:24,728
+row_number over a window,
+
+86
+00:02:24,748 --> 00:02:26,512
+ordered by time descending,
+
+87
+00:02:26,571 --> 00:02:27,789
+keep row one.
+
+88
+00:02:27,848 --> 00:02:28,822
+Answer B.
+
+89
+00:02:28,916 --> 00:02:31,404
+dropDuplicates keeps one row per order,
+
+90
+00:02:31,424 --> 00:02:33,257
+but not necessarily the latest.
+
+91
+00:02:33,281 --> 00:02:34,545
+Two quick questions.
+
+92
+00:02:34,674 --> 00:02:36,171
+Pause after each one.
+
+93
+00:02:36,195 --> 00:02:36,693
+One.
+
+94
+00:02:36,787 --> 00:02:39,019
+Which function gives a fast estimate of
+
+95
+00:02:39,039 --> 00:02:40,002
+distinct values?
+
+96
+00:02:40,061 --> 00:02:41,516
+approx_count_distinct.
+
+97
+00:02:41,536 --> 00:02:42,115
+Two.
+
+98
+00:02:42,174 --> 00:02:44,511
+Which removes only rows identical in every
+
+99
+00:02:44,531 --> 00:02:45,087
+column?
+
+100
+00:02:45,111 --> 00:02:45,853
+Distinct.
+
+101
+00:02:45,947 --> 00:02:48,373
+That is deduplication and aggregation:
+
+102
+00:02:48,432 --> 00:02:50,420
+dropDuplicates, row_number,
+
+103
+00:02:50,440 --> 00:02:52,123
+and approx_count_distinct.
+
+104
+00:02:52,356 --> 00:02:53,799
+The notebook is in the repo,
+
+105
+00:02:53,819 --> 00:02:54,689
+linked below.
+
+106
+00:02:54,748 --> 00:02:55,710
+Next episode:
+
+107
+00:02:55,735 --> 00:02:58,091
+Lakeflow Spark Declarative Pipelines.
+
+108
+00:02:58,150 --> 00:02:59,674
+A bronze to gold pipeline,
+
+109
+00:02:59,694 --> 00:03:00,401
+built live.
+
+110
+00:03:00,460 --> 00:03:02,200
+Subscribe so you do not miss it.
+

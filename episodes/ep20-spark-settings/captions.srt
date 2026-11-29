@@ -1,0 +1,428 @@
+1
+00:00:00,000 --> 00:00:01,903
+Here is an exam-style question.
+
+2
+00:00:02,032 --> 00:00:04,252
+You join a large table to a small one that
+
+3
+00:00:04,272 --> 00:00:05,711
+is under ten megabytes.
+
+4
+00:00:05,886 --> 00:00:07,220
+You give no hints.
+
+5
+00:00:07,454 --> 00:00:09,635
+Which join strategy does Spark pick?
+
+6
+00:00:09,729 --> 00:00:11,179
+A broadcast hash join?
+
+7
+00:00:11,204 --> 00:00:12,631
+A sort merge join?
+
+8
+00:00:12,759 --> 00:00:14,105
+A shuffle hash join?
+
+9
+00:00:14,164 --> 00:00:15,533
+Or a cartesian product?
+
+10
+00:00:15,766 --> 00:00:16,705
+Hold your answer.
+
+11
+00:00:16,764 --> 00:00:18,556
+We are going to change a few settings and
+
+12
+00:00:18,576 --> 00:00:19,097
+measure.
+
+13
+00:00:19,121 --> 00:00:20,378
+This is episode twenty:
+
+14
+00:00:20,398 --> 00:00:21,512
+Spark settings.
+
+15
+00:00:21,712 --> 00:00:23,476
+Three settings come up on the exam.
+
+16
+00:00:23,500 --> 00:00:24,757
+Shuffle partitions.
+
+17
+00:00:24,777 --> 00:00:26,510
+The broadcast join threshold.
+
+18
+00:00:26,530 --> 00:00:28,456
+And adaptive query execution.
+
+19
+00:00:28,515 --> 00:00:30,314
+First, where you can change them.
+
+20
+00:00:30,605 --> 00:00:32,280
+On Databricks serverless,
+
+21
+00:00:32,300 --> 00:00:34,587
+the platform manages the cluster for you.
+
+22
+00:00:34,611 --> 00:00:38,313
+Read spark.sql.shuffle.partitions.
+
+23
+00:00:38,372 --> 00:00:39,497
+It says auto.
+
+24
+00:00:39,556 --> 00:00:41,336
+Serverless picks the number for you.
+
+25
+00:00:41,356 --> 00:00:43,178
+You can still set it, for this session.
+
+26
+00:00:43,353 --> 00:00:44,796
+Set it to eight, and read it back:
+
+27
+00:00:44,816 --> 00:00:45,267
+eight.
+
+28
+00:00:45,326 --> 00:00:47,206
+Now try to set the executor memory.
+
+29
+00:00:47,230 --> 00:00:47,977
+It fails.
+
+30
+00:00:47,997 --> 00:00:49,238
+Config not available.
+
+31
+00:00:49,413 --> 00:00:51,646
+On serverless, memory and cluster size
+
+32
+00:00:51,666 --> 00:00:52,803
+are not yours to tune.
+
+33
+00:00:52,978 --> 00:00:55,407
+On classic compute, executor and driver
+
+34
+00:00:55,427 --> 00:00:57,516
+memory are set when the cluster starts,
+
+35
+00:00:57,575 --> 00:00:58,735
+not in a notebook.
+
+36
+00:00:58,936 --> 00:01:00,890
+So to see these settings work,
+
+37
+00:01:00,910 --> 00:01:03,417
+we go to the local lab from episode one.
+
+38
+00:01:03,545 --> 00:01:05,870
+Spark running locally on four cores,
+
+39
+00:01:05,890 --> 00:01:07,468
+and three million orders.
+
+40
+00:01:07,760 --> 00:01:10,410
+A group by customer, with the default of
+
+41
+00:01:10,430 --> 00:01:12,089
+two hundred shuffle partitions,
+
+42
+00:01:12,113 --> 00:01:13,924
+and adaptive execution off.
+
+43
+00:01:13,948 --> 00:01:15,874
+Two hundred tasks after the shuffle.
+
+44
+00:01:15,968 --> 00:01:17,535
+About one point one seconds.
+
+45
+00:01:17,629 --> 00:01:19,404
+Set shuffle partitions to eight.
+
+46
+00:01:19,579 --> 00:01:20,577
+Eight tasks.
+
+47
+00:01:20,601 --> 00:01:21,923
+About a fifth of a second.
+
+48
+00:01:22,017 --> 00:01:24,245
+Same result, five times faster.
+
+49
+00:01:24,339 --> 00:01:26,862
+On small data, two hundred partitions means
+
+50
+00:01:26,882 --> 00:01:28,232
+two hundred tiny tasks,
+
+51
+00:01:28,252 --> 00:01:29,528
+and the overhead wins.
+
+52
+00:01:29,552 --> 00:01:31,982
+On huge data, too few partitions means
+
+53
+00:01:32,002 --> 00:01:34,637
+each task is too big, and spills to disk.
+
+54
+00:01:34,696 --> 00:01:36,889
+The right number depends on the data.
+
+55
+00:01:37,088 --> 00:01:39,432
+Now turn adaptive query execution on.
+
+56
+00:01:39,607 --> 00:01:41,383
+Back at two hundred partitions,
+
+57
+00:01:41,442 --> 00:01:43,983
+Spark looks at the real shuffle sizes,
+
+58
+00:01:44,042 --> 00:01:45,179
+and coalesces them.
+
+59
+00:01:45,354 --> 00:01:46,236
+One partition.
+
+60
+00:01:46,364 --> 00:01:48,151
+About a fifth of a second again.
+
+61
+00:01:48,326 --> 00:01:51,302
+Adaptive query execution makes these choices
+
+62
+00:01:51,322 --> 00:01:52,157
+at run time.
+
+63
+00:01:52,286 --> 00:01:54,328
+It merges small partitions,
+
+64
+00:01:54,422 --> 00:01:56,898
+splits skewed ones, and can switch the
+
+65
+00:01:56,918 --> 00:01:57,986
+join strategy.
+
+66
+00:01:58,346 --> 00:02:00,741
+It is on by default in modern Spark,
+
+67
+00:02:00,761 --> 00:02:01,852
+and on Databricks.
+
+68
+00:02:01,945 --> 00:02:04,197
+Last, the broadcast join threshold.
+
+69
+00:02:04,256 --> 00:02:04,847
+Read it:
+
+70
+00:02:04,906 --> 00:02:06,809
+ten megabytes, the default.
+
+71
+00:02:06,833 --> 00:02:09,282
+Join three million orders to twenty products.
+
+72
+00:02:09,516 --> 00:02:11,976
+The plan shows a broadcast hash join.
+
+73
+00:02:12,151 --> 00:02:14,766
+The small table is copied to every worker,
+
+74
+00:02:14,786 --> 00:02:16,388
+and the big one never moves.
+
+75
+00:02:16,621 --> 00:02:18,501
+Set the threshold to minus one,
+
+76
+00:02:18,595 --> 00:02:20,602
+which turns automatic broadcast off.
+
+77
+00:02:20,777 --> 00:02:21,670
+Same join.
+
+78
+00:02:21,729 --> 00:02:23,296
+Now a sort merge join.
+
+79
+00:02:23,424 --> 00:02:25,629
+Both sides are shuffled and sorted.
+
+80
+00:02:25,828 --> 00:02:26,976
+Back to the question.
+
+81
+00:02:27,001 --> 00:02:29,256
+A small side under ten megabytes,
+
+82
+00:02:29,276 --> 00:02:30,018
+no hints.
+
+83
+00:02:30,077 --> 00:02:31,806
+A broadcast hash join.
+
+84
+00:02:31,900 --> 00:02:32,816
+Answer A.
+
+85
+00:02:33,107 --> 00:02:35,444
+Sort merge is what you get when both sides
+
+86
+00:02:35,464 --> 00:02:37,843
+are large, or broadcast is turned off.
+
+87
+00:02:37,937 --> 00:02:39,353
+Two quick questions.
+
+88
+00:02:39,481 --> 00:02:41,129
+Pause after each one.
+
+89
+00:02:41,223 --> 00:02:41,733
+One.
+
+90
+00:02:41,966 --> 00:02:44,686
+Which feature merges small shuffle partitions
+
+91
+00:02:44,706 --> 00:02:45,610
+at run time?
+
+92
+00:02:45,635 --> 00:02:47,410
+Adaptive query execution.
+
+93
+00:02:47,585 --> 00:02:48,153
+Two.
+
+94
+00:02:48,282 --> 00:02:50,885
+On serverless, can you set executor memory
+
+95
+00:02:50,905 --> 00:02:51,938
+from a notebook?
+
+96
+00:02:52,066 --> 00:02:52,623
+No.
+
+97
+00:02:52,647 --> 00:02:54,132
+The platform manages it.
+
+98
+00:02:54,156 --> 00:02:55,251
+That is Spark tuning:
+
+99
+00:02:55,271 --> 00:02:57,712
+shuffle partitions, broadcast threshold,
+
+100
+00:02:57,732 --> 00:02:59,055
+and adaptive execution.
+
+101
+00:02:59,079 --> 00:03:00,975
+The notebook and the local lab script are
+
+102
+00:03:00,995 --> 00:03:02,491
+in the repo, linked below.
+
+103
+00:03:02,550 --> 00:03:04,291
+And that completes section three.
+
+104
+00:03:04,419 --> 00:03:05,758
+Next, section four:
+
+105
+00:03:05,778 --> 00:03:07,929
+running pipelines in production with Lakeflow
+
+106
+00:03:07,949 --> 00:03:08,528
+Jobs.
+
+107
+00:03:08,553 --> 00:03:10,514
+Subscribe so you do not miss it.
+

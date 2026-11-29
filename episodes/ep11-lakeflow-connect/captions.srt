@@ -1,0 +1,424 @@
+1
+00:00:00,000 --> 00:00:01,799
+Here is an exam-style question.
+
+2
+00:00:01,927 --> 00:00:04,125
+Your team needs incremental ingestion from
+
+3
+00:00:04,145 --> 00:00:06,563
+Salesforce, and nobody wants to write or
+
+4
+00:00:06,583 --> 00:00:07,766
+maintain code for it.
+
+5
+00:00:07,790 --> 00:00:08,799
+What do you use?
+
+6
+00:00:08,824 --> 00:00:09,751
+Auto Loader?
+
+7
+00:00:09,927 --> 00:00:11,981
+A Lakeflow Connect managed connector?
+
+8
+00:00:12,040 --> 00:00:12,944
+COPY INTO?
+
+9
+00:00:13,119 --> 00:00:15,375
+Or a JDBC read in a notebook?
+
+10
+00:00:15,395 --> 00:00:16,404
+Hold your answer.
+
+11
+00:00:16,428 --> 00:00:18,382
+We are going to open the connectors and
+
+12
+00:00:18,402 --> 00:00:18,830
+look.
+
+13
+00:00:18,889 --> 00:00:20,584
+This is episode eleven:
+
+14
+00:00:20,759 --> 00:00:22,070
+Lakeflow Connect.
+
+15
+00:00:22,245 --> 00:00:24,790
+Lakeflow Connect is the name for the ways
+
+16
+00:00:24,810 --> 00:00:26,307
+data gets into Databricks.
+
+17
+00:00:26,366 --> 00:00:27,921
+They come in two kinds.
+
+18
+00:00:28,121 --> 00:00:30,086
+Standard connectors are the ones you have
+
+19
+00:00:30,106 --> 00:00:31,626
+already used in this series.
+
+20
+00:00:31,801 --> 00:00:33,755
+File upload, Auto Loader,
+
+21
+00:00:33,775 --> 00:00:35,550
+read_files and COPY INTO.
+
+22
+00:00:35,726 --> 00:00:37,459
+You write the code, or you click through
+
+23
+00:00:37,479 --> 00:00:38,163
+an upload.
+
+24
+00:00:38,257 --> 00:00:39,382
+You own the logic.
+
+25
+00:00:39,557 --> 00:00:41,274
+Managed connectors are different.
+
+26
+00:00:41,298 --> 00:00:43,399
+You configure them, you do not code them.
+
+27
+00:00:43,574 --> 00:00:44,629
+Open Add data.
+
+28
+00:00:44,723 --> 00:00:47,130
+Under Databricks connectors you see Salesforce,
+
+29
+00:00:47,150 --> 00:00:49,730
+Workday, SQL Server, Google Analytics,
+
+30
+00:00:49,750 --> 00:00:50,875
+ServiceNow and more.
+
+31
+00:00:50,934 --> 00:00:52,350
+Pick SQL Server.
+
+32
+00:00:52,479 --> 00:00:54,803
+The wizard has the same steps for every
+
+33
+00:00:54,823 --> 00:00:55,798
+managed connector.
+
+34
+00:00:55,926 --> 00:00:57,950
+A connection, the ingestion setup,
+
+35
+00:00:57,970 --> 00:00:59,761
+the source tables, the destination,
+
+36
+00:00:59,781 --> 00:01:00,686
+and a schedule.
+
+37
+00:01:00,919 --> 00:01:02,671
+The connection holds the host,
+
+38
+00:01:02,695 --> 00:01:04,459
+the port and how to sign in.
+
+39
+00:01:04,587 --> 00:01:06,305
+It is a Unity Catalog object,
+
+40
+00:01:06,364 --> 00:01:09,045
+so access to it is governed like a table.
+
+41
+00:01:09,245 --> 00:01:11,554
+For a database, there is one more piece:
+
+42
+00:01:11,579 --> 00:01:12,390
+a gateway.
+
+43
+00:01:12,415 --> 00:01:14,566
+It runs close to the database and reads
+
+44
+00:01:14,586 --> 00:01:17,557
+the change log, so only changed rows travel.
+
+45
+00:01:17,732 --> 00:01:20,185
+Then an ingestion pipeline lands those
+
+46
+00:01:20,205 --> 00:01:21,992
+changes in streaming tables.
+
+47
+00:01:22,167 --> 00:01:24,643
+Incremental, with change data capture,
+
+48
+00:01:24,663 --> 00:01:25,986
+and no code from you.
+
+49
+00:01:26,080 --> 00:01:28,459
+There is no SQL Server for us to reach,
+
+50
+00:01:28,518 --> 00:01:29,597
+so we cancel here.
+
+51
+00:01:29,830 --> 00:01:32,290
+Now the standard path, with a local file.
+
+52
+00:01:32,490 --> 00:01:34,486
+FreshCart has a new partner list:
+
+53
+00:01:34,661 --> 00:01:36,599
+suppliers.csv.
+
+54
+00:01:36,693 --> 00:01:38,515
+Choose Create or modify table,
+
+55
+00:01:38,539 --> 00:01:39,792
+and drop the file in.
+
+56
+00:01:39,816 --> 00:01:42,164
+The preview reads twenty rows and four
+
+57
+00:01:42,184 --> 00:01:42,810
+columns.
+
+58
+00:01:42,869 --> 00:01:44,521
+Pick the catalog, FreshCart.
+
+59
+00:01:44,541 --> 00:01:45,926
+The schema, bronze.
+
+60
+00:01:45,946 --> 00:01:47,559
+The table name, suppliers.
+
+61
+00:01:47,653 --> 00:01:48,337
+Create.
+
+62
+00:01:48,396 --> 00:01:51,494
+Catalog Explorer opens on the new table.
+
+63
+00:01:51,519 --> 00:01:53,782
+Columns, types, and sample data.
+
+64
+00:01:53,957 --> 00:01:56,119
+In a notebook, DESCRIBE DETAIL shows a
+
+65
+00:01:56,139 --> 00:01:58,832
+Delta table, managed by Unity Catalog.
+
+66
+00:01:59,007 --> 00:01:59,865
+Select from it:
+
+67
+00:01:59,924 --> 00:02:02,141
+twenty rows, supplier and product.
+
+68
+00:02:02,235 --> 00:02:04,358
+And SHOW CONNECTIONS returns nothing.
+
+69
+00:02:04,487 --> 00:02:06,216
+An upload needs no connection.
+
+70
+00:02:06,240 --> 00:02:07,980
+Only managed connectors do.
+
+71
+00:02:08,181 --> 00:02:10,177
+So the rule for the exam.
+
+72
+00:02:10,236 --> 00:02:11,853
+A SaaS app or a database,
+
+73
+00:02:11,873 --> 00:02:13,374
+incremental, little code:
+
+74
+00:02:13,394 --> 00:02:14,682
+a managed connector.
+
+75
+00:02:14,775 --> 00:02:16,265
+Files in cloud storage,
+
+76
+00:02:16,285 --> 00:02:17,414
+or your own logic:
+
+77
+00:02:17,434 --> 00:02:18,703
+a standard connector.
+
+78
+00:02:18,723 --> 00:02:19,848
+Back to the question.
+
+79
+00:02:19,942 --> 00:02:21,791
+Salesforce, incremental,
+
+80
+00:02:21,811 --> 00:02:23,092
+no code to maintain.
+
+81
+00:02:23,112 --> 00:02:25,925
+A Lakeflow Connect managed connector.
+
+82
+00:02:25,945 --> 00:02:26,900
+Answer B.
+
+83
+00:02:26,920 --> 00:02:29,373
+Auto Loader and COPY INTO read_files,
+
+84
+00:02:29,393 --> 00:02:30,332
+not Salesforce.
+
+85
+00:02:30,507 --> 00:02:33,734
+A JDBC notebook is code you maintain.
+
+86
+00:02:33,934 --> 00:02:35,164
+Two quick questions.
+
+87
+00:02:35,258 --> 00:02:36,603
+Pause after each one.
+
+88
+00:02:36,732 --> 00:02:37,219
+One.
+
+89
+00:02:37,510 --> 00:02:39,417
+Which managed connector piece reads the
+
+90
+00:02:39,437 --> 00:02:42,002
+database change log, close to the source?
+
+91
+00:02:42,061 --> 00:02:43,395
+The ingestion gateway.
+
+92
+00:02:43,489 --> 00:02:44,034
+Two.
+
+93
+00:02:44,209 --> 00:02:47,033
+You upload a CSV with Create or modify
+
+94
+00:02:47,053 --> 00:02:47,586
+table.
+
+95
+00:02:47,715 --> 00:02:50,094
+Do you need a Unity Catalog connection?
+
+96
+00:02:50,153 --> 00:02:50,593
+No.
+
+97
+00:02:50,768 --> 00:02:53,124
+Connections are for managed connectors.
+
+98
+00:02:53,253 --> 00:02:54,982
+That is Lakeflow Connect:
+
+99
+00:02:55,006 --> 00:02:56,862
+standard connectors you code,
+
+100
+00:02:56,991 --> 00:02:58,964
+managed connectors you configure.
+
+101
+00:02:59,092 --> 00:03:00,756
+The notebook is in the repo,
+
+102
+00:03:00,776 --> 00:03:01,603
+linked below.
+
+103
+00:03:01,623 --> 00:03:02,555
+Next episode:
+
+104
+00:03:02,575 --> 00:03:05,772
+REST APIs, JDBC and unstructured files,
+
+105
+00:03:05,792 --> 00:03:07,741
+and how to pick the right ingestion tool.
+
+106
+00:03:07,870 --> 00:03:09,564
+Subscribe so you do not miss it.
+

@@ -1,0 +1,388 @@
+1
+00:00:00,000 --> 00:00:01,717
+Here is an exam-style question.
+
+2
+00:00:01,846 --> 00:00:04,392
+In a silver table, empty email strings
+
+3
+00:00:04,412 --> 00:00:05,409
+must become null.
+
+4
+00:00:05,538 --> 00:00:06,907
+Which expression does that?
+
+5
+00:00:07,140 --> 00:00:08,451
+Lower of email?
+
+6
+00:00:08,742 --> 00:00:11,992
+nullif, of trim email and an empty string?
+
+7
+00:00:12,051 --> 00:00:14,152
+Coalesce of email and an empty string?
+
+8
+00:00:14,211 --> 00:00:15,661
+Or cast email as string?
+
+9
+00:00:15,720 --> 00:00:16,648
+Hold your answer.
+
+10
+00:00:16,776 --> 00:00:18,738
+We are going to clean some messy customers.
+
+11
+00:00:18,913 --> 00:00:20,560
+This is episode thirteen:
+
+12
+00:00:20,689 --> 00:00:21,895
+bronze to silver.
+
+13
+00:00:22,071 --> 00:00:24,322
+Bronze keeps data as it arrived.
+
+14
+00:00:24,416 --> 00:00:26,052
+Silver is the same data,
+
+15
+00:00:26,076 --> 00:00:28,246
+cleaned and typed, ready to join.
+
+16
+00:00:28,305 --> 00:00:31,335
+Look at six FreshCart customers in bronze.
+
+17
+00:00:31,463 --> 00:00:32,565
+Missing emails.
+
+18
+00:00:32,624 --> 00:00:34,950
+Emails in capitals, with spaces around
+
+19
+00:00:34,970 --> 00:00:35,410
+them.
+
+20
+00:00:35,504 --> 00:00:36,919
+Cities in lower case.
+
+21
+00:00:37,048 --> 00:00:39,566
+And signup dates in three different formats.
+
+22
+00:00:39,625 --> 00:00:40,263
+Count it.
+
+23
+00:00:40,357 --> 00:00:41,586
+Five hundred rows.
+
+24
+00:00:41,645 --> 00:00:43,947
+Four hundred and sixty eight emails that
+
+25
+00:00:43,967 --> 00:00:44,860
+are not null.
+
+26
+00:00:44,954 --> 00:00:46,590
+And twelve distinct cities,
+
+27
+00:00:46,649 --> 00:00:48,076
+for what should be six.
+
+28
+00:00:48,276 --> 00:00:51,124
+Now one create table statement fixes all
+
+29
+00:00:51,144 --> 00:00:51,688
+of it.
+
+30
+00:00:51,782 --> 00:00:54,231
+Cast the customer ID to BIGINT.
+
+31
+00:00:54,325 --> 00:00:55,512
+Trim the full name.
+
+32
+00:00:55,532 --> 00:00:56,360
+For the email:
+
+33
+00:00:56,380 --> 00:00:58,786
+trim it, lower it, and wrap it in null
+
+34
+00:00:58,806 --> 00:00:59,293
+if.
+
+35
+00:00:59,387 --> 00:01:02,010
+An empty string becomes a real null.
+
+36
+00:01:02,034 --> 00:01:03,024
+For the city:
+
+37
+00:01:03,044 --> 00:01:04,622
+trim and initcap.
+
+38
+00:01:04,681 --> 00:01:07,571
+Every spelling of Toronto becomes one value.
+
+39
+00:01:07,700 --> 00:01:08,605
+For the date:
+
+40
+00:01:08,629 --> 00:01:10,996
+try_to_date, once per format,
+
+41
+00:01:11,020 --> 00:01:12,204
+inside coalesce.
+
+42
+00:01:12,263 --> 00:01:14,595
+The first format that parses wins.
+
+43
+00:01:14,654 --> 00:01:17,312
+try_to_date returns null instead of failing.
+
+44
+00:01:17,441 --> 00:01:20,203
+And keep only rows with a customer ID.
+
+45
+00:01:20,436 --> 00:01:22,327
+Run the same checks on silver.
+
+46
+00:01:22,386 --> 00:01:23,767
+Five hundred rows.
+
+47
+00:01:23,896 --> 00:01:25,450
+Six distinct cities.
+
+48
+00:01:25,509 --> 00:01:27,772
+And five hundred signup dates parsed.
+
+49
+00:01:27,866 --> 00:01:28,724
+None lost.
+
+50
+00:01:28,748 --> 00:01:30,640
+The same six customers,
+
+51
+00:01:30,815 --> 00:01:32,660
+side by side with bronze.
+
+52
+00:01:32,719 --> 00:01:34,994
+Clean emails, proper cities,
+
+53
+00:01:35,088 --> 00:01:36,120
+real dates.
+
+54
+00:01:36,320 --> 00:01:38,726
+The same cleanup works in PySpark.
+
+55
+00:01:38,746 --> 00:01:40,243
+This time for orders.
+
+56
+00:01:40,476 --> 00:01:43,463
+withColumn, cast the order ID and customer
+
+57
+00:01:43,483 --> 00:01:44,760
+ID to BIGINT.
+
+58
+00:01:44,935 --> 00:01:47,070
+To timestamp on the order time.
+
+59
+00:01:47,245 --> 00:01:49,264
+Lower and trim on the status.
+
+60
+00:01:49,358 --> 00:01:52,399
+Then dropna, on the order ID only.
+
+61
+00:01:52,632 --> 00:01:55,301
+Rows without an order ID are removed.
+
+62
+00:01:55,325 --> 00:01:57,546
+Write it with mode overwrite,
+
+63
+00:01:57,566 --> 00:02:00,061
+and overwrite schema set to true,
+
+64
+00:02:00,085 --> 00:02:01,842
+because the column types changed.
+
+65
+00:02:01,862 --> 00:02:04,194
+Print schema shows the new types.
+
+66
+00:02:04,253 --> 00:02:06,497
+And the table has six hundred and eighteen
+
+67
+00:02:06,517 --> 00:02:07,062
+rows.
+
+68
+00:02:07,237 --> 00:02:08,780
+Six hundred and eighteen,
+
+69
+00:02:08,804 --> 00:02:10,150
+for six hundred orders.
+
+70
+00:02:10,511 --> 00:02:12,321
+Some orders arrived twice.
+
+71
+00:02:12,380 --> 00:02:14,578
+We deal with those duplicates in episode
+
+72
+00:02:14,598 --> 00:02:15,433
+sixteen.
+
+73
+00:02:15,633 --> 00:02:16,874
+Back to the question.
+
+74
+00:02:16,933 --> 00:02:19,196
+Empty email strings must become null.
+
+75
+00:02:19,255 --> 00:02:22,273
+nullif, of trim email and an empty string.
+
+76
+00:02:22,297 --> 00:02:23,109
+Answer B.
+
+77
+00:02:23,168 --> 00:02:24,653
+Coalesce does the opposite.
+
+78
+00:02:24,677 --> 00:02:26,569
+It turns nulls into a value.
+
+79
+00:02:26,628 --> 00:02:27,892
+Two quick questions.
+
+80
+00:02:27,951 --> 00:02:29,436
+Pause after each one.
+
+81
+00:02:29,530 --> 00:02:30,028
+One.
+
+82
+00:02:30,087 --> 00:02:32,339
+A date column has two formats.
+
+83
+00:02:32,433 --> 00:02:35,253
+Which pattern parses both without failing?
+
+84
+00:02:35,312 --> 00:02:37,006
+Coalesce of try_to_date,
+
+85
+00:02:37,031 --> 00:02:38,109
+once per format.
+
+86
+00:02:38,168 --> 00:02:38,678
+Two.
+
+87
+00:02:38,737 --> 00:02:41,225
+In PySpark, how do you remove rows where
+
+88
+00:02:41,245 --> 00:02:43,160
+only the order ID is null?
+
+89
+00:02:43,219 --> 00:02:46,573
+dropna, with subset set to order ID.
+
+90
+00:02:46,702 --> 00:02:48,465
+That is bronze to silver:
+
+91
+00:02:48,594 --> 00:02:51,228
+trim, lower, cast, and parse,
+
+92
+00:02:51,357 --> 00:02:53,353
+in SQL and PySpark.
+
+93
+00:02:53,377 --> 00:02:55,075
+The notebook is in the repo,
+
+94
+00:02:55,095 --> 00:02:55,896
+linked below.
+
+95
+00:02:55,955 --> 00:02:56,863
+Next episode:
+
+96
+00:02:56,883 --> 00:02:59,239
+columns, rows and arrays in PySpark.
+
+97
+00:02:59,333 --> 00:03:01,201
+Subscribe so you do not miss it.
+

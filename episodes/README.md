@@ -28,22 +28,22 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 | Ep 8 | Auto Loader basics | Free Edition | [`ep08-auto-loader/`](ep08-auto-loader/README.md): notebook, script, edited | |
 | Ep 9 | Auto Loader schema enforcement and evolution | Free Edition | [`ep09-schema-evolution/`](ep09-schema-evolution/README.md): notebook, script, edited | |
 | Ep 10 | JSON and nested data into Delta | Free Edition | [`ep10-nested-json/`](ep10-nested-json/README.md): notebook, script, edited | |
-| Ep 11 | Lakeflow Connect: standard vs managed connectors | Slides |  | |
-| Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition |  | |
+| Ep 11 | Lakeflow Connect: standard vs managed connectors | Free Edition | [`ep11-lakeflow-connect/`](ep11-lakeflow-connect/README.md): notebook, script, captions, edited | |
+| Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition | [`ep12-jdbc-rest-choose/`](ep12-jdbc-rest-choose/README.md): notebook, script, captions, edited | |
 | P2 | Practice questions: Ingestion and Loading | Slides | [`practice-questions/02-ingestion.md`](../practice-questions/02-ingestion.md) | |
 
 ## Module 3: Data Transformation and Modeling (22%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 13 | Bronze to silver: cleaning data | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
-| Ep 14 | Columns, rows and arrays | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
-| Ep 15 | Joins and unions | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
-| Ep 16 | Deduplication and aggregation | Free Edition | [`local-lab/02_freshcart_medallion.py`](../local-lab/02_freshcart_medallion.py) | |
-| Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition |  | |
-| Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition |  | |
-| Ep 19 | Data quality checks | Free Edition |  | |
-| Ep 20 | Spark tuning parameters | Free Edition + Local | [`local-lab/04_spark_settings.py`](../local-lab/04_spark_settings.py) | |
+| Ep 13 | Bronze to silver: cleaning data | Free Edition | [`ep13-bronze-to-silver/`](ep13-bronze-to-silver/README.md): notebook, script, captions, edited | |
+| Ep 14 | Columns, rows and arrays | Free Edition | [`ep14-columns-rows-arrays/`](ep14-columns-rows-arrays/README.md): notebook, script, captions, edited | |
+| Ep 15 | Joins and unions | Free Edition | [`ep15-joins-unions/`](ep15-joins-unions/README.md): notebook, script, captions, edited | |
+| Ep 16 | Deduplication and aggregation | Free Edition | [`ep16-dedup-aggregate/`](ep16-dedup-aggregate/README.md): notebook, script, captions, edited | |
+| Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition | [`ep17-declarative-pipelines/`](ep17-declarative-pipelines/README.md): notebook, script, captions, edited; pipeline.sql | |
+| Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition | [`ep18-gold-objects/`](ep18-gold-objects/README.md): notebook, script, captions, edited | |
+| Ep 19 | Data quality checks | Free Edition | [`ep19-data-quality/`](ep19-data-quality/README.md): notebook, script, captions, edited | |
+| Ep 20 | Spark tuning parameters | Free Edition + Local | [`ep20-spark-settings/`](ep20-spark-settings/README.md): notebook, script, captions, edited; lab script | |
 | P3 | Practice questions: Transformation and Modeling | Slides | [`practice-questions/03-transformation.md`](../practice-questions/03-transformation.md) | |
 
 ## Module 4: Working with Lakeflow Jobs (16%)

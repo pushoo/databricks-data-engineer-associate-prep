@@ -1,0 +1,564 @@
+1
+00:00:00,000 --> 00:00:01,613
+Here is an exam-style question.
+
+2
+00:00:01,672 --> 00:00:04,260
+In a Lakeflow Spark Declarative Pipeline,
+
+3
+00:00:04,284 --> 00:00:06,458
+which dataset type should read new JSON
+
+4
+00:00:06,478 --> 00:00:08,649
+files from a volume incrementally?
+
+5
+00:00:08,673 --> 00:00:09,775
+A streaming table?
+
+6
+00:00:09,799 --> 00:00:11,121
+A materialized view?
+
+7
+00:00:11,146 --> 00:00:11,818
+A view?
+
+8
+00:00:11,947 --> 00:00:13,316
+Or a temporary table?
+
+9
+00:00:13,340 --> 00:00:14,198
+Hold your answer.
+
+10
+00:00:14,257 --> 00:00:16,392
+We are going to build a pipeline from scratch.
+
+11
+00:00:16,451 --> 00:00:17,971
+This is episode seventeen:
+
+12
+00:00:18,065 --> 00:00:20,374
+Lakeflow Spark Declarative Pipelines.
+
+13
+00:00:20,398 --> 00:00:22,046
+You may know them by the old name,
+
+14
+00:00:22,175 --> 00:00:23,695
+Delta Live Tables.
+
+15
+00:00:23,895 --> 00:00:26,708
+Declarative means you say what each table
+
+16
+00:00:26,728 --> 00:00:27,632
+should contain.
+
+17
+00:00:27,691 --> 00:00:30,024
+The pipeline works out the order,
+
+18
+00:00:30,118 --> 00:00:33,704
+the dependencies, the retries and the compute.
+
+19
+00:00:33,729 --> 00:00:35,899
+Create a new ETL pipeline.
+
+20
+00:00:35,958 --> 00:00:38,198
+It opens in the pipeline editor,
+
+21
+00:00:38,257 --> 00:00:40,810
+with a transformations folder and one file.
+
+22
+00:00:40,834 --> 00:00:42,273
+Rename the pipeline:
+
+23
+00:00:42,297 --> 00:00:43,666
+FreshCart pipeline.
+
+24
+00:00:43,841 --> 00:00:46,325
+Set where its tables go by default.
+
+25
+00:00:46,384 --> 00:00:47,834
+Catalog, FreshCart.
+
+26
+00:00:47,858 --> 00:00:49,297
+Schema, pipeline.
+
+27
+00:00:49,391 --> 00:00:51,433
+The file starts as Python.
+
+28
+00:00:51,527 --> 00:00:52,873
+Switch it to SQL.
+
+29
+00:00:52,897 --> 00:00:55,965
+The same pipeline can mix SQL and Python
+
+30
+00:00:55,985 --> 00:00:56,739
+files.
+
+31
+00:00:56,939 --> 00:00:58,227
+Now three statements.
+
+32
+00:00:58,355 --> 00:00:59,063
+Bronze.
+
+33
+00:00:59,122 --> 00:01:01,361
+Create or refresh streaming table,
+
+34
+00:01:01,455 --> 00:01:02,546
+orders bronze.
+
+35
+00:01:02,674 --> 00:01:05,162
+Select everything, plus the file name from
+
+36
+00:01:05,182 --> 00:01:07,937
+the metadata column, so every row remembers
+
+37
+00:01:07,957 --> 00:01:08,978
+where it came from.
+
+38
+00:01:09,269 --> 00:01:11,276
+From stream, read_files,
+
+39
+00:01:11,335 --> 00:01:14,016
+on the landing folder, format JSON.
+
+40
+00:01:14,110 --> 00:01:16,338
+Stream read_files is Auto Loader.
+
+41
+00:01:16,513 --> 00:01:19,140
+Each run reads only files it has not seen
+
+42
+00:01:19,160 --> 00:01:19,845
+before.
+
+43
+00:01:20,044 --> 00:01:20,728
+Silver.
+
+44
+00:01:20,961 --> 00:01:23,189
+Create or refresh streaming table,
+
+45
+00:01:23,214 --> 00:01:25,453
+orders silver, with three expectations.
+
+46
+00:01:25,744 --> 00:01:27,810
+Valid order ID:
+
+47
+00:01:27,904 --> 00:01:30,190
+the order ID is not null.
+
+48
+00:01:30,284 --> 00:01:31,978
+On violation, fail update.
+
+49
+00:01:32,107 --> 00:01:33,174
+Known coupon:
+
+50
+00:01:33,198 --> 00:01:35,140
+the coupon is null, or one of two real
+
+51
+00:01:35,160 --> 00:01:35,751
+codes.
+
+52
+00:01:35,984 --> 00:01:37,702
+On violation, drop row.
+
+53
+00:01:37,761 --> 00:01:38,712
+Not cancelled:
+
+54
+00:01:38,736 --> 00:01:40,500
+the status is not cancelled.
+
+55
+00:01:40,628 --> 00:01:43,031
+No action given, so it only warns.
+
+56
+00:01:43,159 --> 00:01:46,413
+Then cast the IDs, parse the timestamp,
+
+57
+00:01:46,433 --> 00:01:47,837
+and lower the status.
+
+58
+00:01:47,931 --> 00:01:50,043
+From stream of orders bronze.
+
+59
+00:01:50,102 --> 00:01:52,834
+Reading from stream means silver also only
+
+60
+00:01:52,854 --> 00:01:54,583
+processes new bronze rows.
+
+61
+00:01:54,758 --> 00:01:55,314
+Gold.
+
+62
+00:01:55,373 --> 00:01:58,217
+Create or refresh materialized view,
+
+63
+00:01:58,392 --> 00:01:59,447
+daily orders.
+
+64
+00:01:59,622 --> 00:02:02,048
+Count orders by date and status,
+
+65
+00:02:02,107 --> 00:02:05,090
+from orders silver, group by all.
+
+66
+00:02:05,323 --> 00:02:08,271
+A materialized view stores its result,
+
+67
+00:02:08,295 --> 00:02:10,674
+and recomputes when the pipeline runs.
+
+68
+00:02:10,874 --> 00:02:11,964
+Run the pipeline.
+
+69
+00:02:11,989 --> 00:02:13,300
+The first run failed.
+
+70
+00:02:13,428 --> 00:02:15,440
+Those table names still belonged to an
+
+71
+00:02:15,460 --> 00:02:16,829
+earlier test pipeline.
+
+72
+00:02:16,888 --> 00:02:19,236
+A table can belong to only one pipeline
+
+73
+00:02:19,256 --> 00:02:20,010
+at a time.
+
+74
+00:02:20,139 --> 00:02:22,058
+Drop the old tables, run again,
+
+75
+00:02:22,078 --> 00:02:23,005
+and it works.
+
+76
+00:02:23,030 --> 00:02:25,409
+The tables tab shows every dataset.
+
+77
+00:02:25,468 --> 00:02:27,573
+Orders bronze, six hundred and eighteen
+
+78
+00:02:27,593 --> 00:02:28,161
+rows.
+
+79
+00:02:28,254 --> 00:02:30,510
+Orders silver, five hundred and seventy
+
+80
+00:02:30,530 --> 00:02:31,040
+nine.
+
+81
+00:02:31,169 --> 00:02:33,362
+Daily orders, recomputed in full.
+
+82
+00:02:33,421 --> 00:02:34,987
+Expectations on silver:
+
+83
+00:02:35,116 --> 00:02:36,628
+one met, two unmet.
+
+84
+00:02:36,648 --> 00:02:37,367
+Open it.
+
+85
+00:02:37,426 --> 00:02:39,422
+Five hundred and seventy nine written.
+
+86
+00:02:39,481 --> 00:02:41,849
+Thirty nine dropped, all by known coupon.
+
+87
+00:02:41,977 --> 00:02:43,850
+Not cancelled failed on one hundred and
+
+88
+00:02:43,870 --> 00:02:44,879
+twenty nine rows.
+
+89
+00:02:44,938 --> 00:02:46,539
+But they were kept, and counted.
+
+90
+00:02:46,668 --> 00:02:48,966
+Valid order ID never failed.
+
+91
+00:02:49,166 --> 00:02:51,266
+The pipeline graph draws the flow.
+
+92
+00:02:51,325 --> 00:02:51,851
+Source:
+
+93
+00:02:51,871 --> 00:02:52,753
+Auto Loader.
+
+94
+00:02:52,846 --> 00:02:55,249
+Then the bronze streaming table,
+
+95
+00:02:55,308 --> 00:02:56,816
+the silver streaming table,
+
+96
+00:02:56,840 --> 00:02:58,325
+and the materialized view.
+
+97
+00:02:58,454 --> 00:02:59,904
+You never wrote that order.
+
+98
+00:03:00,033 --> 00:03:02,191
+The pipeline read it from your queries.
+
+99
+00:03:02,367 --> 00:03:04,355
+The run used serverless compute,
+
+100
+00:03:04,375 --> 00:03:05,466
+in triggered mode:
+
+101
+00:03:05,490 --> 00:03:07,579
+process what is new, then stop.
+
+102
+00:03:07,638 --> 00:03:09,553
+Continuous mode would keep running.
+
+103
+00:03:09,577 --> 00:03:11,863
+These are normal Unity Catalog tables.
+
+104
+00:03:11,887 --> 00:03:13,558
+Query them from any notebook.
+
+105
+00:03:13,582 --> 00:03:15,601
+SHOW TABLES lists all three.
+
+106
+00:03:15,626 --> 00:03:17,541
+The row counts match the graph.
+
+107
+00:03:17,600 --> 00:03:19,391
+And daily orders has nine rows:
+
+108
+00:03:19,411 --> 00:03:20,896
+three days, three statuses.
+
+109
+00:03:20,955 --> 00:03:22,626
+Cancelled orders are still there.
+
+110
+00:03:22,720 --> 00:03:24,031
+A warning keeps the row.
+
+111
+00:03:24,090 --> 00:03:26,009
+Data quality gets its own episode,
+
+112
+00:03:26,029 --> 00:03:26,794
+nineteen.
+
+113
+00:03:26,993 --> 00:03:28,200
+Back to the question.
+
+114
+00:03:28,560 --> 00:03:31,362
+New JSON files, read incrementally.
+
+115
+00:03:31,382 --> 00:03:32,542
+A streaming table.
+
+116
+00:03:32,566 --> 00:03:33,494
+Answer A.
+
+117
+00:03:33,622 --> 00:03:36,489
+A materialized view recomputes its result.
+
+118
+00:03:36,583 --> 00:03:38,804
+It does not track which files it has already
+
+119
+00:03:38,824 --> 00:03:39,310
+read.
+
+120
+00:03:39,543 --> 00:03:40,800
+Two quick questions.
+
+121
+00:03:40,820 --> 00:03:42,317
+Pause after each one.
+
+122
+00:03:42,411 --> 00:03:42,921
+One.
+
+123
+00:03:43,049 --> 00:03:45,858
+An expectation has no on violation clause.
+
+124
+00:03:45,917 --> 00:03:47,507
+What happens to a failing row?
+
+125
+00:03:47,531 --> 00:03:50,061
+It is kept, and the failure is recorded
+
+126
+00:03:50,294 --> 00:03:51,326
+in the metrics.
+
+127
+00:03:51,350 --> 00:03:51,953
+Two.
+
+128
+00:03:52,012 --> 00:03:54,674
+In a pipeline, how does silver read only
+
+129
+00:03:54,694 --> 00:03:56,133
+new rows from bronze?
+
+130
+00:03:56,192 --> 00:03:57,991
+From stream of the bronze table.
+
+131
+00:03:58,050 --> 00:04:00,196
+That is a declarative pipeline:
+
+132
+00:04:00,255 --> 00:04:02,906
+streaming tables, a materialized view,
+
+133
+00:04:02,926 --> 00:04:05,537
+and expectations, in one SQL file.
+
+134
+00:04:05,561 --> 00:04:06,969
+The code is in the repo,
+
+135
+00:04:06,989 --> 00:04:07,778
+linked below.
+
+136
+00:04:07,802 --> 00:04:08,734
+Next episode:
+
+137
+00:04:08,754 --> 00:04:10,220
+view, materialized view,
+
+138
+00:04:10,240 --> 00:04:11,748
+streaming table, or table.
+
+139
+00:04:11,773 --> 00:04:13,448
+Which one sees new data,
+
+140
+00:04:13,468 --> 00:04:14,070
+and when.
+
+141
+00:04:14,164 --> 00:04:15,998
+Subscribe so you do not miss it.
+

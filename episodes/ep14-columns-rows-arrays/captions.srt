@@ -1,0 +1,368 @@
+1
+00:00:00,000 --> 00:00:01,764
+Here is an exam-style question.
+
+2
+00:00:01,939 --> 00:00:04,067
+In PySpark, you need the domain part of
+
+3
+00:00:04,087 --> 00:00:05,061
+an email column.
+
+4
+00:00:05,120 --> 00:00:06,524
+Which expression works?
+
+5
+00:00:06,757 --> 00:00:09,454
+F.split of email on the at sign,
+
+6
+00:00:09,474 --> 00:00:10,506
+get item one?
+
+7
+00:00:10,797 --> 00:00:12,758
+F.explode of email?
+
+8
+00:00:13,119 --> 00:00:15,847
+F.substring of email and the at sign?
+
+9
+00:00:15,871 --> 00:00:17,662
+Or column email dot drop?
+
+10
+00:00:17,682 --> 00:00:18,842
+Hold your answer.
+
+11
+00:00:18,936 --> 00:00:21,408
+We are going to reshape the silver customers.
+
+12
+00:00:21,536 --> 00:00:23,405
+This is episode fourteen:
+
+13
+00:00:23,580 --> 00:00:25,831
+columns, rows and arrays.
+
+14
+00:00:26,031 --> 00:00:28,449
+Start with the silver customers table from
+
+15
+00:00:28,469 --> 00:00:29,355
+last episode.
+
+16
+00:00:29,375 --> 00:00:31,665
+Customer ID, full name,
+
+17
+00:00:31,685 --> 00:00:33,902
+email, city and signup date.
+
+18
+00:00:33,961 --> 00:00:36,305
+Now chain four column operations.
+
+19
+00:00:36,480 --> 00:00:38,232
+withColumn email domain:
+
+20
+00:00:38,407 --> 00:00:40,960
+split the email on the at sign,
+
+21
+00:00:40,985 --> 00:00:42,389
+and get item one.
+
+22
+00:00:42,447 --> 00:00:45,133
+Item zero is the name, item one is the
+
+23
+00:00:45,153 --> 00:00:45,644
+domain.
+
+24
+00:00:45,664 --> 00:00:47,265
+withColumn name parts:
+
+25
+00:00:47,324 --> 00:00:49,517
+split the full name on a space.
+
+26
+00:00:49,542 --> 00:00:50,706
+That gives an array.
+
+27
+00:00:50,726 --> 00:00:52,041
+withColumn first name:
+
+28
+00:00:52,061 --> 00:00:53,941
+take element zero of that array.
+
+29
+00:00:53,965 --> 00:00:55,299
+withColumnRenamed:
+
+30
+00:00:55,358 --> 00:00:57,413
+signup date becomes joined on.
+
+31
+00:00:57,472 --> 00:00:59,031
+And drop the helper column,
+
+32
+00:00:59,051 --> 00:00:59,932
+name parts.
+
+33
+00:01:00,026 --> 00:01:00,884
+Display it.
+
+34
+00:01:00,908 --> 00:01:03,520
+The new columns sit next to the old ones.
+
+35
+00:01:03,719 --> 00:01:04,763
+Rows next.
+
+36
+00:01:04,857 --> 00:01:06,996
+Filter keeps rows where a condition is
+
+37
+00:01:07,016 --> 00:01:07,503
+true.
+
+38
+00:01:07,678 --> 00:01:10,777
+City equals Toronto, and email is not null.
+
+39
+00:01:10,906 --> 00:01:14,225
+In PySpark, each condition goes in brackets,
+
+40
+00:01:14,400 --> 00:01:15,785
+joined with an ampersand.
+
+41
+00:01:15,805 --> 00:01:17,244
+Five hundred customers.
+
+42
+00:01:17,419 --> 00:01:19,315
+Seventy two of them in Toronto with an
+
+43
+00:01:19,335 --> 00:01:19,821
+email.
+
+44
+00:01:19,846 --> 00:01:22,480
+The same thing in SQL, side by side.
+
+45
+00:01:22,574 --> 00:01:24,795
+Split of full name, element zero,
+
+46
+00:01:24,815 --> 00:01:25,789
+for the first name.
+
+47
+00:01:26,022 --> 00:01:27,635
+Split part of the email,
+
+48
+00:01:27,659 --> 00:01:29,249
+part two, for the domain.
+
+49
+00:01:29,424 --> 00:01:31,524
+And a where clause with the same filter.
+
+50
+00:01:31,618 --> 00:01:33,904
+PySpark and SQL, same answer.
+
+51
+00:01:33,963 --> 00:01:36,517
+The exam shows both, so read both.
+
+52
+00:01:36,716 --> 00:01:37,760
+Now arrays.
+
+53
+00:01:37,784 --> 00:01:40,686
+collect_set groups values into an array,
+
+54
+00:01:40,710 --> 00:01:41,940
+without duplicates.
+
+55
+00:01:41,999 --> 00:01:44,296
+collect_list would keep duplicates.
+
+56
+00:01:44,355 --> 00:01:47,017
+For every customer, collect the set of
+
+57
+00:01:47,037 --> 00:01:48,697
+product IDs they bought.
+
+58
+00:01:48,872 --> 00:01:50,531
+Size counts the items.
+
+59
+00:01:50,660 --> 00:01:51,982
+Order by size:
+
+60
+00:01:52,076 --> 00:01:54,815
+customer one has bought all twenty products.
+
+61
+00:01:54,874 --> 00:01:57,079
+And explode goes back the other way.
+
+62
+00:01:57,370 --> 00:01:59,331
+One row per array element.
+
+63
+00:01:59,506 --> 00:02:01,367
+Customer two has three products in the
+
+64
+00:02:01,387 --> 00:02:01,908
+array.
+
+65
+00:02:02,002 --> 00:02:04,544
+Explode it, and you get three rows.
+
+66
+00:02:04,744 --> 00:02:05,966
+Back to the question.
+
+67
+00:02:05,986 --> 00:02:07,429
+The domain of an email.
+
+68
+00:02:07,449 --> 00:02:09,333
+F.split on the at sign,
+
+69
+00:02:09,353 --> 00:02:10,250
+get item one.
+
+70
+00:02:10,270 --> 00:02:11,221
+Answer A.
+
+71
+00:02:11,246 --> 00:02:13,559
+Explode works on arrays and maps,
+
+72
+00:02:13,579 --> 00:02:14,484
+not strings.
+
+73
+00:02:14,578 --> 00:02:16,330
+Substring takes positions,
+
+74
+00:02:16,354 --> 00:02:17,259
+not a character.
+
+75
+00:02:17,318 --> 00:02:18,687
+Two quick questions.
+
+76
+00:02:18,746 --> 00:02:20,149
+Pause after each one.
+
+77
+00:02:20,208 --> 00:02:20,695
+One.
+
+78
+00:02:20,719 --> 00:02:22,986
+Which function builds an array of values
+
+79
+00:02:23,006 --> 00:02:24,921
+per group, without duplicates?
+
+80
+00:02:24,980 --> 00:02:25,931
+collect_set.
+
+81
+00:02:25,955 --> 00:02:26,523
+Two.
+
+82
+00:02:26,756 --> 00:02:29,279
+Which method renames a column in PySpark?
+
+83
+00:02:29,299 --> 00:02:30,540
+withColumnRenamed.
+
+84
+00:02:30,564 --> 00:02:32,874
+That is columns, rows and arrays:
+
+85
+00:02:32,933 --> 00:02:34,515
+withColumn, drop, rename,
+
+86
+00:02:34,535 --> 00:02:36,315
+filter, split and explode.
+
+87
+00:02:36,335 --> 00:02:38,126
+The notebook is in the repo,
+
+88
+00:02:38,146 --> 00:02:38,993
+linked below.
+
+89
+00:02:39,168 --> 00:02:40,223
+Next episode:
+
+90
+00:02:40,282 --> 00:02:43,316
+joins and unions, and the union trap that
+
+91
+00:02:43,336 --> 00:02:45,541
+silently mixes up your columns.
+
+92
+00:02:45,774 --> 00:02:47,758
+Subscribe so you do not miss it.
+

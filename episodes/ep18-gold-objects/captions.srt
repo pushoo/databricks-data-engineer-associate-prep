@@ -1,0 +1,440 @@
+1
+00:00:00,000 --> 00:00:01,741
+Here is an exam-style question.
+
+2
+00:00:01,916 --> 00:00:04,183
+A dashboard needs a stored aggregate that
+
+3
+00:00:04,203 --> 00:00:05,920
+Databricks keeps up to date,
+
+4
+00:00:06,095 --> 00:00:08,544
+refreshing incrementally where it can,
+
+5
+00:00:08,568 --> 00:00:10,843
+with no pipeline code for you to manage.
+
+6
+00:00:11,204 --> 00:00:12,863
+Which object do you create?
+
+7
+00:00:12,887 --> 00:00:13,598
+A table?
+
+8
+00:00:13,618 --> 00:00:14,349
+A view?
+
+9
+00:00:14,408 --> 00:00:15,858
+A materialized view?
+
+10
+00:00:15,952 --> 00:00:17,217
+Or a streaming table?
+
+11
+00:00:17,241 --> 00:00:18,343
+Hold your answer.
+
+12
+00:00:18,402 --> 00:00:20,773
+We are going to build all four on the same
+
+13
+00:00:20,793 --> 00:00:21,315
+data.
+
+14
+00:00:21,409 --> 00:00:23,254
+This is episode eighteen:
+
+15
+00:00:23,313 --> 00:00:24,717
+gold layer objects.
+
+16
+00:00:24,917 --> 00:00:27,103
+Start with a sales table in a new gold
+
+17
+00:00:27,123 --> 00:00:27,865
+schema.
+
+18
+00:00:27,924 --> 00:00:30,899
+Order ID, product ID and line total,
+
+19
+00:00:30,919 --> 00:00:32,405
+from silver order items.
+
+20
+00:00:32,533 --> 00:00:35,044
+Now four objects, each with the same query:
+
+21
+00:00:35,064 --> 00:00:37,413
+the number of lines, and the total revenue.
+
+22
+00:00:37,433 --> 00:00:38,140
+A table.
+
+23
+00:00:38,199 --> 00:00:40,067
+Create table as select.
+
+24
+00:00:40,242 --> 00:00:41,905
+It stores the result once,
+
+25
+00:00:41,925 --> 00:00:42,946
+as a snapshot.
+
+26
+00:00:43,005 --> 00:00:43,829
+A view.
+
+27
+00:00:44,120 --> 00:00:45,210
+Create view.
+
+28
+00:00:45,269 --> 00:00:47,149
+It stores only the query.
+
+29
+00:00:47,208 --> 00:00:49,789
+Nothing is computed until someone reads
+
+30
+00:00:49,809 --> 00:00:50,168
+it.
+
+31
+00:00:50,227 --> 00:00:51,781
+A materialized view.
+
+32
+00:00:52,015 --> 00:00:54,487
+It stores the result, like a table,
+
+33
+00:00:54,511 --> 00:00:56,379
+and knows how to refresh it.
+
+34
+00:00:56,554 --> 00:00:59,495
+Databricks creates a serverless pipeline
+
+35
+00:00:59,515 --> 00:01:01,127
+for it behind the scenes.
+
+36
+00:01:01,186 --> 00:01:03,883
+A streaming table, reading from stream
+
+37
+00:01:03,903 --> 00:01:04,668
+of sales.
+
+38
+00:01:04,960 --> 00:01:07,617
+It processes each new row once,
+
+39
+00:01:07,711 --> 00:01:09,696
+and remembers where it stopped.
+
+40
+00:01:09,895 --> 00:01:11,160
+Query all four.
+
+41
+00:01:11,393 --> 00:01:13,981
+One thousand eight hundred and eighty lines.
+
+42
+00:01:14,156 --> 00:01:16,307
+Twenty seven thousand eight hundred and
+
+43
+00:01:16,327 --> 00:01:17,545
+thirty nine dollars.
+
+44
+00:01:17,999 --> 00:01:18,977
+All the same.
+
+45
+00:01:18,997 --> 00:01:20,308
+Now add one sale.
+
+46
+00:01:20,402 --> 00:01:22,309
+Order nine nine nine nine,
+
+47
+00:01:22,329 --> 00:01:23,536
+one hundred dollars.
+
+48
+00:01:23,769 --> 00:01:24,720
+Query again.
+
+49
+00:01:24,814 --> 00:01:27,278
+The view says one thousand eight hundred
+
+50
+00:01:27,298 --> 00:01:29,329
+and eighty one, and the new revenue.
+
+51
+00:01:29,423 --> 00:01:31,221
+It ran the query just now.
+
+52
+00:01:31,280 --> 00:01:34,093
+The table, the materialized view and the
+
+53
+00:01:34,113 --> 00:01:36,879
+streaming table still say one thousand
+
+54
+00:01:36,899 --> 00:01:38,164
+eight hundred and eighty.
+
+55
+00:01:38,339 --> 00:01:40,196
+They hold stored results.
+
+56
+00:01:40,371 --> 00:01:42,413
+Refresh the materialized view,
+
+57
+00:01:42,472 --> 00:01:44,259
+and refresh the streaming table.
+
+58
+00:01:44,284 --> 00:01:45,757
+Query a last time.
+
+59
+00:01:45,816 --> 00:01:47,712
+The materialized view and the streaming
+
+60
+00:01:47,732 --> 00:01:49,941
+table now see the new sale.
+
+61
+00:01:49,961 --> 00:01:52,576
+The table still says one thousand eight
+
+62
+00:01:52,596 --> 00:01:53,640
+hundred and eighty.
+
+63
+00:01:53,815 --> 00:01:55,451
+Nothing refreshes a table.
+
+64
+00:01:55,545 --> 00:01:57,274
+You rewrite it yourself.
+
+65
+00:01:57,475 --> 00:02:00,144
+So here is the table to remember.
+
+66
+00:02:00,203 --> 00:02:02,157
+A view is always fresh,
+
+67
+00:02:02,177 --> 00:02:04,788
+but it pays the full cost on every read.
+
+68
+00:02:04,847 --> 00:02:06,762
+A table is fast to read,
+
+69
+00:02:06,821 --> 00:02:08,840
+but frozen until you rewrite it.
+
+70
+00:02:08,934 --> 00:02:11,468
+A materialized view is fast to read,
+
+71
+00:02:11,488 --> 00:02:14,239
+and refreshes on demand or on a schedule.
+
+72
+00:02:14,263 --> 00:02:17,076
+Where it can, the refresh is incremental.
+
+73
+00:02:17,096 --> 00:02:19,514
+A streaming table is for data that only
+
+74
+00:02:19,534 --> 00:02:20,114
+grows.
+
+75
+00:02:20,243 --> 00:02:22,146
+New rows are processed once.
+
+76
+00:02:22,205 --> 00:02:25,280
+If old source rows are updated or deleted,
+
+77
+00:02:25,455 --> 00:02:27,467
+a streaming table does not go back and
+
+78
+00:02:27,487 --> 00:02:28,206
+change them.
+
+79
+00:02:28,381 --> 00:02:31,043
+For gold aggregates, the usual choice is
+
+80
+00:02:31,063 --> 00:02:32,455
+a materialized view.
+
+81
+00:02:32,655 --> 00:02:33,838
+Back to the question.
+
+82
+00:02:34,013 --> 00:02:36,683
+A stored aggregate, kept up to date,
+
+83
+00:02:36,707 --> 00:02:39,249
+refreshed incrementally where possible,
+
+84
+00:02:39,342 --> 00:02:41,025
+no pipeline code to manage.
+
+85
+00:02:41,084 --> 00:02:42,488
+A materialized view.
+
+86
+00:02:42,512 --> 00:02:43,498
+Answer C.
+
+87
+00:02:43,626 --> 00:02:45,332
+A view stores nothing.
+
+88
+00:02:45,426 --> 00:02:47,178
+A table never refreshes.
+
+89
+00:02:47,272 --> 00:02:50,046
+A streaming table only appends new rows.
+
+90
+00:02:50,174 --> 00:02:51,439
+Two quick questions.
+
+91
+00:02:51,614 --> 00:02:53,076
+Pause after each one.
+
+92
+00:02:53,135 --> 00:02:53,680
+One.
+
+93
+00:02:54,133 --> 00:02:57,105
+Which object always shows the latest data,
+
+94
+00:02:57,164 --> 00:02:58,881
+but recomputes on every read?
+
+95
+00:02:59,114 --> 00:02:59,856
+A view.
+
+96
+00:02:59,950 --> 00:03:00,553
+Two.
+
+97
+00:03:00,577 --> 00:03:02,937
+Which object is built for sources that
+
+98
+00:03:02,957 --> 00:03:05,433
+only grow, and does not go back for updated
+
+99
+00:03:05,453 --> 00:03:06,021
+rows?
+
+100
+00:03:06,080 --> 00:03:07,205
+A streaming table.
+
+101
+00:03:07,380 --> 00:03:08,912
+That is gold objects:
+
+102
+00:03:08,936 --> 00:03:11,250
+table, view, materialized view and streaming
+
+103
+00:03:11,270 --> 00:03:12,766
+table, side by side.
+
+104
+00:03:13,220 --> 00:03:14,860
+The notebook is in the repo,
+
+105
+00:03:14,880 --> 00:03:15,715
+linked below.
+
+106
+00:03:15,948 --> 00:03:16,888
+Next episode:
+
+107
+00:03:16,912 --> 00:03:17,875
+data quality.
+
+108
+00:03:17,899 --> 00:03:20,143
+Expectations, and CHECK constraints on
+
+109
+00:03:20,163 --> 00:03:21,149
+Delta tables.
+
+110
+00:03:21,324 --> 00:03:23,239
+Subscribe so you do not miss it.
+

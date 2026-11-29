@@ -50,23 +50,23 @@ For every video, the loop is: **read, build, rebuild from blank, outline, record
 - [ ] Dec 14: voucher email arrives; note its expiry date here: ______
 - [ ] **Book the exam** for the week of Feb 1 (before the voucher expires)
 - [ ] Ep 10: JSON and nested data. Edited, ready to publish. See [episodes/ep10-nested-json](episodes/ep10-nested-json/README.md)
-- [ ] Ep 11: Lakeflow Connect
-- [ ] Ep 12: JDBC, ODBC, REST and choosing the right tool
+- [ ] Ep 11: Lakeflow Connect. Edited, ready to publish. See [episodes/ep11-lakeflow-connect](episodes/ep11-lakeflow-connect/README.md)
+- [ ] Ep 12: JDBC, ODBC, REST and choosing the right tool. Edited, ready to publish. See [episodes/ep12-jdbc-rest-choose](episodes/ep12-jdbc-rest-choose/README.md)
 - [ ] P2: Practice questions, Ingestion
 
 ## Week 5: Dec 21-27. Transformation, part 1
 
-- [ ] Ep 13: Bronze to silver
-- [ ] Ep 14: Columns, rows and arrays
-- [ ] Ep 15: Joins and unions
-- [ ] Ep 16: Deduplication and aggregation
+- [ ] Ep 13: Bronze to silver. Edited, ready to publish. See [episodes/ep13-bronze-to-silver](episodes/ep13-bronze-to-silver/README.md)
+- [ ] Ep 14: Columns, rows and arrays. Edited, ready to publish. See [episodes/ep14-columns-rows-arrays](episodes/ep14-columns-rows-arrays/README.md)
+- [ ] Ep 15: Joins and unions. Edited, ready to publish. See [episodes/ep15-joins-unions](episodes/ep15-joins-unions/README.md)
+- [ ] Ep 16: Deduplication and aggregation. Edited, ready to publish. See [episodes/ep16-dedup-aggregate](episodes/ep16-dedup-aggregate/README.md)
 
 ## Week 6: Dec 28-Jan 3. Transformation, part 2
 
-- [ ] Ep 17: Lakeflow Spark Declarative Pipelines
-- [ ] Ep 18: Gold layer objects
-- [ ] Ep 19: Data quality checks
-- [ ] Ep 20: Spark tuning parameters
+- [ ] Ep 17: Lakeflow Spark Declarative Pipelines. Edited, ready to publish. See [episodes/ep17-declarative-pipelines](episodes/ep17-declarative-pipelines/README.md)
+- [ ] Ep 18: Gold layer objects. Edited, ready to publish. See [episodes/ep18-gold-objects](episodes/ep18-gold-objects/README.md)
+- [ ] Ep 19: Data quality checks. Edited, ready to publish. See [episodes/ep19-data-quality](episodes/ep19-data-quality/README.md)
+- [ ] Ep 20: Spark tuning parameters. Edited, ready to publish. See [episodes/ep20-spark-settings](episodes/ep20-spark-settings/README.md)
 - [ ] P3: Practice questions, Transformation
 
 ## Week 7: Jan 4-10. Lakeflow Jobs

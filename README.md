@@ -17,6 +17,7 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 | [docs/ep11-20-research.md](docs/ep11-20-research.md) | YouTube research and the plan for Episodes 11 to 20 |
 | [docs/viewer-review-ep01-10.md](docs/viewer-review-ep01-10.md) | A viewer's review of Episodes 1 to 10, and what changed |
 | [docs/youtube-metadata.md](docs/youtube-metadata.md) | Titles, descriptions with chapters, and tags for Episodes 1 to 10 |
+| [docs/youtube-metadata-11-20.md](docs/youtube-metadata-11-20.md) | Titles, descriptions with chapters, and tags for Episodes 11 to 20 |
 | [episodes/ep01-roadmap](episodes/ep01-roadmap/README.md) | Episode 1: narration script and shot-by-shot edit plan |
 
 ## The exam in brief
@@ -65,7 +66,7 @@ docs/                   episode template, exam-traps sheet, video style, YouTube
 project/                FreshCart: the one project used in every episode
 local-lab/              open-source Spark + Delta scripts for your laptop
 practice-questions/     starter bank of original questions, 5 per exam section
-episodes/               index of all 46 videos; one folder per video (ep01-roadmap is scripted)
+episodes/               index of all 46 videos; one folder per finished video (Ep 1 to 20 so far)
 ```
 
 ## The playlist

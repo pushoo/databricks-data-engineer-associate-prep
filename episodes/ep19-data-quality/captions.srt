@@ -1,0 +1,452 @@
+1
+00:00:00,000 --> 00:00:01,891
+Here is an exam-style question.
+
+2
+00:00:01,950 --> 00:00:04,102
+A pipeline expectation is declared with
+
+3
+00:00:04,122 --> 00:00:05,618
+on violation drop row.
+
+4
+00:00:05,979 --> 00:00:07,789
+What happens to rows that fail it?
+
+5
+00:00:07,814 --> 00:00:09,101
+The pipeline stops?
+
+6
+00:00:09,125 --> 00:00:11,184
+The rows are removed, and counted in the
+
+7
+00:00:11,204 --> 00:00:12,526
+data quality metrics?
+
+8
+00:00:12,620 --> 00:00:14,697
+The rows are written, with a warning?
+
+9
+00:00:14,721 --> 00:00:17,298
+Or the rows go to the _rescued_data column?
+
+10
+00:00:17,473 --> 00:00:18,586
+Hold your answer.
+
+11
+00:00:18,645 --> 00:00:20,460
+We are going to read the metrics from our
+
+12
+00:00:20,480 --> 00:00:21,152
+pipeline.
+
+13
+00:00:21,176 --> 00:00:23,010
+This is episode nineteen:
+
+14
+00:00:23,034 --> 00:00:24,159
+data quality.
+
+15
+00:00:24,359 --> 00:00:26,742
+There are two places to check data quality
+
+16
+00:00:26,762 --> 00:00:27,702
+on Databricks.
+
+17
+00:00:27,935 --> 00:00:30,233
+Expectations, inside a pipeline.
+
+18
+00:00:30,327 --> 00:00:32,601
+And constraints, on a Delta table.
+
+19
+00:00:32,660 --> 00:00:35,055
+An expectation is a rule on each row,
+
+20
+00:00:35,075 --> 00:00:36,595
+with one of three actions.
+
+21
+00:00:36,770 --> 00:00:37,582
+No action:
+
+22
+00:00:37,815 --> 00:00:38,383
+warn.
+
+23
+00:00:38,674 --> 00:00:41,483
+The row is kept, and the failure is counted.
+
+24
+00:00:41,716 --> 00:00:42,609
+Drop row:
+
+25
+00:00:42,633 --> 00:00:44,977
+the row is removed, and counted.
+
+26
+00:00:45,153 --> 00:00:46,104
+Fail update:
+
+27
+00:00:46,163 --> 00:00:48,298
+one bad row stops the update.
+
+28
+00:00:48,473 --> 00:00:49,772
+Nothing is written.
+
+29
+00:00:49,973 --> 00:00:52,054
+Our silver table from episode seventeen
+
+30
+00:00:52,074 --> 00:00:53,165
+has one of each.
+
+31
+00:00:53,456 --> 00:00:55,916
+Open orders silver in the pipeline.
+
+32
+00:00:56,045 --> 00:00:58,517
+Five hundred and seventy nine rows written.
+
+33
+00:00:58,541 --> 00:00:59,748
+Thirty nine dropped.
+
+34
+00:00:59,981 --> 00:01:01,586
+Known coupon, drop row:
+
+35
+00:01:01,606 --> 00:01:03,207
+thirty nine failed records,
+
+36
+00:01:03,232 --> 00:01:04,787
+six point three percent.
+
+37
+00:01:04,962 --> 00:01:06,451
+Those are the dropped rows.
+
+38
+00:01:06,471 --> 00:01:07,740
+Not cancelled, warn:
+
+39
+00:01:07,760 --> 00:01:09,771
+one hundred and twenty nine failed records.
+
+40
+00:01:09,791 --> 00:01:11,428
+Kept, and still in silver.
+
+41
+00:01:11,487 --> 00:01:13,823
+Valid order ID, fail update:
+
+42
+00:01:13,843 --> 00:01:14,911
+zero failures.
+
+43
+00:01:14,935 --> 00:01:17,051
+If even one order ID were null,
+
+44
+00:01:17,071 --> 00:01:18,568
+the whole update would stop.
+
+45
+00:01:18,592 --> 00:01:20,650
+The graph shows the same thing on the silver
+
+46
+00:01:20,670 --> 00:01:21,133
+node.
+
+47
+00:01:21,158 --> 00:01:22,979
+Dropped rows, and warnings.
+
+48
+00:01:23,073 --> 00:01:25,062
+Every count comes from the pipeline event
+
+49
+00:01:25,082 --> 00:01:27,558
+log, so you can query data quality over
+
+50
+00:01:27,578 --> 00:01:28,250
+time.
+
+51
+00:01:28,450 --> 00:01:30,098
+Now constraints.
+
+52
+00:01:30,122 --> 00:01:31,507
+They live on a Delta table,
+
+53
+00:01:31,527 --> 00:01:32,942
+outside any pipeline.
+
+54
+00:01:33,175 --> 00:01:35,833
+Make a copy of the silver customers:
+
+55
+00:01:35,927 --> 00:01:37,586
+customers_dq.
+
+56
+00:01:37,761 --> 00:01:40,001
+Alter column customer ID,
+
+57
+00:01:40,176 --> 00:01:41,383
+set not null.
+
+58
+00:01:41,558 --> 00:01:44,494
+Insert a customer with a null ID.
+
+59
+00:01:44,518 --> 00:01:45,423
+It fails.
+
+60
+00:01:45,482 --> 00:01:48,487
+Delta not null constraint violated.
+
+61
+00:01:48,721 --> 00:01:50,705
+Next, a CHECK constraint.
+
+62
+00:01:50,938 --> 00:01:52,899
+Add constraint positive ID:
+
+63
+00:01:52,923 --> 00:01:55,895
+customer ID must be greater than zero.
+
+64
+00:01:55,954 --> 00:01:58,360
+When you add it, Delta checks the existing
+
+65
+00:01:58,380 --> 00:01:59,215
+rows first.
+
+66
+00:01:59,274 --> 00:02:01,955
+All five hundred pass, so it is accepted.
+
+67
+00:02:02,049 --> 00:02:04,695
+Insert customer minus five.
+
+68
+00:02:04,789 --> 00:02:05,578
+It fails.
+
+69
+00:02:05,671 --> 00:02:08,763
+CHECK constraint positive ID violated,
+
+70
+00:02:08,783 --> 00:02:11,208
+by a row with customer ID minus five.
+
+71
+00:02:11,500 --> 00:02:14,111
+The constraint is stored as a table property.
+
+72
+00:02:14,170 --> 00:02:15,771
+SHOW TBLPROPERTIES:
+
+73
+00:02:16,004 --> 00:02:18,116
+delta.constraints.positive_id,
+
+74
+00:02:18,291 --> 00:02:20,520
+customer ID greater than zero.
+
+75
+00:02:20,544 --> 00:02:22,261
+And the count is still five hundred.
+
+76
+00:02:22,285 --> 00:02:24,003
+Neither bad row got in.
+
+77
+00:02:24,203 --> 00:02:25,642
+The difference for the exam.
+
+78
+00:02:25,701 --> 00:02:28,033
+A constraint rejects the whole write.
+
+79
+00:02:28,092 --> 00:02:30,866
+The transaction fails, and nothing is committed.
+
+80
+00:02:30,890 --> 00:02:33,181
+An expectation works row by row inside
+
+81
+00:02:33,201 --> 00:02:34,860
+a pipeline, and you choose:
+
+82
+00:02:34,919 --> 00:02:36,660
+warn, drop, or fail.
+
+83
+00:02:36,859 --> 00:02:37,973
+Back to the question.
+
+84
+00:02:37,997 --> 00:02:39,482
+On violation drop row.
+
+85
+00:02:39,506 --> 00:02:42,331
+The rows are removed, and counted in the
+
+86
+00:02:42,351 --> 00:02:43,836
+data quality metrics.
+
+87
+00:02:43,964 --> 00:02:45,008
+Answer B.
+
+88
+00:02:45,183 --> 00:02:47,562
+Stopping the pipeline is fail update.
+
+89
+00:02:47,621 --> 00:02:49,896
+Writing with a warning is the default,
+
+90
+00:02:49,920 --> 00:02:50,871
+with no action.
+
+91
+00:02:50,895 --> 00:02:52,195
+Two quick questions.
+
+92
+00:02:52,289 --> 00:02:53,774
+Pause after each one.
+
+93
+00:02:53,833 --> 00:02:54,331
+One.
+
+94
+00:02:54,460 --> 00:02:57,377
+Which expectation action keeps failing
+
+95
+00:02:57,397 --> 00:02:59,196
+rows and only records them?
+
+96
+00:02:59,325 --> 00:02:59,985
+Warn.
+
+97
+00:03:00,044 --> 00:03:03,167
+The default, with no on violation clause.
+
+98
+00:03:03,191 --> 00:03:03,712
+Two.
+
+99
+00:03:03,841 --> 00:03:06,696
+A CHECK constraint is violated by one row
+
+100
+00:03:06,929 --> 00:03:08,472
+in an insert of a thousand.
+
+101
+00:03:08,496 --> 00:03:09,413
+What is written?
+
+102
+00:03:09,437 --> 00:03:10,016
+Nothing.
+
+103
+00:03:10,040 --> 00:03:11,549
+The whole insert fails.
+
+104
+00:03:11,643 --> 00:03:12,946
+That is data quality:
+
+105
+00:03:12,966 --> 00:03:14,630
+expectations in pipelines,
+
+106
+00:03:14,650 --> 00:03:16,193
+and constraints on tables.
+
+107
+00:03:16,217 --> 00:03:17,671
+The notebook is in the repo,
+
+108
+00:03:17,691 --> 00:03:18,561
+linked below.
+
+109
+00:03:18,585 --> 00:03:19,366
+Next episode:
+
+110
+00:03:19,386 --> 00:03:20,546
+Spark settings.
+
+111
+00:03:20,722 --> 00:03:23,971
+Shuffle partitions, the broadcast threshold,
+
+112
+00:03:24,030 --> 00:03:25,736
+and adaptive query execution.
+
+113
+00:03:25,864 --> 00:03:27,814
+Subscribe so you do not miss it.
+

@@ -1,0 +1,21 @@
+supplier_id,supplier_name,country,product_id
+S01,Maple Fields Farm,Canada,101
+S01,Maple Fields Farm,Canada,102
+S01,Maple Fields Farm,Canada,103
+S02,Laurentian Dairy,Canada,104
+S02,Laurentian Dairy,Canada,105
+S02,Laurentian Dairy,Canada,106
+S03,Harbour Bakery,Canada,107
+S03,Harbour Bakery,Canada,108
+S04,Prairie Meats,Canada,109
+S04,Prairie Meats,Canada,110
+S05,Mediterranea Imports,Italy,111
+S05,Mediterranea Imports,Italy,112
+S05,Mediterranea Imports,Italy,113
+S06,Andes Coffee Co,Colombia,114
+S07,Sunrise Beverages,Canada,115
+S07,Sunrise Beverages,Canada,116
+S08,Northern Frozen,Canada,117
+S08,Northern Frozen,Canada,118
+S09,CleanHome Supply,USA,119
+S09,CleanHome Supply,USA,120
