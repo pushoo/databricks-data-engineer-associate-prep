@@ -1,5 +1,7 @@
 # Ep 21 to 24: FreshCart job notebooks
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Import these into your workspace (for example `/Workspace/Users/<you>/freshcart_jobs`) and build the job in the Jobs UI as shown in the episodes.
 
 | File | Task | Used in |
