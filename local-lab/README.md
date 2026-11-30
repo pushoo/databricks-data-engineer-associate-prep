@@ -1,5 +1,7 @@
 # Local lab: open-source Spark and Delta Lake
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Databricks cannot be installed on your own machine. Apache Spark and Delta Lake, the open-source engines underneath it, can. This folder is a second lab for the things Free Edition cannot show, and for practice that does not use your daily Free Edition quota.
 
 ## What it is for
