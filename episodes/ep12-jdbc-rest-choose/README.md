@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool? | DE Associate 2027 (Ep 12)](https://youtu.be/Jtpk-YM7Y2Y) (premieres Jan 12, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/59d9150a354c) (publishes Dec 5, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
