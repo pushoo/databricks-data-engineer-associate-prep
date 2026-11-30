@@ -1,5 +1,7 @@
 # Section 3: Data Transformation and Modeling (22%)
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Script material for video **P3**. Revises Ep 13-20. Original questions; verify against the docs before recording.
 
 ## Question 1
