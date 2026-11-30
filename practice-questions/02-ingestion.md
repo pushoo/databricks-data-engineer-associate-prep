@@ -1,5 +1,7 @@
 # Section 2: Data Ingestion and Loading (21%)
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Script material for video **P2**. Revises Ep 6-12. Original questions; verify against the docs before recording.
 
 ## Question 1
