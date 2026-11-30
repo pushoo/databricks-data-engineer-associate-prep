@@ -1,5 +1,7 @@
 # Episode 20: Spark settings: shuffle partitions, broadcast threshold, AQE
 
+▶ **Watch on YouTube:** [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE | DE Associate 2027 (Ep 20)](https://youtu.be/0o6l-A8U8cc) (premieres Jan 20, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless) and, for the tuning measurements, the local Spark lab.
 
 | | |
