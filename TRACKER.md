@@ -1,5 +1,7 @@
 # Tracker
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Eleven weeks from 23 November 2026 to the exam in early February 2027. Tick boxes as you go. The reasoning behind each step is in [PLAN.md](PLAN.md).
 
 For every video, the loop is: **read, build, rebuild from blank, outline, record, edit, publish.** A video counts as done when it is published and its notebook is in `episodes/`.
