@@ -1,6 +1,6 @@
 # Episode 18: Gold objects: table, view, materialized view, streaming table
 
-▶ **Watch on YouTube:** [View vs Materialized View vs Streaming Table vs Table in Databricks | DE Associate 2027 (Ep 18)](https://youtu.be/CI65N2mev5Y) (premieres Jan 18, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+▶ **Watch on YouTube:** [View vs Materialized View vs Streaming Table vs Table in Databricks | DE Associate 2027 (Ep 18)](https://youtu.be/WjocfImOvoE) (premieres Jan 18, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
