@@ -1,5 +1,7 @@
 # Section 5: Implementing CI/CD (10%)
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Script material for video **P5**. Revises Ep 25-28. Original questions; verify against the docs before recording.
 
 ## Question 1
