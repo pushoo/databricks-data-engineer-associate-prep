@@ -43,7 +43,7 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 | Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition | [`ep17-declarative-pipelines/`](ep17-declarative-pipelines/README.md): notebook, script, captions, edited; pipeline.sql | [Watch](https://youtu.be/PGfyY1eZAtk) (Jan 17, 2027) |
 | Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition | [`ep18-gold-objects/`](ep18-gold-objects/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/WjocfImOvoE) (Jan 18, 2027) |
 | Ep 19 | Data quality checks | Free Edition | [`ep19-data-quality/`](ep19-data-quality/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/07w7lpc_y7w) (Jan 19, 2027) |
-| Ep 20 | Spark tuning parameters | Free Edition + Local | [`ep20-spark-settings/`](ep20-spark-settings/README.md): notebook, script, captions, edited; lab script | [Watch](https://youtu.be/0o6l-A8U8cc) (Jan 20, 2027) |
+| Ep 20 | Spark tuning parameters | Free Edition + Local | [`ep20-spark-settings/`](ep20-spark-settings/README.md): notebook, script, captions, edited; lab script | [Watch](https://youtu.be/zz2_geNFNT8) (Jan 20, 2027) |
 | P3 | Practice questions: Transformation and Modeling | Slides | [`practice-questions/03-transformation.md`](../practice-questions/03-transformation.md) | |
 
 ## Module 4: Working with Lakeflow Jobs (16%)
