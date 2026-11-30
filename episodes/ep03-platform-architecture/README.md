@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Databricks Architecture Explained: Lakehouse, Delta Lake, Unity Catalog | DE Associate 2027 (Ep 3)](https://youtu.be/3gFRnyRAeZo) (premieres Jan 3, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/ddd07ff079e7) (publishes Dec 1, 2026)
+
 **Status (28 November 2026):** script, edit plan and narration are done, and a first cut is rendered with a labelled placeholder where the Catalog Explorer recording goes. Still to do: the two screen recordings, two evidence screenshots, the practice pauses, music and the outro. The demo has not been run in a real workspace.
 
 | | |
