@@ -1,5 +1,7 @@
 # Episode 19: Data quality: expectations and constraints
 
+▶ **Watch on YouTube:** [Data Quality in Databricks: Expectations and CHECK Constraints | DE Associate 2027 (Ep 19)](https://youtu.be/07w7lpc_y7w) (premieres Jan 19, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
