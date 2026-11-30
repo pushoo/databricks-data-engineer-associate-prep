@@ -4,6 +4,33 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 
 > Independent study project. Not affiliated with or endorsed by Databricks. No real exam questions appear here; every practice question is original.
 
+## ▶ Watch the course on YouTube
+
+**Playlist:** [Databricks Was HARD Until I Learned These Concepts | Databricks Certified Data Engineer Associate 2027 (Free Full Course)](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
+A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work from the premiere date.
+
+| Episode | Video | Premieres |
+|---|---|---|
+| Ep 1 | [How to Pass the Databricks Data Engineer Associate in 2027 (Free Roadmap + Laptop Lab)](https://youtu.be/iUD8N29xdWM) | Jan 1, 2027 |
+| Ep 2 | [Databricks Free Edition Setup + Your First Project](https://youtu.be/_2Kvl-q04Oc) | Jan 2, 2027 |
+| Ep 3 | [Databricks Architecture Explained: Lakehouse, Delta Lake, Unity Catalog](https://youtu.be/3gFRnyRAeZo) | Jan 3, 2027 |
+| Ep 4 | [Delta Lake Time Travel and RESTORE, Hands-On](https://youtu.be/LFBmRHdOwkI) | Jan 4, 2027 |
+| Ep 5 | [Databricks Compute: Serverless vs All-Purpose vs Jobs vs SQL Warehouse](https://youtu.be/fuVWU0xvdVU) | Jan 5, 2027 |
+| Ep 6 | [Batch vs Incremental vs Streaming Ingestion in Databricks](https://youtu.be/OPBWpeYdP6g) | Jan 6, 2027 |
+| Ep 7 | [COPY INTO Explained: Idempotent Loads in Databricks](https://youtu.be/-aO9F3OruzM) | Jan 7, 2027 |
+| Ep 8 | [Auto Loader Explained: cloudFiles, Checkpoints, File Detection Modes](https://youtu.be/ijb-0jpfFEQ) | Jan 8, 2027 |
+| Ep 9 | [Auto Loader Schema Evolution and _rescued_data Explained](https://youtu.be/WUsmCCd6sl4) | Jan 9, 2027 |
+| Ep 10 | [Nested JSON in Databricks: Structs, Arrays, explode, from_json](https://youtu.be/sLrB2Cdsvyw) | Jan 10, 2027 |
+| Ep 12 | [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool?](https://youtu.be/Jtpk-YM7Y2Y) | Jan 12, 2027 |
+| Ep 13 | [Bronze to Silver: Cleaning Data in SQL and PySpark](https://youtu.be/gPovDkPwTO4) | Jan 13, 2027 |
+| Ep 14 | [PySpark Columns, Rows and Arrays: withColumn, filter, explode](https://youtu.be/6x6v3uHAWmY) | Jan 14, 2027 |
+| Ep 15 | [Joins and Unions in Spark: Broadcast, UNION vs UNION ALL, unionByName](https://youtu.be/tBzm3QXJzT4) | Jan 15, 2027 |
+| Ep 16 | [Remove Duplicates in Spark: dropDuplicates vs row_number](https://youtu.be/TU8N7LzjE3I) | Jan 16, 2027 |
+| Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/CI65N2mev5Y) | Jan 18, 2027 |
+
+Ep 11 (Lakeflow Connect) and Ep 17 (Declarative Pipelines) are coming soon: their Jan 11 and Jan 17 slots are kept free. Ep 19 onwards follow.
+
 ## Start here
 
 | File | What it is |
