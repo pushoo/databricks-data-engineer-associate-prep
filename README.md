@@ -22,14 +22,17 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 8 | [Auto Loader Explained: cloudFiles, Checkpoints, File Detection Modes](https://youtu.be/ijb-0jpfFEQ) | Jan 8, 2027 |
 | Ep 9 | [Auto Loader Schema Evolution and _rescued_data Explained](https://youtu.be/WUsmCCd6sl4) | Jan 9, 2027 |
 | Ep 10 | [Nested JSON in Databricks: Structs, Arrays, explode, from_json](https://youtu.be/sLrB2Cdsvyw) | Jan 10, 2027 |
+| Ep 11 | [Lakeflow Connect Explained: Standard vs Managed Connectors](https://youtu.be/GKOrT9IeBY0) | Jan 11, 2027 |
 | Ep 12 | [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool?](https://youtu.be/Jtpk-YM7Y2Y) | Jan 12, 2027 |
 | Ep 13 | [Bronze to Silver: Cleaning Data in SQL and PySpark](https://youtu.be/gPovDkPwTO4) | Jan 13, 2027 |
 | Ep 14 | [PySpark Columns, Rows and Arrays: withColumn, filter, explode](https://youtu.be/6x6v3uHAWmY) | Jan 14, 2027 |
 | Ep 15 | [Joins and Unions in Spark: Broadcast, UNION vs UNION ALL, unionByName](https://youtu.be/tBzm3QXJzT4) | Jan 15, 2027 |
 | Ep 16 | [Remove Duplicates in Spark: dropDuplicates vs row_number](https://youtu.be/TU8N7LzjE3I) | Jan 16, 2027 |
-| Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/CI65N2mev5Y) | Jan 18, 2027 |
+| Ep 17 | [Lakeflow Declarative Pipelines (formerly DLT): Build Bronze to Gold](https://youtu.be/PGfyY1eZAtk) | Jan 17, 2027 |
+| Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/WjocfImOvoE) | Jan 18, 2027 |
+| Ep 19 | [Data Quality in Databricks: Expectations and CHECK Constraints](https://youtu.be/07w7lpc_y7w) | Jan 19, 2027 |
 
-Ep 11 (Lakeflow Connect) and Ep 17 (Declarative Pipelines) are coming soon: their Jan 11 and Jan 17 slots are kept free. Ep 19 onwards follow.
+Ep 20 onwards follow, one a day.
 
 ## Start here
 
