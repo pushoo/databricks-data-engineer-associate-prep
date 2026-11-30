@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Bronze to Silver: Cleaning Data in SQL and PySpark | Databricks DE Associate 2027 (Ep 13)](https://youtu.be/gPovDkPwTO4) (premieres Jan 13, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/5d34f753484e) (publishes Dec 5, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
