@@ -1,5 +1,7 @@
 # FreshCart: one project for the whole playlist
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 FreshCart is a fictional online grocery store. Every episode adds a layer to the same pipeline, so viewers never have to learn a new dataset.
 
 ```
