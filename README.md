@@ -10,28 +10,30 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 
 A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work from the premiere date.
 
-| Episode | Video | Premieres |
-|---|---|---|
-| Ep 1 | [How to Pass the Databricks Data Engineer Associate in 2027 (Free Roadmap + Laptop Lab)](https://youtu.be/iUD8N29xdWM) | Jan 1, 2027 |
-| Ep 2 | [Databricks Free Edition Setup + Your First Project](https://youtu.be/_2Kvl-q04Oc) | Jan 2, 2027 |
-| Ep 3 | [Databricks Architecture Explained: Lakehouse, Delta Lake, Unity Catalog](https://youtu.be/3gFRnyRAeZo) | Jan 3, 2027 |
-| Ep 4 | [Delta Lake Time Travel and RESTORE, Hands-On](https://youtu.be/LFBmRHdOwkI) | Jan 4, 2027 |
-| Ep 5 | [Databricks Compute: Serverless vs All-Purpose vs Jobs vs SQL Warehouse](https://youtu.be/fuVWU0xvdVU) | Jan 5, 2027 |
-| Ep 6 | [Batch vs Incremental vs Streaming Ingestion in Databricks](https://youtu.be/OPBWpeYdP6g) | Jan 6, 2027 |
-| Ep 7 | [COPY INTO Explained: Idempotent Loads in Databricks](https://youtu.be/-aO9F3OruzM) | Jan 7, 2027 |
-| Ep 8 | [Auto Loader Explained: cloudFiles, Checkpoints, File Detection Modes](https://youtu.be/ijb-0jpfFEQ) | Jan 8, 2027 |
-| Ep 9 | [Auto Loader Schema Evolution and _rescued_data Explained](https://youtu.be/WUsmCCd6sl4) | Jan 9, 2027 |
-| Ep 10 | [Nested JSON in Databricks: Structs, Arrays, explode, from_json](https://youtu.be/sLrB2Cdsvyw) | Jan 10, 2027 |
-| Ep 11 | [Lakeflow Connect Explained: Standard vs Managed Connectors](https://youtu.be/GKOrT9IeBY0) | Jan 11, 2027 |
-| Ep 12 | [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool?](https://youtu.be/Jtpk-YM7Y2Y) | Jan 12, 2027 |
-| Ep 13 | [Bronze to Silver: Cleaning Data in SQL and PySpark](https://youtu.be/gPovDkPwTO4) | Jan 13, 2027 |
-| Ep 14 | [PySpark Columns, Rows and Arrays: withColumn, filter, explode](https://youtu.be/6x6v3uHAWmY) | Jan 14, 2027 |
-| Ep 15 | [Joins and Unions in Spark: Broadcast, UNION vs UNION ALL, unionByName](https://youtu.be/tBzm3QXJzT4) | Jan 15, 2027 |
-| Ep 16 | [Remove Duplicates in Spark: dropDuplicates vs row_number](https://youtu.be/TU8N7LzjE3I) | Jan 16, 2027 |
-| Ep 17 | [Lakeflow Declarative Pipelines (formerly DLT): Build Bronze to Gold](https://youtu.be/PGfyY1eZAtk) | Jan 17, 2027 |
-| Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/WjocfImOvoE) | Jan 18, 2027 |
-| Ep 19 | [Data Quality in Databricks: Expectations and CHECK Constraints](https://youtu.be/07w7lpc_y7w) | Jan 19, 2027 |
-| Ep 20 | [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE](https://youtu.be/zz2_geNFNT8) | Jan 20, 2027 |
+**Written guides:** every episode also has a detailed Medium article with diagrams ([all articles](https://medium.com/@sharma1997pushpak)), published from 30 November 2026.
+
+| Episode | Video | Article | Premieres |
+|---|---|---|---|
+| Ep 1 | [How to Pass the Databricks Data Engineer Associate in 2027 (Free Roadmap + Laptop Lab)](https://youtu.be/iUD8N29xdWM) | [Read on Medium](https://medium.com/p/d818c2f49355) | Jan 1, 2027 |
+| Ep 2 | [Databricks Free Edition Setup + Your First Project](https://youtu.be/_2Kvl-q04Oc) | [Read on Medium](https://medium.com/p/92849cd50cdf) | Jan 2, 2027 |
+| Ep 3 | [Databricks Architecture Explained: Lakehouse, Delta Lake, Unity Catalog](https://youtu.be/3gFRnyRAeZo) | [Read on Medium](https://medium.com/p/ddd07ff079e7) | Jan 3, 2027 |
+| Ep 4 | [Delta Lake Time Travel and RESTORE, Hands-On](https://youtu.be/LFBmRHdOwkI) | [Read on Medium](https://medium.com/p/79e69e1527d4) | Jan 4, 2027 |
+| Ep 5 | [Databricks Compute: Serverless vs All-Purpose vs Jobs vs SQL Warehouse](https://youtu.be/fuVWU0xvdVU) | [Read on Medium](https://medium.com/p/27513f33ffe6) | Jan 5, 2027 |
+| Ep 6 | [Batch vs Incremental vs Streaming Ingestion in Databricks](https://youtu.be/OPBWpeYdP6g) | [Read on Medium](https://medium.com/p/396cb3ec529f) | Jan 6, 2027 |
+| Ep 7 | [COPY INTO Explained: Idempotent Loads in Databricks](https://youtu.be/-aO9F3OruzM) | [Read on Medium](https://medium.com/p/6eb2460c0703) | Jan 7, 2027 |
+| Ep 8 | [Auto Loader Explained: cloudFiles, Checkpoints, File Detection Modes](https://youtu.be/ijb-0jpfFEQ) | [Read on Medium](https://medium.com/p/5a89427fad5c) | Jan 8, 2027 |
+| Ep 9 | [Auto Loader Schema Evolution and _rescued_data Explained](https://youtu.be/WUsmCCd6sl4) | [Read on Medium](https://medium.com/p/338e4987ee02) | Jan 9, 2027 |
+| Ep 10 | [Nested JSON in Databricks: Structs, Arrays, explode, from_json](https://youtu.be/sLrB2Cdsvyw) | [Read on Medium](https://medium.com/p/213b9ae7bb28) | Jan 10, 2027 |
+| Ep 11 | [Lakeflow Connect Explained: Standard vs Managed Connectors](https://youtu.be/GKOrT9IeBY0) | [Read on Medium](https://medium.com/p/4c73a723ba8b) | Jan 11, 2027 |
+| Ep 12 | [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool?](https://youtu.be/Jtpk-YM7Y2Y) | [Read on Medium](https://medium.com/p/59d9150a354c) | Jan 12, 2027 |
+| Ep 13 | [Bronze to Silver: Cleaning Data in SQL and PySpark](https://youtu.be/gPovDkPwTO4) | [Read on Medium](https://medium.com/p/5d34f753484e) | Jan 13, 2027 |
+| Ep 14 | [PySpark Columns, Rows and Arrays: withColumn, filter, explode](https://youtu.be/6x6v3uHAWmY) | [Read on Medium](https://medium.com/p/3669569cb165) | Jan 14, 2027 |
+| Ep 15 | [Joins and Unions in Spark: Broadcast, UNION vs UNION ALL, unionByName](https://youtu.be/tBzm3QXJzT4) | [Read on Medium](https://medium.com/p/9b536198647c) | Jan 15, 2027 |
+| Ep 16 | [Remove Duplicates in Spark: dropDuplicates vs row_number](https://youtu.be/TU8N7LzjE3I) | [Read on Medium](https://medium.com/p/22745635ae73) | Jan 16, 2027 |
+| Ep 17 | [Lakeflow Declarative Pipelines (formerly DLT): Build Bronze to Gold](https://youtu.be/PGfyY1eZAtk) | [Read on Medium](https://medium.com/p/846e77751739) | Jan 17, 2027 |
+| Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/WjocfImOvoE) | [Read on Medium](https://medium.com/p/8fb790f6f066) | Jan 18, 2027 |
+| Ep 19 | [Data Quality in Databricks: Expectations and CHECK Constraints](https://youtu.be/07w7lpc_y7w) | [Read on Medium](https://medium.com/p/5b48f2d240b5) | Jan 19, 2027 |
+| Ep 20 | [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE](https://youtu.be/zz2_geNFNT8) | [Read on Medium](https://medium.com/p/cf6ee3f151b1) | Jan 20, 2027 |
 
 Ep 21 onwards follow, one a day.
 
