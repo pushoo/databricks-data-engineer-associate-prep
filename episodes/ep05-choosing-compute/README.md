@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Databricks Compute: Serverless vs All-Purpose vs Jobs vs SQL Warehouse | DE Associate 2027 (Ep 5)](https://youtu.be/fuVWU0xvdVU) (premieres Jan 5, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/27513f33ffe6) (publishes Dec 2, 2026)
+
 **Status (28 November 2026):** script, edit plan, narration and a first cut. One 6-second shot (row 29) is a placeholder for a Free Edition screen recording. Still to do: that recording, accent check, pauses, music and the outro.
 
 | | |
