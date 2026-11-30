@@ -1,5 +1,7 @@
 # Practice questions
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 A starter bank of **original** exam-style questions, five per exam section, written for the May 2026 exam version. They are scripts for the practice-question videos (P1 to P7): build each set up to ten before recording.
 
 - None of these are real exam questions. Never add real ones.
