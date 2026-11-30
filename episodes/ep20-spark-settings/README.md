@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE | DE Associate 2027 (Ep 20)](https://youtu.be/zz2_geNFNT8) (premieres Jan 20, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/cf6ee3f151b1) (publishes Dec 9, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless) and, for the tuning measurements, the local Spark lab.
 
 | | |
