@@ -1,5 +1,7 @@
 # Episode 16: Deduplication and aggregation
 
+▶ **Watch on YouTube:** [Remove Duplicates in Spark: dropDuplicates vs row_number | DE Associate 2027 (Ep 16)](https://youtu.be/TU8N7LzjE3I) (premieres Jan 16, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
