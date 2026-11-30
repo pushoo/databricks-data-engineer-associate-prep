@@ -1,5 +1,7 @@
 # Exam traps: running revision sheet
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 Short facts the exam likes to test, grouped by section. This is a starter list. Add to it after every episode, and check each line against the current docs before you repeat it on camera. Features get renamed and behaviour changes.
 
 ## 1. Platform (6%)
