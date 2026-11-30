@@ -1,5 +1,7 @@
 # Episode 10: JSON and nested data
 
+▶ **Watch on YouTube:** [Nested JSON in Databricks: Structs, Arrays, explode, from_json | DE Associate 2027 (Ep 10)](https://youtu.be/sLrB2Cdsvyw) (premieres Jan 10, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
