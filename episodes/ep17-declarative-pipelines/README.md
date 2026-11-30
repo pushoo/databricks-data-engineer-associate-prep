@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Lakeflow Declarative Pipelines (formerly DLT): Build Bronze to Gold | DE Associate 2027 (Ep 17)](https://youtu.be/PGfyY1eZAtk) (premieres Jan 17, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/846e77751739) (publishes Dec 8, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
