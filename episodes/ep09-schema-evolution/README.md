@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Auto Loader Schema Evolution and _rescued_data Explained | DE Associate 2027 (Ep 9)](https://youtu.be/WUsmCCd6sl4) (premieres Jan 9, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/338e4987ee02) (publishes Dec 4, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
