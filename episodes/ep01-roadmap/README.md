@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [How to Pass the Databricks Data Engineer Associate in 2027 (Free Roadmap + Laptop Lab)](https://youtu.be/iUD8N29xdWM) (premieres Jan 1, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/d818c2f49355) (publishes Nov 30, 2026)
+
 **Status:** full cut v1 rendered on 28 November 2026: all 60 rows, 6:05, with the narration. It is on the Mac at Movies/Databricks DE Associate/Ep01/work/Ep01_roadmap_full_cut_v1.mp4. The current file is Ep01_roadmap_full_cut_v3.mp4: it has the re-voiced row 41 and the default Delta command in row 49 (both described below). v1 and v2 are beside it. Still to do before publishing: listen for the accent, add music and an outro clip, make the repo public, and go through the open points under "Full cut v1" below.
 
 Five shots use a designed card where the edit plan calls for a real capture: row 8 (a real job listing), rows 24 and 31 (the exam guide PDF), row 27 (YouTube results) and rows 36 and 39 (the repo, which is still private). Swap in real captures if you want them.
