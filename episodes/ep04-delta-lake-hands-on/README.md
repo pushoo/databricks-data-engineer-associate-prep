@@ -1,5 +1,7 @@
 # Episode 4: Delta Lake hands-on
 
+▶ **Watch on YouTube:** [Delta Lake Time Travel and RESTORE, Hands-On | Databricks DE Associate 2027 (Ep 4)](https://youtu.be/LFBmRHdOwkI) (premieres Jan 4, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** script, edit plan, narration and a first cut with no placeholders. Still to do: accent check, practice pauses, music and the outro.
 
 | | |
