@@ -2,6 +2,8 @@
 
 ▶ **Watch on YouTube:** [Joins and Unions in Spark: Broadcast, UNION vs UNION ALL, unionByName | DE Associate 2027 (Ep 15)](https://youtu.be/tBzm3QXJzT4) (premieres Jan 15, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
 
+📖 **Read the article:** [Medium write-up with diagrams](https://medium.com/p/9b536198647c) (publishes Dec 7, 2026)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
