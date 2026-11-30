@@ -7,43 +7,43 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; edited, ready to publish | [Watch](https://youtu.be/iUD8N29xdWM) (Jan 1, 2027) |
-| Ep 2 | Free Edition setup and the FreshCart project | Free Edition | [`ep02-free-edition/`](ep02-free-edition/README.md): script and edit plan; [`project/generate_freshcart.py`](../project/generate_freshcart.py) | [Watch](https://youtu.be/_2Kvl-q04Oc) (Jan 2, 2027) |
+| Ep 1 | The 2026 roadmap: why, how to prepare, laptop lab | Slides + Local | [`ep01-roadmap/`](ep01-roadmap/README.md): narration script and edit plan; edited, ready to publish | [Watch](https://youtu.be/iUD8N29xdWM) · [Article](https://medium.com/p/d818c2f49355) (Jan 1, 2027) |
+| Ep 2 | Free Edition setup and the FreshCart project | Free Edition | [`ep02-free-edition/`](ep02-free-edition/README.md): script and edit plan; [`project/generate_freshcart.py`](../project/generate_freshcart.py) | [Watch](https://youtu.be/_2Kvl-q04Oc) · [Article](https://medium.com/p/92849cd50cdf) (Jan 2, 2027) |
 
 ## Module 1: Databricks Intelligence Platform (6%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script, edit plan, narration, edited with the Free Edition recording | [Watch](https://youtu.be/3gFRnyRAeZo) (Jan 3, 2027) |
-| Ep 4 | Delta Lake hands-on | Free Edition or local Delta | [`ep04-delta-lake-hands-on/`](ep04-delta-lake-hands-on/README.md): script, edit plan, narration, edited; [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | [Watch](https://youtu.be/LFBmRHdOwkI) (Jan 4, 2027) |
-| Ep 5 | Choosing compute | Free Edition + Slides | [`ep05-choosing-compute/`](ep05-choosing-compute/README.md): script, edit plan, narration, edited | [Watch](https://youtu.be/fuVWU0xvdVU) (Jan 5, 2027) |
+| Ep 3 | Platform architecture: lakehouse, Delta Lake and Unity Catalog | Free Edition + Slides | [`ep03-platform-architecture/`](ep03-platform-architecture/README.md): script, edit plan, narration, edited with the Free Edition recording | [Watch](https://youtu.be/3gFRnyRAeZo) · [Article](https://medium.com/p/ddd07ff079e7) (Jan 3, 2027) |
+| Ep 4 | Delta Lake hands-on | Free Edition or local Delta | [`ep04-delta-lake-hands-on/`](ep04-delta-lake-hands-on/README.md): script, edit plan, narration, edited; [`local-lab/01_delta_basics.py`](../local-lab/01_delta_basics.py) | [Watch](https://youtu.be/LFBmRHdOwkI) · [Article](https://medium.com/p/79e69e1527d4) (Jan 4, 2027) |
+| Ep 5 | Choosing compute | Free Edition + Slides | [`ep05-choosing-compute/`](ep05-choosing-compute/README.md): script, edit plan, narration, edited | [Watch](https://youtu.be/fuVWU0xvdVU) · [Article](https://medium.com/p/27513f33ffe6) (Jan 5, 2027) |
 | P1 | Practice questions: Platform | Slides | [`practice-questions/01-platform.md`](../practice-questions/01-platform.md) | |
 
 ## Module 2: Data Ingestion and Loading (21%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 6 | Ingestion patterns: batch, streaming, incremental | Free Edition | [`ep06-ingestion-patterns/`](ep06-ingestion-patterns/README.md): notebook, script, edited | [Watch](https://youtu.be/OPBWpeYdP6g) (Jan 6, 2027) |
-| Ep 7 | COPY INTO | Free Edition | [`ep07-copy-into/`](ep07-copy-into/README.md): notebook, script, edited | [Watch](https://youtu.be/-aO9F3OruzM) (Jan 7, 2027) |
-| Ep 8 | Auto Loader basics | Free Edition | [`ep08-auto-loader/`](ep08-auto-loader/README.md): notebook, script, edited | [Watch](https://youtu.be/ijb-0jpfFEQ) (Jan 8, 2027) |
-| Ep 9 | Auto Loader schema enforcement and evolution | Free Edition | [`ep09-schema-evolution/`](ep09-schema-evolution/README.md): notebook, script, edited | [Watch](https://youtu.be/WUsmCCd6sl4) (Jan 9, 2027) |
-| Ep 10 | JSON and nested data into Delta | Free Edition | [`ep10-nested-json/`](ep10-nested-json/README.md): notebook, script, edited | [Watch](https://youtu.be/sLrB2Cdsvyw) (Jan 10, 2027) |
-| Ep 11 | Lakeflow Connect: standard vs managed connectors | Free Edition | [`ep11-lakeflow-connect/`](ep11-lakeflow-connect/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/GKOrT9IeBY0) (Jan 11, 2027) |
-| Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition | [`ep12-jdbc-rest-choose/`](ep12-jdbc-rest-choose/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/Jtpk-YM7Y2Y) (Jan 12, 2027) |
+| Ep 6 | Ingestion patterns: batch, streaming, incremental | Free Edition | [`ep06-ingestion-patterns/`](ep06-ingestion-patterns/README.md): notebook, script, edited | [Watch](https://youtu.be/OPBWpeYdP6g) · [Article](https://medium.com/p/396cb3ec529f) (Jan 6, 2027) |
+| Ep 7 | COPY INTO | Free Edition | [`ep07-copy-into/`](ep07-copy-into/README.md): notebook, script, edited | [Watch](https://youtu.be/-aO9F3OruzM) · [Article](https://medium.com/p/6eb2460c0703) (Jan 7, 2027) |
+| Ep 8 | Auto Loader basics | Free Edition | [`ep08-auto-loader/`](ep08-auto-loader/README.md): notebook, script, edited | [Watch](https://youtu.be/ijb-0jpfFEQ) · [Article](https://medium.com/p/5a89427fad5c) (Jan 8, 2027) |
+| Ep 9 | Auto Loader schema enforcement and evolution | Free Edition | [`ep09-schema-evolution/`](ep09-schema-evolution/README.md): notebook, script, edited | [Watch](https://youtu.be/WUsmCCd6sl4) · [Article](https://medium.com/p/338e4987ee02) (Jan 9, 2027) |
+| Ep 10 | JSON and nested data into Delta | Free Edition | [`ep10-nested-json/`](ep10-nested-json/README.md): notebook, script, edited | [Watch](https://youtu.be/sLrB2Cdsvyw) · [Article](https://medium.com/p/213b9ae7bb28) (Jan 10, 2027) |
+| Ep 11 | Lakeflow Connect: standard vs managed connectors | Free Edition | [`ep11-lakeflow-connect/`](ep11-lakeflow-connect/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/GKOrT9IeBY0) · [Article](https://medium.com/p/4c73a723ba8b) (Jan 11, 2027) |
+| Ep 12 | JDBC, ODBC and REST ingestion, and choosing the right tool | Free Edition | [`ep12-jdbc-rest-choose/`](ep12-jdbc-rest-choose/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/Jtpk-YM7Y2Y) · [Article](https://medium.com/p/59d9150a354c) (Jan 12, 2027) |
 | P2 | Practice questions: Ingestion and Loading | Slides | [`practice-questions/02-ingestion.md`](../practice-questions/02-ingestion.md) | |
 
 ## Module 3: Data Transformation and Modeling (22%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 13 | Bronze to silver: cleaning data | Free Edition | [`ep13-bronze-to-silver/`](ep13-bronze-to-silver/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/gPovDkPwTO4) (Jan 13, 2027) |
-| Ep 14 | Columns, rows and arrays | Free Edition | [`ep14-columns-rows-arrays/`](ep14-columns-rows-arrays/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/6x6v3uHAWmY) (Jan 14, 2027) |
-| Ep 15 | Joins and unions | Free Edition | [`ep15-joins-unions/`](ep15-joins-unions/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/tBzm3QXJzT4) (Jan 15, 2027) |
-| Ep 16 | Deduplication and aggregation | Free Edition | [`ep16-dedup-aggregate/`](ep16-dedup-aggregate/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/TU8N7LzjE3I) (Jan 16, 2027) |
-| Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition | [`ep17-declarative-pipelines/`](ep17-declarative-pipelines/README.md): notebook, script, captions, edited; pipeline.sql | [Watch](https://youtu.be/PGfyY1eZAtk) (Jan 17, 2027) |
-| Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition | [`ep18-gold-objects/`](ep18-gold-objects/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/WjocfImOvoE) (Jan 18, 2027) |
-| Ep 19 | Data quality checks | Free Edition | [`ep19-data-quality/`](ep19-data-quality/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/07w7lpc_y7w) (Jan 19, 2027) |
-| Ep 20 | Spark tuning parameters | Free Edition + Local | [`ep20-spark-settings/`](ep20-spark-settings/README.md): notebook, script, captions, edited; lab script | [Watch](https://youtu.be/zz2_geNFNT8) (Jan 20, 2027) |
+| Ep 13 | Bronze to silver: cleaning data | Free Edition | [`ep13-bronze-to-silver/`](ep13-bronze-to-silver/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/gPovDkPwTO4) · [Article](https://medium.com/p/5d34f753484e) (Jan 13, 2027) |
+| Ep 14 | Columns, rows and arrays | Free Edition | [`ep14-columns-rows-arrays/`](ep14-columns-rows-arrays/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/6x6v3uHAWmY) · [Article](https://medium.com/p/3669569cb165) (Jan 14, 2027) |
+| Ep 15 | Joins and unions | Free Edition | [`ep15-joins-unions/`](ep15-joins-unions/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/tBzm3QXJzT4) · [Article](https://medium.com/p/9b536198647c) (Jan 15, 2027) |
+| Ep 16 | Deduplication and aggregation | Free Edition | [`ep16-dedup-aggregate/`](ep16-dedup-aggregate/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/TU8N7LzjE3I) · [Article](https://medium.com/p/22745635ae73) (Jan 16, 2027) |
+| Ep 17 | Lakeflow Spark Declarative Pipelines | Free Edition | [`ep17-declarative-pipelines/`](ep17-declarative-pipelines/README.md): notebook, script, captions, edited; pipeline.sql | [Watch](https://youtu.be/PGfyY1eZAtk) · [Article](https://medium.com/p/846e77751739) (Jan 17, 2027) |
+| Ep 18 | Gold layer: view vs materialized view vs streaming table vs table | Free Edition | [`ep18-gold-objects/`](ep18-gold-objects/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/WjocfImOvoE) · [Article](https://medium.com/p/8fb790f6f066) (Jan 18, 2027) |
+| Ep 19 | Data quality checks | Free Edition | [`ep19-data-quality/`](ep19-data-quality/README.md): notebook, script, captions, edited | [Watch](https://youtu.be/07w7lpc_y7w) · [Article](https://medium.com/p/5b48f2d240b5) (Jan 19, 2027) |
+| Ep 20 | Spark tuning parameters | Free Edition + Local | [`ep20-spark-settings/`](ep20-spark-settings/README.md): notebook, script, captions, edited; lab script | [Watch](https://youtu.be/zz2_geNFNT8) · [Article](https://medium.com/p/cf6ee3f151b1) (Jan 20, 2027) |
 | P3 | Practice questions: Transformation and Modeling | Slides | [`practice-questions/03-transformation.md`](../practice-questions/03-transformation.md) | |
 
 ## Module 4: Working with Lakeflow Jobs (16%)
