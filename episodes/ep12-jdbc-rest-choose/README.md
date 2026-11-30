@@ -1,5 +1,7 @@
 # Episode 12: REST, JDBC, unstructured files and choosing the tool
 
+▶ **Watch on YouTube:** [REST API, JDBC and binaryFile in Databricks: Which Ingestion Tool? | DE Associate 2027 (Ep 12)](https://youtu.be/Jtpk-YM7Y2Y) (premieres Jan 12, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
