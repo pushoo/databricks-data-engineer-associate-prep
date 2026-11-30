@@ -1,5 +1,7 @@
 # Episode 14: Columns, rows and arrays
 
+▶ **Watch on YouTube:** [PySpark Columns, Rows and Arrays: withColumn, filter, explode | DE Associate 2027 (Ep 14)](https://youtu.be/6x6v3uHAWmY) (premieres Jan 14, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
