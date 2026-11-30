@@ -1,5 +1,7 @@
 # Databricks Data Engineer Associate: learn it by teaching it
 
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+
 A plan for a YouTube playlist that covers every objective of the current exam, built so that making each video is also how you study for it.
 
 Researched 21 November 2026 against the official exam page, the August 2026 exam guide, the certification FAQ and the Databricks docs. Updated 27 November 2026: Episode 1 was re-planned after a check of which exam-prep videos get views ([docs/youtube-research.md](docs/youtube-research.md)), and the edit style for every video is now set out in [docs/video-style.md](docs/video-style.md). Links are in [Sources](#sources). Re-read the exam guide two weeks before your exam date; Databricks itself advises this because the guide changes.
