@@ -31,7 +31,7 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 17 | [Lakeflow Declarative Pipelines (formerly DLT): Build Bronze to Gold](https://youtu.be/PGfyY1eZAtk) | Jan 17, 2027 |
 | Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/WjocfImOvoE) | Jan 18, 2027 |
 | Ep 19 | [Data Quality in Databricks: Expectations and CHECK Constraints](https://youtu.be/07w7lpc_y7w) | Jan 19, 2027 |
-| Ep 20 | [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE](https://youtu.be/0o6l-A8U8cc) | Jan 20, 2027 |
+| Ep 20 | [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE](https://youtu.be/zz2_geNFNT8) | Jan 20, 2027 |
 
 Ep 21 onwards follow, one a day.
 
