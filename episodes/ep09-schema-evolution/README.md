@@ -1,5 +1,7 @@
 # Episode 9: Auto Loader schema enforcement and evolution
 
+▶ **Watch on YouTube:** [Auto Loader Schema Evolution and _rescued_data Explained | DE Associate 2027 (Ep 9)](https://youtu.be/WUsmCCd6sl4) (premieres Jan 9, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (28 November 2026):** narration, screen recording and edit are done. Every number on screen comes from a real run in Databricks Free Edition (serverless).
 
 | | |
