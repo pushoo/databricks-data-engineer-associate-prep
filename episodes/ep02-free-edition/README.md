@@ -1,5 +1,7 @@
 # Episode 2: Free Edition and FreshCart
 
+▶ **Watch on YouTube:** [Databricks Free Edition Setup + Your First Project | Data Engineer Associate 2027 (Ep 2)](https://youtu.be/_2Kvl-q04Oc) (premieres Jan 2, 2027, 9:00 AM ET) · [Full playlist](https://www.youtube.com/playlist?list=PLNtcTC1lznQA)
+
 **Status (27 November 2026):** script, edit plan and narration are done, and a first cut is rendered with a labelled placeholder wherever a screen recording goes. Still to do: the three screen recordings, two evidence screenshots, music and the outro.
 
 | | |
