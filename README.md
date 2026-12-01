@@ -40,8 +40,9 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 24 | [Job Parameters vs Task Values: Orchestrate FreshCart End to End](https://youtu.be/3EWDG7TX0uM) | [Read on Medium](https://medium.com/p/d05b6420dba4) | Jan 24, 2027 |
 | Ep 25 | [Databricks Git Folders (formerly Repos): Branch, Commit, Pull Request](https://youtu.be/6RODaYYrZ3E) | [Read on Medium](https://medium.com/p/a5a87ddf9c33) | Jan 25, 2027 |
 | Ep 26 | [Declarative Automation Bundles: Your First Bundle (formerly DABs)](https://youtu.be/TAiFUjUTt4Q) | [Read on Medium](https://medium.com/p/cbec4992cb0f) | Jan 26, 2027 |
+| Ep 27 | [Databricks Bundles Dev vs Prod: Variables and Targets](https://youtu.be/ZZNypYDOAqE) | [Read on Medium](https://medium.com/p/767cef120b88) | Jan 27, 2027 |
 
-Ep 27 onwards follow, one a day.
+Ep 28 onwards follow, one a day.
 
 ## Start here
 
