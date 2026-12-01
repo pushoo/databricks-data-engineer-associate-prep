@@ -71,19 +71,19 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
 | Ep 29 | Monitoring jobs and pipelines | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): `land_batch` with the `slow_seconds` and `fail` switches | [Watch](https://youtu.be/Tg-NHFi3Hgc) · [Article](https://medium.com/p/cb4346e1258a) (Jan 29, 2027) |
-| Ep 30 | Reading the Spark UI: skew, shuffle, spill | Local + Free Edition | [`local-lab/03_spark_ui_skew.py`](../local-lab/03_spark_ui_skew.py) | |
-| Ep 31 | Liquid Clustering and predictive optimization | Free Edition |  | |
-| Ep 32 | Debugging failures | Slides |  | |
+| Ep 30 | Reading the Spark UI: skew, shuffle, spill | Local + Free Edition | [`local-lab/03_spark_ui_skew.py`](../local-lab/03_spark_ui_skew.py) | [Watch](https://youtu.be/cX_qKp2LvPY) · [Article](../articles/ep30-spark-ui.md) (Jan 30, 2027) |
+| Ep 31 | Liquid Clustering and predictive optimization | Free Edition |  | [Watch](https://youtu.be/IbvWMzz02pQ) · [Article](../articles/ep31-liquid-clustering.md) (Jan 31, 2027) |
+| Ep 32 | Debugging failures | Slides |  | [Watch](https://youtu.be/kvgn308jKTE) · [Article](../articles/ep32-debugging-failures.md) (Feb 1, 2027) |
 | P6 | Practice questions: Troubleshooting, Monitoring and Optimization | Slides | [`practice-questions/06-troubleshooting.md`](../practice-questions/06-troubleshooting.md) | |
 
 ## Module 7: Governance and Security (15%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 33 | Managed vs external tables | Free Edition + Slides |  | |
-| Ep 34 | GRANT, REVOKE, DENY | Free Edition |  | |
-| Ep 35 | Row filters and column masks | Free Edition |  | |
-| Ep 36 | ABAC policies | Free Edition or Slides |  | |
+| Ep 33 | Managed vs external tables | Free Edition + Slides |  | [Watch](https://youtu.be/F_usipbDFco) · [Article](../articles/ep33-managed-vs-external.md) (Feb 2, 2027) |
+| Ep 34 | GRANT, REVOKE, DENY | Free Edition |  | [Watch](https://youtu.be/CoVl8ePzUss) · [Article](../articles/ep34-grant-revoke-deny.md) (Feb 3, 2027) |
+| Ep 35 | Row filters and column masks | Free Edition |  | [Watch](https://youtu.be/3Us1xwgDGjQ) · [Article](../articles/ep35-row-filters-column-masks.md) (Feb 4, 2027) |
+| Ep 36 | ABAC policies | Free Edition or Slides |  | [Watch](https://youtu.be/kHjNu9m52cA) · [Article](../articles/ep36-abac-policies.md) (Feb 5, 2027) |
 | P7 | Practice questions: Governance and Security | Slides | [`practice-questions/07-governance.md`](../practice-questions/07-governance.md) | |
 
 ## Module 8: Exam readiness
