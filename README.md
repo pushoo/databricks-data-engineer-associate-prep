@@ -34,8 +34,13 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 18 | [View vs Materialized View vs Streaming Table vs Table in Databricks](https://youtu.be/WjocfImOvoE) | [Read on Medium](https://medium.com/p/8fb790f6f066) | Jan 18, 2027 |
 | Ep 19 | [Data Quality in Databricks: Expectations and CHECK Constraints](https://youtu.be/07w7lpc_y7w) | [Read on Medium](https://medium.com/p/5b48f2d240b5) | Jan 19, 2027 |
 | Ep 20 | [Spark Tuning: Shuffle Partitions, Broadcast Threshold, AQE](https://youtu.be/zz2_geNFNT8) | [Read on Medium](https://medium.com/p/cf6ee3f151b1) | Jan 20, 2027 |
+| Ep 21 | [Your First Lakeflow Job: Tasks, Dependencies, DAG](https://youtu.be/IwgyFkKHflQ) | [Read on Medium](https://medium.com/p/6c7c47e6e600) | Jan 21, 2027 |
+| Ep 22 | [Lakeflow Jobs Control Flow: Retries, Run If, If/Else, For Each](https://youtu.be/12AiD4wM1Qs) | [Read on Medium](https://medium.com/p/137d1a5d75d7) | Jan 22, 2027 |
+| Ep 23 | [Databricks Job Triggers: Scheduled vs File Arrival vs Table Update](https://youtu.be/0456mHc4sxE) | [Read on Medium](https://medium.com/p/c2761a0b32cb) | Jan 23, 2027 |
+| Ep 24 | [Job Parameters vs Task Values: Orchestrate FreshCart End to End](https://youtu.be/3EWDG7TX0uM) | [Read on Medium](https://medium.com/p/d05b6420dba4) | Jan 24, 2027 |
+| Ep 25 | [Databricks Git Folders (formerly Repos): Branch, Commit, Pull Request](https://youtu.be/6RODaYYrZ3E) | [Read on Medium](https://medium.com/p/a5a87ddf9c33) | Jan 25, 2027 |
 
-Ep 21 onwards follow, one a day.
+Ep 26 onwards follow, one a day.
 
 ## Start here
 
@@ -100,7 +105,7 @@ docs/                   episode template, exam-traps sheet, video style, YouTube
 project/                FreshCart: the one project used in every episode
 local-lab/              open-source Spark + Delta scripts for your laptop
 practice-questions/     starter bank of original questions, 5 per exam section
-episodes/               index of all 46 videos; one folder per finished video (Ep 1 to 20 so far)
+episodes/               index of all 46 videos; one folder per finished video (Ep 1 to 24 so far)
 ```
 
 ## The playlist
