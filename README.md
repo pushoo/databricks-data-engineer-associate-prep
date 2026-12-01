@@ -10,7 +10,7 @@ Companion repo for a YouTube playlist that covers every objective of the **Datab
 
 A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work from the premiere date.
 
-**Written guides:** every episode also has a detailed Medium article with diagrams ([all articles](https://medium.com/@sharma1997pushpak)), published from 30 November 2026.
+**Written guides:** every episode also has a detailed written guide with diagrams. Episodes 1 to 29 are on Medium ([all articles](https://medium.com/@sharma1997pushpak)); from Episode 30 the guides are here on GitHub, in [`articles/`](articles/README.md).
 
 | Episode | Video | Article | Premieres |
 |---|---|---|---|
@@ -43,8 +43,16 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 27 | [Databricks Bundles Dev vs Prod: Variables and Targets](https://youtu.be/ZZNypYDOAqE) | [Read on Medium](https://medium.com/p/767cef120b88) | Jan 27, 2027 |
 | Ep 28 | [CI/CD for Databricks Bundles with GitHub Actions](https://youtu.be/-elyqSNkn40) | [Read on Medium](https://medium.com/p/0868d45c3917) | Jan 28, 2027 |
 | Ep 29 | [Monitor Lakeflow Jobs: Run History, Timeouts, Repair Run](https://youtu.be/Tg-NHFi3Hgc) | [Read on Medium](https://medium.com/p/cb4346e1258a) | Jan 29, 2027 |
+| Ep 30 | [Read the Spark UI: Skew, Shuffle and Spill](https://youtu.be/cX_qKp2LvPY) | [Read on GitHub](articles/ep30-spark-ui.md) | Jan 30, 2027 |
+| Ep 31 | [Databricks Liquid Clustering and Predictive Optimization](https://youtu.be/IbvWMzz02pQ) | [Read on GitHub](articles/ep31-liquid-clustering.md) | Jan 31, 2027 |
+| Ep 32 | [Debugging Failed Databricks Jobs: Read the Error, Repair the Run](https://youtu.be/kvgn308jKTE) | [Read on GitHub](articles/ep32-debugging-failures.md) | Feb 1, 2027 |
+| Ep 33 | [Managed vs External Tables in Unity Catalog: DROP and UNDROP](https://youtu.be/F_usipbDFco) | [Read on GitHub](articles/ep33-managed-vs-external.md) | Feb 2, 2027 |
+| Ep 34 | [Unity Catalog GRANT, REVOKE and DENY: Minimum Privileges](https://youtu.be/CoVl8ePzUss) | [Read on GitHub](articles/ep34-grant-revoke-deny.md) | Feb 3, 2027 |
+| Ep 35 | [Unity Catalog Row Filters and Column Masks](https://youtu.be/3Us1xwgDGjQ) | [Read on GitHub](articles/ep35-row-filters-column-masks.md) | Feb 4, 2027 |
+| Ep 36 | [Unity Catalog ABAC Policies: Mask PII Across a Whole Schema](https://youtu.be/kHjNu9m52cA) | [Read on GitHub](articles/ep36-abac-policies.md) | Feb 5, 2027 |
+| Practice Test 1 | [Practice Test 1: 45 Questions with Answers](https://youtu.be/T1d_4Byo-0Y) | [How to take it](articles/practice-test-1.md) | Feb 6, 2027 |
 
-Ep 30 onwards follow, one a day.
+More episodes follow, one a day.
 
 ## Start here
 
