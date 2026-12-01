@@ -50,17 +50,17 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 21 | Your first job: tasks and the DAG | Free Edition |  | |
-| Ep 22 | Control flow | Free Edition |  | |
-| Ep 23 | Triggers | Free Edition |  | |
-| Ep 24 | Orchestrating FreshCart end to end | Free Edition |  | |
+| Ep 21 | Your first job: tasks and the DAG | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): job notebooks and SQL file | [Watch](https://youtu.be/IwgyFkKHflQ) · [Article](https://medium.com/p/6c7c47e6e600) (Jan 21, 2027) |
+| Ep 22 | Control flow | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): job notebooks and SQL file | [Watch](https://youtu.be/12AiD4wM1Qs) · [Article](https://medium.com/p/137d1a5d75d7) (Jan 22, 2027) |
+| Ep 23 | Triggers | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): job notebooks and SQL file | [Watch](https://youtu.be/0456mHc4sxE) · [Article](https://medium.com/p/c2761a0b32cb) (Jan 23, 2027) |
+| Ep 24 | Orchestrating FreshCart end to end | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): job notebooks and SQL file | [Watch](https://youtu.be/3EWDG7TX0uM) · [Article](https://medium.com/p/d05b6420dba4) (Jan 24, 2027) |
 | P4 | Practice questions: Lakeflow Jobs | Slides | [`practice-questions/04-lakeflow-jobs.md`](../practice-questions/04-lakeflow-jobs.md) | |
 
 ## Module 5: Implementing CI/CD (10%)
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 25 | Git folders | Free Edition + GitHub |  | |
+| Ep 25 | Git folders | Free Edition + GitHub | [`pushoo/freshcart-bundle-demo`](https://github.com/pushoo/freshcart-bundle-demo): demo repo | [Watch](https://youtu.be/6RODaYYrZ3E) · [Article](https://medium.com/p/a5a87ddf9c33) (Jan 25, 2027) |
 | Ep 26 | Declarative Automation Bundles, part 1 | Free Edition + terminal |  | |
 | Ep 27 | DABs part 2: one codebase for dev, test and prod | Free Edition + terminal |  | |
 | Ep 28 | Automated CI/CD | GitHub |  | |
