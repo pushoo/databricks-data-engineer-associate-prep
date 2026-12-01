@@ -62,6 +62,9 @@ The first attempt fails: `pii` was an ordinary tag, and **ABAC policies match on
 
 Read the policy as a sentence: on every table in `freshcart.gold`, for every column tagged `pii`, apply `mask_pii` to all account users except the `pii_readers` group.
 
+![SHOW POLICIES listing mask_pii_gold](../practice-questions/images/p7-q5.jpeg)
+*`SHOW POLICIES` lists the schema-level policy*
+
 ## 4. Existing tables, and a new one
 
 ```sql
@@ -70,9 +73,9 @@ SELECT * FROM freshcart.gold.couriers;           -- 3 rows, phone shows [REDACTE
 
 CREATE OR REPLACE TABLE freshcart.gold.supplier_contacts AS
 SELECT * FROM VALUES
-  (1, 'Green Valley Farms', '555-0181'),
-  (2, 'Northside Dairy',    '555-0182'),
-  (3, 'Harbour Bakery',     '555-0183')
+  (1, 'Green Valley Farms', '555-0101'),
+  (2, 'Northside Dairy',    '555-0102'),
+  (3, 'Harbour Bakery',     '555-0103')
 AS (supplier_id, supplier_name, phone);
 
 ALTER TABLE freshcart.gold.supplier_contacts ALTER COLUMN phone SET TAGS ('pii' = 'phone');
@@ -82,6 +85,12 @@ SHOW POLICIES ON SCHEMA freshcart.gold;
 ```
 
 The new table needed no new mask and no new grant: tagging the column was enough, because the schema policy already matches it.
+
+![customer_contacts with email and phone REDACTED](../practice-questions/images/p7-q4.jpeg)
+*Existing table: every pii-tagged column shows [REDACTED]*
+
+![New supplier_contacts table with phone REDACTED](images/ep36-new-table-masked.jpeg)
+*A table created after the policy: tagging `phone` was enough to mask it*
 
 ## 5. The answer
 
