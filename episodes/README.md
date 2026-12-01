@@ -61,7 +61,7 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
 | Ep 25 | Git folders | Free Edition + GitHub | [`pushoo/freshcart-bundle-demo`](https://github.com/pushoo/freshcart-bundle-demo): demo repo | [Watch](https://youtu.be/6RODaYYrZ3E) · [Article](https://medium.com/p/a5a87ddf9c33) (Jan 25, 2027) |
-| Ep 26 | Declarative Automation Bundles, part 1 | Free Edition + terminal |  | |
+| Ep 26 | Declarative Automation Bundles, part 1 | Free Edition + terminal | [`pushoo/freshcart-bundle-demo`](https://github.com/pushoo/freshcart-bundle-demo): demo repo | [Watch](https://youtu.be/TAiFUjUTt4Q) · [Article](https://medium.com/p/cbec4992cb0f) (Jan 26, 2027) |
 | Ep 27 | DABs part 2: one codebase for dev, test and prod | Free Edition + terminal |  | |
 | Ep 28 | Automated CI/CD | GitHub |  | |
 | P5 | Practice questions: CI/CD | Slides | [`practice-questions/05-cicd.md`](../practice-questions/05-cicd.md) | |
