@@ -70,7 +70,7 @@ All 46 videos in order. When you start a video, create a folder for it here (for
 
 | Video | Title | Lab | Starter material | Published link |
 |---|---|---|---|---|
-| Ep 29 | Monitoring jobs and pipelines | Free Edition |  | |
+| Ep 29 | Monitoring jobs and pipelines | Free Edition | [`ep21-24-jobs/`](ep21-24-jobs/README.md): `land_batch` with the `slow_seconds` and `fail` switches | [Watch](https://youtu.be/Tg-NHFi3Hgc) · [Article](https://medium.com/p/cb4346e1258a) (Jan 29, 2027) |
 | Ep 30 | Reading the Spark UI: skew, shuffle, spill | Local + Free Edition | [`local-lab/03_spark_ui_skew.py`](../local-lab/03_spark_ui_skew.py) | |
 | Ep 31 | Liquid Clustering and predictive optimization | Free Edition |  | |
 | Ep 32 | Debugging failures | Slides |  | |
