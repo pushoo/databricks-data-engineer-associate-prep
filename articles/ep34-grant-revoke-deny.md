@@ -39,6 +39,9 @@ GRANT SELECT      ON SCHEMA  freshcart.gold TO `analysts`;
 
 `USE CATALOG` and `USE SCHEMA` let the group reach the objects; on their own they read nothing. `SELECT` granted **on the schema** is inherited by every table in it, including tables created later. Privileges flow down: catalog to schema to table.
 
+![SHOW GRANTS with SELECT and USE SCHEMA](images/ep34-grants-before-revoke.jpeg)
+*Before REVOKE: `analysts` hold SELECT and USE SCHEMA on the gold schema*
+
 ## 3. REVOKE
 
 ```sql
@@ -46,6 +49,9 @@ REVOKE SELECT ON SCHEMA freshcart.gold FROM `analysts`;
 ```
 
 Revoking at the schema removes the inherited access to every table at once.
+
+![SHOW GRANTS after REVOKE: USE SCHEMA only](../practice-questions/images/p7-q2.jpeg)
+*After REVOKE: only USE SCHEMA is left, so no table can be read*
 
 ## 4. Service principals
 
@@ -58,6 +64,9 @@ DENY SELECT ON SCHEMA freshcart.gold TO `analysts`;  -- fails
 ```
 
 Unity Catalog has **no DENY**. Access is closed by default, so you block access by not granting it, or by revoking it. Finer rules, such as hiding rows or columns, use row filters, column masks and ABAC policies (Episodes 35 and 36).
+
+![DENY fails with UC_COMMAND_NOT_SUPPORTED](images/ep34-deny-not-supported.jpeg)
+*DENY is rejected: Unity Catalog does not support it*
 
 ## 6. The answer
 
