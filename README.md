@@ -41,8 +41,9 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 25 | [Databricks Git Folders (formerly Repos): Branch, Commit, Pull Request](https://youtu.be/6RODaYYrZ3E) | [Read on Medium](https://medium.com/p/a5a87ddf9c33) | Jan 25, 2027 |
 | Ep 26 | [Declarative Automation Bundles: Your First Bundle (formerly DABs)](https://youtu.be/TAiFUjUTt4Q) | [Read on Medium](https://medium.com/p/cbec4992cb0f) | Jan 26, 2027 |
 | Ep 27 | [Databricks Bundles Dev vs Prod: Variables and Targets](https://youtu.be/ZZNypYDOAqE) | [Read on Medium](https://medium.com/p/767cef120b88) | Jan 27, 2027 |
+| Ep 28 | [CI/CD for Databricks Bundles with GitHub Actions](https://youtu.be/-elyqSNkn40) | [Read on Medium](https://medium.com/p/0868d45c3917) | Jan 28, 2027 |
 
-Ep 28 onwards follow, one a day.
+Ep 29 onwards follow, one a day.
 
 ## Start here
 
