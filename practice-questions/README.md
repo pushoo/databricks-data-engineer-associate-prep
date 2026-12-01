@@ -1,12 +1,13 @@
 # Practice questions
 
-▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
+▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Written guides](../articles/README.md)
 
 A starter bank of **original** exam-style questions, five per exam section, written for the May 2026 exam version. They are scripts for the practice-question videos (P1 to P7): build each set up to ten before recording.
 
 - None of these are real exam questions. Never add real ones.
 - Check every answer against the current Databricks docs before you record it. Product behaviour and names change.
-- Answers are hidden under each question. Try first.
+- Answers are hidden under each question. Try first. Each answer explains why every wrong option is wrong, with a diagram or a real Databricks screenshot where it helps.
+- Full mock exam: [Practice Test 1](../articles/practice-test-1.md), 45 questions with explained answers.
 
 | File | Video | Covers |
 |---|---|---|
