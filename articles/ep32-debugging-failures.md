@@ -33,6 +33,9 @@ ValueError: Batch 5: source file is corrupt
 
 The task page also shows the attempt (here the retry, "1st (latest)"), the job run ID and the task run ID, which you need if you raise a support ticket.
 
+![Failed task page showing the ValueError](images/ep32-read-the-error.jpeg)
+*The failed task's page: the error, the attempt and the run IDs*
+
 ## 2. Find the task, and the line
 
 The error points to the `land_batch` notebook. Its demo switches make the failure modes easy to reproduce:
@@ -57,11 +60,17 @@ flowchart LR
 
 A **transient** failure (the source was not ready, a timeout) goes away on its own, so a task retry (Episode 22) fixes it. A **persistent** failure fails the same way every time: retrying only wastes time. A wrong column name is a good example: in the SQL editor, `SELECT order_total FROM freshcart.pipeline.daily_orders` fails with `UNRESOLVED_COLUMN` (SQLSTATE 42703) on every run until you fix the query.
 
+![UNRESOLVED_COLUMN error in the SQL editor](images/ep32-persistent-error.jpeg)
+*A persistent error: the same query fails the same way on every run*
+
 ## 4. The classic compute failures
 
 - **Driver out of memory:** `collect()` or `toPandas()` pulls every row onto one machine, the driver. Keep the work distributed: write to a table, or aggregate first.
 - **Executor out of memory or heavy spill:** partitions are too big. Use more, smaller partitions (Episode 30).
 - **One task much slower than the rest:** data skew. Compare Max with Median in the stage metrics (Episode 30).
+
+![Spark UI: collect() job failing on spark.driver.maxResultSize](images/ep32-spark-ui-collect.jpeg)
+*Driver memory in the Spark UI: `collect()` fails because the results exceed spark.driver.maxResultSize*
 
 ## 5. Repair the run
 
