@@ -59,9 +59,15 @@ ALTER TABLE freshcart.gold.customer_contacts
 
 The same `SELECT` now returns 4 rows, the East region only, for anyone outside `regional_managers`.
 
+![Masked emails and East-only rows](images/ep35-mask-and-filter.jpeg)
+*Both rules at once: emails masked, only the 4 East rows returned*
+
 ## 4. Check it, then change the group
 
 `DESCRIBE TABLE EXTENDED` shows the mask on `email` and the row filter on the table. Add yourself to `support_leads`, wait about a minute for the group change to reach the workspace, and query again: the real emails come back, with no change to the table.
+
+![Real emails for a support_leads member](images/ep35-support-leads-unmasked.jpeg)
+*After joining `support_leads`: real emails, but still East only, because the row filter is a separate rule*
 
 `is_account_group_member()` checks **account-level** groups, which is what Unity Catalog uses.
 
