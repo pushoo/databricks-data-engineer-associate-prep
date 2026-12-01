@@ -33,6 +33,9 @@ DESCRIBE TABLE EXTENDED freshcart.gold.suppliers_managed;
 
 A **managed** table stores its files in the managed storage location of its catalog or schema. You never give it a path: Unity Catalog decides where the files live, owns them, and manages their lifecycle. `DESCRIBE TABLE EXTENDED` shows Type: MANAGED. Managed tables also get predictive optimization (Episode 31).
 
+![DESCRIBE TABLE EXTENDED showing Type MANAGED](../practice-questions/images/p6-q3.jpeg)
+*`DESCRIBE TABLE EXTENDED` on a managed table: Type MANAGED, with predictive optimization*
+
 ## 2. An external table needs an external location
 
 ```sql
@@ -42,6 +45,9 @@ AS SELECT * FROM freshcart.bronze.suppliers;
 ```
 
 In Free Edition this fails with `NO_PARENT_EXTERNAL_LOCATION`. An **external** table points at a path you own, and Unity Catalog only allows that path if it sits under an **external location**, which in turn uses a **storage credential**. `SHOW EXTERNAL LOCATIONS` and Catalog Explorer show 0 external locations and 0 credentials here, which is exactly why it fails.
+
+![NO_PARENT_EXTERNAL_LOCATION error](../practice-questions/images/p7-q1.jpeg)
+*No external location covers the path, so the external table cannot be created*
 
 ```mermaid
 flowchart LR
@@ -60,6 +66,9 @@ SELECT count(*) AS suppliers FROM freshcart.gold.suppliers_managed;  -- 20
 ```
 
 Dropping a **managed** table deletes its data, but Unity Catalog keeps it recoverable for **7 days**: `SHOW TABLES DROPPED` lists it and `UNDROP TABLE` brings it back with all 20 rows. Dropping an **external** table only removes the table definition from the catalog; the files at the path are untouched. To move an existing external table into managed storage, use `ALTER TABLE ... SET MANAGED`.
+
+![SHOW TABLES DROPPED listing suppliers_managed](images/ep33-tables-dropped.jpeg)
+*The dropped managed table is still listed and can be restored with UNDROP*
 
 | | Managed | External |
 |---|---|---|
