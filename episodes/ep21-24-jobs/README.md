@@ -2,6 +2,13 @@
 
 ▶ **Watch the free course:** [Databricks Certified Data Engineer Associate 2027 playlist on YouTube](https://www.youtube.com/playlist?list=PLNtcTC1lznQA) · 📖 [Articles on Medium](https://medium.com/@sharma1997pushpak)
 
+| Episode | Video | Article |
+|---|---|---|
+| Ep 21 | [Your First Lakeflow Job: Tasks, Dependencies, DAG](https://youtu.be/IwgyFkKHflQ) (premieres Jan 21, 2027, 9:00 AM ET) | [Read on Medium](https://medium.com/p/6c7c47e6e600) |
+| Ep 22 | [Lakeflow Jobs Control Flow: Retries, Run If, If/Else, For Each](https://youtu.be/12AiD4wM1Qs) (premieres Jan 22, 2027, 9:00 AM ET) | [Read on Medium](https://medium.com/p/137d1a5d75d7) |
+| Ep 23 | [Databricks Job Triggers: Scheduled vs File Arrival vs Table Update](https://youtu.be/0456mHc4sxE) (premieres Jan 23, 2027, 9:00 AM ET) | [Read on Medium](https://medium.com/p/c2761a0b32cb) |
+| Ep 24 | [Job Parameters vs Task Values: Orchestrate FreshCart End to End](https://youtu.be/3EWDG7TX0uM) (premieres Jan 24, 2027, 9:00 AM ET) | [Read on Medium](https://medium.com/p/d05b6420dba4) |
+
 Import these into your workspace (for example `/Workspace/Users/<you>/freshcart_jobs`) and build the job in the Jobs UI as shown in the episodes.
 
 | File | Task | Used in |
