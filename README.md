@@ -42,8 +42,9 @@ A new episode goes live every day at 9:00 AM ET from 1 January 2027. Links work 
 | Ep 26 | [Declarative Automation Bundles: Your First Bundle (formerly DABs)](https://youtu.be/TAiFUjUTt4Q) | [Read on Medium](https://medium.com/p/cbec4992cb0f) | Jan 26, 2027 |
 | Ep 27 | [Databricks Bundles Dev vs Prod: Variables and Targets](https://youtu.be/ZZNypYDOAqE) | [Read on Medium](https://medium.com/p/767cef120b88) | Jan 27, 2027 |
 | Ep 28 | [CI/CD for Databricks Bundles with GitHub Actions](https://youtu.be/-elyqSNkn40) | [Read on Medium](https://medium.com/p/0868d45c3917) | Jan 28, 2027 |
+| Ep 29 | [Monitor Lakeflow Jobs: Run History, Timeouts, Repair Run](https://youtu.be/Tg-NHFi3Hgc) | [Read on Medium](https://medium.com/p/cb4346e1258a) | Jan 29, 2027 |
 
-Ep 29 onwards follow, one a day.
+Ep 30 onwards follow, one a day.
 
 ## Start here
 
