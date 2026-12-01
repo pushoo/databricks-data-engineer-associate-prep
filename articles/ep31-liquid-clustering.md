@@ -35,6 +35,9 @@ WHERE customer_id = 4242;
 
 The answer is 176 orders and 17,723.72 of revenue. The query profile tells the real story: **32 files read, 0% pruned**, 94.74 MB read, 1.1 s. Customer 4242's rows are spread over every file, so Spark has to open all of them.
 
+![Query profile before clustering: 32 files read, 0% pruned](images/ep31-before-32-files.jpeg)
+*Before: the query reads all 32 files, nothing is pruned*
+
 ## 2. Cluster by the filter column
 
 ```sql
@@ -48,6 +51,9 @@ OPTIMIZE freshcart.gold.orders_history FULL;
 ## 3. The same query, after clustering
 
 Run the same query again. Same answer (176 orders), but the query profile now shows **1 file read, 88% pruned**, 9.53 MB read (92% pruned), 817 ms. Rows for one customer now sit together, and file statistics let Delta skip every file that cannot contain `customer_id = 4242`.
+
+![Query profile after clustering: 1 file read, 88% pruned](images/ep31-after-1-file.jpeg)
+*After CLUSTER BY and OPTIMIZE: 1 file read, the rest pruned*
 
 ## 4. CLUSTER BY AUTO and predictive optimization
 
